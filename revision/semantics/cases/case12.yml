@@ -1,0 +1,8 @@
+title: case 12
+logsource:
+  product: test
+detection:
+  sel:
+    A|neq: x
+    B: y
+  condition: sel

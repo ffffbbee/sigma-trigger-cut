@@ -1,0 +1,2185 @@
+{
+ "sizes": {
+  "published paired": 498,
+  "comparable subset": 483,
+  "strict subset": 482,
+  "2.1.1 paired": 507,
+  "left": [
+   "image_load_side_load_vcruntime140.yml",
+   "proc_creation_win_regsvr32_flags_anomaly.yml"
+  ],
+  "entered": [
+   "create_remote_thread_win_powershell_generic.yml",
+   "create_remote_thread_win_susp_uncommon_source_image.yml",
+   "image_load_dll_dbghelp_dbgcore_susp_load.yml",
+   "image_load_dll_vss_ps_susp_load.yml",
+   "image_load_wsman_provider_image_load.yml",
+   "net_connection_win_adws_unusual_connection.yml",
+   "net_connection_win_python.yml",
+   "net_connection_win_rundll32_net_connections.yml",
+   "net_connection_win_susp_initiated_uncommon_or_suspicious_locations.yml",
+   "proc_access_win_lsass_uncommon_access_flag.yml",
+   "proc_creation_win_susp_emoji_usage_in_cli_3.yml"
+  ],
+  "NULL group": [
+   "proc_creation_win_powershell_susp_child_processes.yml",
+   "proc_creation_win_rundll32_parent_explorer.yml"
+  ],
+  "NULL group in subset": 2
+ },
+ "pool": {
+  "124": [
+   905,
+   42711
+  ],
+  "211": [
+   919,
+   43849
+  ]
+ },
+ "only 2.1.1": [
+  "create_remote_thread_win_powershell_generic.yml",
+  "create_remote_thread_win_susp_uncommon_source_image.yml",
+  "driver_load_win_vuln_drivers.yml",
+  "image_load_dll_dbghelp_dbgcore_susp_load.yml",
+  "image_load_dll_vss_ps_susp_load.yml",
+  "image_load_wsman_provider_image_load.yml",
+  "net_connection_win_adws_unusual_connection.yml",
+  "net_connection_win_python.yml",
+  "net_connection_win_rundll32_net_connections.yml",
+  "net_connection_win_susp_initiated_uncommon_or_suspicious_locations.yml",
+  "proc_access_win_lsass_uncommon_access_flag.yml",
+  "proc_creation_win_susp_emoji_usage_in_cli_3.yml",
+  "win_appxpackaging_server_full_trust_package_installation.yml",
+  "win_mssql_failed_logon_from_external_network.yml"
+ ],
+ "only 1.2.4": [],
+ "verdict": {
+  "differences outside the NULL group": {},
+  "differences with the NULL group": {
+   "P2b recall E1": [
+    "192/419",
+    "192/417"
+   ],
+   "P2b recall E1F": [
+    "392/419",
+    "392/417"
+   ],
+   "P2b rules lost": [
+    "419/483",
+    "417/483"
+   ]
+  },
+  "rules of the subset whose status or prediction differs": [
+   [
+    "proc_creation_win_powershell_susp_child_processes.yml",
+    "P2b",
+    {
+     "observed": [
+      "lost",
+      "kept"
+     ],
+     "loss_mechanism": [
+      "mixed:event_missing+other",
+      ""
+     ]
+    }
+   ],
+   [
+    "proc_creation_win_rundll32_parent_explorer.yml",
+    "P2b",
+    {
+     "observed": [
+      "lost",
+      "kept"
+     ],
+     "loss_mechanism": [
+      "other",
+      ""
+     ]
+    }
+   ]
+  ],
+  "new errors": {
+   "i 1.2.4": 0,
+   "i 2.1.1": 0,
+   "i without NULL group 1.2.4": 0,
+   "i without NULL group 2.1.1": 0,
+   "strict subset 1.2.4": 0,
+   "strict subset 2.1.1": 0,
+   "ii published 498, 1.2.4": 0,
+   "ii still firing under 2.1.1": 0,
+   "iii 2.1.1": 0
+  }
+ },
+ "views": {
+  "i 1.2.4": {
+   "rules": 483,
+   "P1 firings": 16634,
+   "P2 rules lost": "458/483",
+   "P2 firings lost": 15379,
+   "P2 recall E0": "446/458",
+   "P2 false positives E0": 0,
+   "P2 recall E1": "455/458",
+   "P2 false positives E1": 0,
+   "P2b rules lost": "419/483",
+   "P2b firings lost": 15059,
+   "P2b recall E0": "183/419",
+   "P2b false positives E0": 0,
+   "P2b recall E1": "192/419",
+   "P2b false positives E1": 0,
+   "P2b recall E1F": "392/419",
+   "P2b false positives E1F": 0,
+   "P2b mechanism: field absent only": 8,
+   "P2b mechanism: field absent and event not collected": 123,
+   "P2b mechanism: event not collected only": 286,
+   "P2b mechanism: NULL semantics": 2,
+   "P2b corrected E1 to E1+F": 200,
+   "P2b corrected, field absent only": 7,
+   "P2b corrected, field absent and event not collected": 120,
+   "P2b corrected, event not collected only": 73,
+   "P2b corrected, NULL semantics": 0,
+   "P2b new errors": 0,
+   "P2b McNemar E1 vs E1+F p": 1.2446030555722283e-60,
+   "P2b E0 vs E1 only-one-wrong": "9/0",
+   "P3 rules lost": "50/483",
+   "P3 firings lost": 3484,
+   "P3 recall E0": "30/50",
+   "P3 false positives E0": 0,
+   "P3 recall E1": "30/50",
+   "P3 false positives E1": 0
+  },
+  "i 2.1.1": {
+   "rules": 483,
+   "P1 firings": 16634,
+   "P2 rules lost": "458/483",
+   "P2 firings lost": 15379,
+   "P2 recall E0": "446/458",
+   "P2 false positives E0": 0,
+   "P2 recall E1": "455/458",
+   "P2 false positives E1": 0,
+   "P2b rules lost": "417/483",
+   "P2b firings lost": 15041,
+   "P2b recall E0": "183/417",
+   "P2b false positives E0": 0,
+   "P2b recall E1": "192/417",
+   "P2b false positives E1": 0,
+   "P2b recall E1F": "392/417",
+   "P2b false positives E1F": 0,
+   "P2b mechanism: field absent only": 8,
+   "P2b mechanism: field absent and event not collected": 123,
+   "P2b mechanism: event not collected only": 286,
+   "P2b mechanism: NULL semantics": 0,
+   "P2b corrected E1 to E1+F": 200,
+   "P2b corrected, field absent only": 7,
+   "P2b corrected, field absent and event not collected": 120,
+   "P2b corrected, event not collected only": 73,
+   "P2b corrected, NULL semantics": 0,
+   "P2b new errors": 0,
+   "P2b McNemar E1 vs E1+F p": 1.2446030555722283e-60,
+   "P2b E0 vs E1 only-one-wrong": "9/0",
+   "P3 rules lost": "50/483",
+   "P3 firings lost": 3484,
+   "P3 recall E0": "30/50",
+   "P3 false positives E0": 0,
+   "P3 recall E1": "30/50",
+   "P3 false positives E1": 0
+  },
+  "i without NULL group 1.2.4": {
+   "rules": 481,
+   "P1 firings": 16594,
+   "P2 rules lost": "456/481",
+   "P2 firings lost": 15339,
+   "P2 recall E0": "444/456",
+   "P2 false positives E0": 0,
+   "P2 recall E1": "453/456",
+   "P2 false positives E1": 0,
+   "P2b rules lost": "417/481",
+   "P2b firings lost": 15019,
+   "P2b recall E0": "183/417",
+   "P2b false positives E0": 0,
+   "P2b recall E1": "192/417",
+   "P2b false positives E1": 0,
+   "P2b recall E1F": "392/417",
+   "P2b false positives E1F": 0,
+   "P2b mechanism: field absent only": 8,
+   "P2b mechanism: field absent and event not collected": 123,
+   "P2b mechanism: event not collected only": 286,
+   "P2b mechanism: NULL semantics": 0,
+   "P2b corrected E1 to E1+F": 200,
+   "P2b corrected, field absent only": 7,
+   "P2b corrected, field absent and event not collected": 120,
+   "P2b corrected, event not collected only": 73,
+   "P2b corrected, NULL semantics": 0,
+   "P2b new errors": 0,
+   "P2b McNemar E1 vs E1+F p": 1.2446030555722283e-60,
+   "P2b E0 vs E1 only-one-wrong": "9/0",
+   "P3 rules lost": "50/481",
+   "P3 firings lost": 3484,
+   "P3 recall E0": "30/50",
+   "P3 false positives E0": 0,
+   "P3 recall E1": "30/50",
+   "P3 false positives E1": 0
+  },
+  "i without NULL group 2.1.1": {
+   "rules": 481,
+   "P1 firings": 16594,
+   "P2 rules lost": "456/481",
+   "P2 firings lost": 15339,
+   "P2 recall E0": "444/456",
+   "P2 false positives E0": 0,
+   "P2 recall E1": "453/456",
+   "P2 false positives E1": 0,
+   "P2b rules lost": "417/481",
+   "P2b firings lost": 15019,
+   "P2b recall E0": "183/417",
+   "P2b false positives E0": 0,
+   "P2b recall E1": "192/417",
+   "P2b false positives E1": 0,
+   "P2b recall E1F": "392/417",
+   "P2b false positives E1F": 0,
+   "P2b mechanism: field absent only": 8,
+   "P2b mechanism: field absent and event not collected": 123,
+   "P2b mechanism: event not collected only": 286,
+   "P2b mechanism: NULL semantics": 0,
+   "P2b corrected E1 to E1+F": 200,
+   "P2b corrected, field absent only": 7,
+   "P2b corrected, field absent and event not collected": 120,
+   "P2b corrected, event not collected only": 73,
+   "P2b corrected, NULL semantics": 0,
+   "P2b new errors": 0,
+   "P2b McNemar E1 vs E1+F p": 1.2446030555722283e-60,
+   "P2b E0 vs E1 only-one-wrong": "9/0",
+   "P3 rules lost": "50/481",
+   "P3 firings lost": 3484,
+   "P3 recall E0": "30/50",
+   "P3 false positives E0": 0,
+   "P3 recall E1": "30/50",
+   "P3 false positives E1": 0
+  },
+  "strict subset 1.2.4": {
+   "rules": 482,
+   "P1 firings": 16633,
+   "P2 rules lost": "457/482",
+   "P2 firings lost": 15378,
+   "P2 recall E0": "445/457",
+   "P2 false positives E0": 0,
+   "P2 recall E1": "454/457",
+   "P2 false positives E1": 0,
+   "P2b rules lost": "418/482",
+   "P2b firings lost": 15058,
+   "P2b recall E0": "183/418",
+   "P2b false positives E0": 0,
+   "P2b recall E1": "192/418",
+   "P2b false positives E1": 0,
+   "P2b recall E1F": "391/418",
+   "P2b false positives E1F": 0,
+   "P2b mechanism: field absent only": 8,
+   "P2b mechanism: field absent and event not collected": 123,
+   "P2b mechanism: event not collected only": 285,
+   "P2b mechanism: NULL semantics": 2,
+   "P2b corrected E1 to E1+F": 199,
+   "P2b corrected, field absent only": 7,
+   "P2b corrected, field absent and event not collected": 120,
+   "P2b corrected, event not collected only": 72,
+   "P2b corrected, NULL semantics": 0,
+   "P2b new errors": 0,
+   "P2b McNemar E1 vs E1+F p": 2.4892061111444567e-60,
+   "P2b E0 vs E1 only-one-wrong": "9/0",
+   "P3 rules lost": "50/482",
+   "P3 firings lost": 3484,
+   "P3 recall E0": "30/50",
+   "P3 false positives E0": 0,
+   "P3 recall E1": "30/50",
+   "P3 false positives E1": 0
+  },
+  "strict subset 2.1.1": {
+   "rules": 482,
+   "P1 firings": 16633,
+   "P2 rules lost": "457/482",
+   "P2 firings lost": 15378,
+   "P2 recall E0": "445/457",
+   "P2 false positives E0": 0,
+   "P2 recall E1": "454/457",
+   "P2 false positives E1": 0,
+   "P2b rules lost": "416/482",
+   "P2b firings lost": 15040,
+   "P2b recall E0": "183/416",
+   "P2b false positives E0": 0,
+   "P2b recall E1": "192/416",
+   "P2b false positives E1": 0,
+   "P2b recall E1F": "391/416",
+   "P2b false positives E1F": 0,
+   "P2b mechanism: field absent only": 8,
+   "P2b mechanism: field absent and event not collected": 123,
+   "P2b mechanism: event not collected only": 285,
+   "P2b mechanism: NULL semantics": 0,
+   "P2b corrected E1 to E1+F": 199,
+   "P2b corrected, field absent only": 7,
+   "P2b corrected, field absent and event not collected": 120,
+   "P2b corrected, event not collected only": 72,
+   "P2b corrected, NULL semantics": 0,
+   "P2b new errors": 0,
+   "P2b McNemar E1 vs E1+F p": 2.4892061111444567e-60,
+   "P2b E0 vs E1 only-one-wrong": "9/0",
+   "P3 rules lost": "50/482",
+   "P3 firings lost": 3484,
+   "P3 recall E0": "30/50",
+   "P3 false positives E0": 0,
+   "P3 recall E1": "30/50",
+   "P3 false positives E1": 0
+  },
+  "ii published 498, 1.2.4": {
+   "rules": 498,
+   "P1 firings": 16915,
+   "P2 rules lost": "473/498",
+   "P2 firings lost": 15660,
+   "P2 recall E0": "461/473",
+   "P2 false positives E0": 0,
+   "P2 recall E1": "470/473",
+   "P2 false positives E1": 0,
+   "P2b rules lost": "434/498",
+   "P2b firings lost": 15340,
+   "P2b recall E0": "188/434",
+   "P2b false positives E0": 0,
+   "P2b recall E1": "197/434",
+   "P2b false positives E1": 0,
+   "P2b recall E1F": "402/434",
+   "P2b false positives E1F": 0,
+   "P2b mechanism: field absent only": 8,
+   "P2b mechanism: field absent and event not collected": 125,
+   "P2b mechanism: event not collected only": 299,
+   "P2b mechanism: NULL semantics": 2,
+   "P2b corrected E1 to E1+F": 205,
+   "P2b corrected, field absent only": 7,
+   "P2b corrected, field absent and event not collected": 122,
+   "P2b corrected, event not collected only": 76,
+   "P2b corrected, NULL semantics": 0,
+   "P2b new errors": 0,
+   "P2b McNemar E1 vs E1+F p": 3.8893845486632136e-62,
+   "P2b E0 vs E1 only-one-wrong": "9/0",
+   "P3 rules lost": "52/498",
+   "P3 firings lost": 3498,
+   "P3 recall E0": "32/52",
+   "P3 false positives E0": 0,
+   "P3 recall E1": "32/52",
+   "P3 false positives E1": 0
+  },
+  "ii still firing under 2.1.1": {
+   "rules": 496,
+   "P1 firings": 17172,
+   "P2 rules lost": "471/496",
+   "P2 firings lost": 15917,
+   "P2 recall E0": "459/471",
+   "P2 false positives E0": 0,
+   "P2 recall E1": "468/471",
+   "P2 false positives E1": 0,
+   "P2b rules lost": "426/496",
+   "P2b firings lost": 15482,
+   "P2b recall E0": "187/426",
+   "P2b false positives E0": 0,
+   "P2b recall E1": "196/426",
+   "P2b false positives E1": 0,
+   "P2b recall E1F": "400/426",
+   "P2b false positives E1F": 0,
+   "P2b mechanism: field absent only": 8,
+   "P2b mechanism: field absent and event not collected": 128,
+   "P2b mechanism: event not collected only": 290,
+   "P2b mechanism: NULL semantics": 0,
+   "P2b corrected E1 to E1+F": 204,
+   "P2b corrected, field absent only": 7,
+   "P2b corrected, field absent and event not collected": 124,
+   "P2b corrected, event not collected only": 73,
+   "P2b corrected, NULL semantics": 0,
+   "P2b new errors": 0,
+   "P2b McNemar E1 vs E1+F p": 7.778769097326427e-62,
+   "P2b E0 vs E1 only-one-wrong": "9/0",
+   "P3 rules lost": "51/496",
+   "P3 firings lost": 3606,
+   "P3 recall E0": "31/51",
+   "P3 false positives E0": 0,
+   "P3 recall E1": "31/51",
+   "P3 false positives E1": 0
+  },
+  "iii 2.1.1": {
+   "rules": 507,
+   "P1 firings": 17341,
+   "P2 rules lost": "482/507",
+   "P2 firings lost": 16086,
+   "P2 recall E0": "470/482",
+   "P2 false positives E0": 0,
+   "P2 recall E1": "479/482",
+   "P2 false positives E1": 0,
+   "P2b rules lost": "437/507",
+   "P2b firings lost": 15651,
+   "P2b recall E0": "197/437",
+   "P2b false positives E0": 0,
+   "P2b recall E1": "206/437",
+   "P2b false positives E1": 0,
+   "P2b recall E1F": "411/437",
+   "P2b false positives E1F": 0,
+   "P2b mechanism: field absent only": 8,
+   "P2b mechanism: field absent and event not collected": 128,
+   "P2b mechanism: event not collected only": 301,
+   "P2b mechanism: NULL semantics": 0,
+   "P2b corrected E1 to E1+F": 205,
+   "P2b corrected, field absent only": 7,
+   "P2b corrected, field absent and event not collected": 124,
+   "P2b corrected, event not collected only": 74,
+   "P2b corrected, NULL semantics": 0,
+   "P2b new errors": 0,
+   "P2b McNemar E1 vs E1+F p": 3.8893845486632136e-62,
+   "P2b E0 vs E1 only-one-wrong": "9/0",
+   "P3 rules lost": "56/507",
+   "P3 firings lost": 3663,
+   "P3 recall E0": "35/56",
+   "P3 false positives E0": 0,
+   "P3 recall E1": "35/56",
+   "P3 false positives E1": 0
+  }
+ },
+ "changed": {
+  "rules-threat-hunting/windows/create_remote_thread/create_remote_thread_win_powershell_generic.yml": {
+   "P1 firings": [
+    0,
+    194
+   ],
+   "gained": 194,
+   "lost": 0,
+   "P1 firings paired": [
+    0,
+    89
+   ],
+   "paired gained": 89,
+   "paired lost": 0,
+   "status": {
+    "P2 paired": [
+     "not in pool",
+     "lost"
+    ],
+    "P2b paired": [
+     "not in pool",
+     "lost"
+    ],
+    "P3 paired": [
+     "not in pool",
+     "kept"
+    ],
+    "P3 all": [
+     "not in pool",
+     "kept"
+    ]
+   },
+   "lost firings": {
+    "P2 paired": [
+     0,
+     89
+    ],
+    "P2b paired": [
+     0,
+     89
+    ],
+    "P3 paired": [
+     0,
+     1
+    ],
+    "P3 all": [
+     0,
+     1
+    ]
+   },
+   "cause": {
+    "status": [
+     "evaluated",
+     "evaluated"
+    ],
+    "eval_error_1.2.4": null,
+    "primary": "only the wrapping of NOT"
+   }
+  },
+  "rules/windows/create_remote_thread/create_remote_thread_win_susp_uncommon_source_image.yml": {
+   "P1 firings": [
+    0,
+    1
+   ],
+   "gained": 1,
+   "lost": 0,
+   "P1 firings paired": [
+    0,
+    1
+   ],
+   "paired gained": 1,
+   "paired lost": 0,
+   "status": {
+    "P2 paired": [
+     "not in pool",
+     "lost"
+    ],
+    "P2b paired": [
+     "not in pool",
+     "lost"
+    ],
+    "P3 paired": [
+     "not in pool",
+     "kept"
+    ],
+    "P3 all": [
+     "not in pool",
+     "kept"
+    ]
+   },
+   "lost firings": {
+    "P2 paired": [
+     0,
+     1
+    ],
+    "P2b paired": [
+     0,
+     1
+    ]
+   },
+   "cause": {
+    "status": [
+     "evaluated",
+     "evaluated"
+    ],
+    "eval_error_1.2.4": null,
+    "primary": "only the wrapping of NOT"
+   }
+  },
+  "rules/windows/driver_load/driver_load_win_vuln_drivers.yml": {
+   "P1 firings": [
+    0,
+    4
+   ],
+   "gained": 4,
+   "lost": 0,
+   "P1 firings paired": [
+    0,
+    0
+   ],
+   "paired gained": 0,
+   "paired lost": 0,
+   "status": {
+    "P3 all": [
+     "not in pool",
+     "kept"
+    ]
+   },
+   "lost firings": {},
+   "cause": {
+    "status": [
+     "evaluated",
+     "evaluated"
+    ],
+    "eval_error_1.2.4": "D1 t6: Expression tree is too large (maximum depth 1000)",
+    "primary": {
+     "identifiers_only_1.2.4": {},
+     "identifiers_only_2.1.1": {},
+     "boolean": false,
+     "1.2.4": "Channel='Microsoft-Windows-Sysmon/Operational' AND (EventID=6 AND (Hashes LIKE '%MD5=c996d7971c49252c582171d9380360f2%' ESCAPE '\\' OR Hashes LIKE '%MD5=da7e98b23b49b7293ee06713032c74f6%' ESCAPE '\\' OR Hashes LIKE '%MD5=9496585198d726000ea505abc39dbfe9%' ESCAPE '\\' OR Hashes LIKE '%MD5=649ff59b8e571c1fc6535b31662407aa%' ESCAPE '\\' OR Hashes LIKE '%MD5=4429f85e2415742c7cf8c9f54905c4b9%' ESCAPE '\\' OR Hashes LIKE '%MD5=a610cd4c762b5af8575285dafb9baa8f%' ESCAPE '\\' OR Hashes LIKE '%MD5=d5e76d125d624f8025d534f49e3c4162%' ESCAPE '\\' OR Hashes LIKE '%MD5=9c8fffef24fc480917236f9a20b80a47%' ESCAPE '\\' OR Hashes LIKE '%MD5=65b979bcab915c3922578fe77953d789%' ESCAPE '\\' OR Hashes LIKE '%MD5=598f8fb2317350e5f90b7bd16baf5738%' ESCAPE '\\' OR Hashes LIKE '%MD5=6691e873354f1914692df104718eebad%' ESCAPE '\\' OR Hashes LIKE '%MD5=4814205270caa80d35569eee8081838e%' ESCAPE '\\' OR Hashes LIKE '%MD5=7f9128654c3def08c28e0e13efff0fee%' ESCAPE '\\' OR Hashes LIKE '%MD5=ce952204558ea66ec1a9632dcbdde8bd%' ESCAPE '\\' OR Hashes LIKE '%MD5=0c0195c48b6b8582fa6f6373032118da%' ESCAPE '\\' OR Hashes LIKE '%MD5=370a4ca29a7cf1d6bc0744afc12b236c%' ESCAPE '\\' OR Hashes LIKE '%MD5=67e03f83c503c3f11843942df32efe5a%' ESCAPE '\\' OR Hashes LIKE '%MD5=8a70921638ff82bb924456deadcd20e6%' ESCAPE '\\' OR Hashes LIKE '%MD5=8a212a246b3c41f3ddce5888aaaaacd6%' ESCAPE '\\' OR Hashes LIKE '%MD5=a346417e9ae2c17a8fbf73302eeb611d%' ESCAPE '\\' OR Hashes LIKE '%MD5=d4f7c14e92b36c341c41ae93159407dd%' ESCAPE '\\' OR Hashes LIKE '%MD5=748cf64b",
+     "2.1.1": "Channel='Microsoft-Windows-Sysmon/Operational' AND (EventID=6 AND (((Hashes LIKE '%MD5=c996d7971c49252c582171d9380360f2%' ESCAPE '\\' OR Hashes LIKE '%MD5=da7e98b23b49b7293ee06713032c74f6%' ESCAPE '\\' OR Hashes LIKE '%MD5=9496585198d726000ea505abc39dbfe9%' ESCAPE '\\' OR Hashes LIKE '%MD5=649ff59b8e571c1fc6535b31662407aa%' ESCAPE '\\' OR Hashes LIKE '%MD5=4429f85e2415742c7cf8c9f54905c4b9%' ESCAPE '\\' OR Hashes LIKE '%MD5=a610cd4c762b5af8575285dafb9baa8f%' ESCAPE '\\' OR Hashes LIKE '%MD5=d5e76d125d624f8025d534f49e3c4162%' ESCAPE '\\' OR Hashes LIKE '%MD5=9c8fffef24fc480917236f9a20b80a47%' ESCAPE '\\' OR Hashes LIKE '%MD5=65b979bcab915c3922578fe77953d789%' ESCAPE '\\' OR Hashes LIKE '%MD5=598f8fb2317350e5f90b7bd16baf5738%' ESCAPE '\\' OR Hashes LIKE '%MD5=6691e873354f1914692df104718eebad%' ESCAPE '\\' OR Hashes LIKE '%MD5=4814205270caa80d35569eee8081838e%' ESCAPE '\\' OR Hashes LIKE '%MD5=7f9128654c3def08c28e0e13efff0fee%' ESCAPE '\\' OR Hashes LIKE '%MD5=ce952204558ea66ec1a9632dcbdde8bd%' ESCAPE '\\' OR Hashes LIKE '%MD5=0c0195c48b6b8582fa6f6373032118da%' ESCAPE '\\' OR Hashes LIKE '%MD5=370a4ca29a7cf1d6bc0744afc12b236c%' ESCAPE '\\' OR Hashes LIKE '%MD5=67e03f83c503c3f11843942df32efe5a%' ESCAPE '\\' OR Hashes LIKE '%MD5=8a70921638ff82bb924456deadcd20e6%' ESCAPE '\\' OR Hashes LIKE '%MD5=8a212a246b3c41f3ddce5888aaaaacd6%' ESCAPE '\\' OR Hashes LIKE '%MD5=a346417e9ae2c17a8fbf73302eeb611d%' ESCAPE '\\' OR Hashes LIKE '%MD5=d4f7c14e92b36c341c41ae93159407dd%' ESCAPE '\\' OR Hashes LIKE '%MD5=748cf6"
+    }
+   }
+  },
+  "rules-threat-hunting/windows/image_load/image_load_dll_dbghelp_dbgcore_susp_load.yml": {
+   "P1 firings": [
+    0,
+    4
+   ],
+   "gained": 4,
+   "lost": 0,
+   "P1 firings paired": [
+    0,
+    4
+   ],
+   "paired gained": 4,
+   "paired lost": 0,
+   "status": {
+    "P2 paired": [
+     "not in pool",
+     "lost"
+    ],
+    "P2b paired": [
+     "not in pool",
+     "lost"
+    ],
+    "P3 paired": [
+     "not in pool",
+     "lost"
+    ],
+    "P3 all": [
+     "not in pool",
+     "lost"
+    ]
+   },
+   "lost firings": {
+    "P2 paired": [
+     0,
+     4
+    ],
+    "P2b paired": [
+     0,
+     4
+    ],
+    "P3 paired": [
+     0,
+     4
+    ],
+    "P3 all": [
+     0,
+     4
+    ]
+   },
+   "cause": {
+    "status": [
+     "evaluated",
+     "evaluated"
+    ],
+    "eval_error_1.2.4": null,
+    "primary": "only the wrapping of NOT"
+   }
+  },
+  "rules/windows/image_load/image_load_dll_vss_ps_susp_load.yml": {
+   "P1 firings": [
+    0,
+    4
+   ],
+   "gained": 4,
+   "lost": 0,
+   "P1 firings paired": [
+    0,
+    4
+   ],
+   "paired gained": 4,
+   "paired lost": 0,
+   "status": {
+    "P2 paired": [
+     "not in pool",
+     "lost"
+    ],
+    "P2b paired": [
+     "not in pool",
+     "lost"
+    ],
+    "P3 paired": [
+     "not in pool",
+     "lost"
+    ],
+    "P3 all": [
+     "not in pool",
+     "lost"
+    ]
+   },
+   "lost firings": {
+    "P2 paired": [
+     0,
+     4
+    ],
+    "P2b paired": [
+     0,
+     4
+    ],
+    "P3 paired": [
+     0,
+     4
+    ],
+    "P3 all": [
+     0,
+     4
+    ]
+   },
+   "cause": {
+    "status": [
+     "evaluated",
+     "evaluated"
+    ],
+    "eval_error_1.2.4": null,
+    "primary": "only the wrapping of NOT"
+   }
+  },
+  "rules/windows/image_load/image_load_side_load_vcruntime140.yml": {
+   "P1 firings": [
+    5,
+    3
+   ],
+   "gained": 0,
+   "lost": 2,
+   "P1 firings paired": [
+    2,
+    0
+   ],
+   "paired gained": 0,
+   "paired lost": 2,
+   "status": {
+    "P2 paired": [
+     "lost",
+     "not in pool"
+    ],
+    "P2b paired": [
+     "lost",
+     "not in pool"
+    ],
+    "P3 paired": [
+     "lost",
+     "not in pool"
+    ]
+   },
+   "lost firings": {
+    "P2 paired": [
+     2,
+     0
+    ],
+    "P2b paired": [
+     2,
+     0
+    ],
+    "P3 paired": [
+     2,
+     0
+    ],
+    "P3 all": [
+     5,
+     3
+    ]
+   },
+   "cause": {
+    "status": [
+     "evaluated",
+     "evaluated"
+    ],
+    "eval_error_1.2.4": null,
+    "primary": {
+     "identifiers_only_1.2.4": {},
+     "identifiers_only_2.1.1": {
+      "Signed": 1
+     },
+     "boolean": true,
+     "1.2.4": "Channel='Microsoft-Windows-Sysmon/Operational' AND (EventID=7 AND (ImageLoaded LIKE '%\\\\vcruntime140.dll' ESCAPE '\\' AND (NOT ((ImageLoaded LIKE 'C:\\\\Windows\\\\System32\\\\%' ESCAPE '\\' OR ImageLoaded LIKE 'C:\\\\Windows\\\\SysWOW64\\\\%' ESCAPE '\\' OR ImageLoaded LIKE 'C:\\\\Program Files\\\\%' ESCAPE '\\' OR ImageLoaded LIKE 'C:\\\\Program Files (x86)\\\\%' ESCAPE '\\') OR (Signed=true AND SignatureStatus='Valid' AND Description LIKE '%C Runtime Library' ESCAPE '\\'))) AND (NOT (Image LIKE 'C:\\\\Users\\\\%' ESCAPE '\\' AND Image LIKE '%\\\\AppData\\\\Local\\\\Microsoft\\\\OneDrive\\\\%' ESCAPE '\\'))))",
+     "2.1.1": "Channel='Microsoft-Windows-Sysmon/Operational' AND (EventID=7 AND (ImageLoaded LIKE '%\\\\vcruntime140.dll' ESCAPE '\\' AND (NOT COALESCE(((ImageLoaded LIKE 'C:\\\\Windows\\\\System32\\\\%' ESCAPE '\\' OR ImageLoaded LIKE 'C:\\\\Windows\\\\SysWOW64\\\\%' ESCAPE '\\' OR ImageLoaded LIKE 'C:\\\\Program Files\\\\%' ESCAPE '\\' OR ImageLoaded LIKE 'C:\\\\Program Files (x86)\\\\%' ESCAPE '\\') OR ((Signed='true' OR Signed=1) AND SignatureStatus='Valid' AND Description LIKE '%C Runtime Library' ESCAPE '\\')), 0)) AND (NOT COALESCE((Image LIKE 'C:\\\\Users\\\\%' ESCAPE '\\' AND Image LIKE '%\\\\AppData\\\\Local\\\\Microsoft\\\\OneDrive\\\\%' ESCAPE '\\'), 0))))"
+    }
+   }
+  },
+  "rules/windows/image_load/image_load_wsman_provider_image_load.yml": {
+   "P1 firings": [
+    0,
+    27
+   ],
+   "gained": 27,
+   "lost": 0,
+   "P1 firings paired": [
+    0,
+    22
+   ],
+   "paired gained": 22,
+   "paired lost": 0,
+   "status": {
+    "P2 paired": [
+     "not in pool",
+     "lost"
+    ],
+    "P2b paired": [
+     "not in pool",
+     "lost"
+    ],
+    "P3 paired": [
+     "not in pool",
+     "lost"
+    ],
+    "P3 all": [
+     "not in pool",
+     "lost"
+    ]
+   },
+   "lost firings": {
+    "P2 paired": [
+     0,
+     22
+    ],
+    "P2b paired": [
+     0,
+     22
+    ],
+    "P3 paired": [
+     0,
+     22
+    ],
+    "P3 all": [
+     0,
+     27
+    ]
+   },
+   "cause": {
+    "status": [
+     "evaluated",
+     "evaluated"
+    ],
+    "eval_error_1.2.4": null,
+    "primary": "only the wrapping of NOT"
+   }
+  },
+  "rules/windows/network_connection/net_connection_win_adws_unusual_connection.yml": {
+   "P1 firings": [
+    0,
+    51
+   ],
+   "gained": 51,
+   "lost": 0,
+   "P1 firings paired": [
+    0,
+    22
+   ],
+   "paired gained": 22,
+   "paired lost": 0,
+   "status": {
+    "P2 paired": [
+     "not in pool",
+     "lost"
+    ],
+    "P2b paired": [
+     "not in pool",
+     "lost"
+    ],
+    "P3 paired": [
+     "not in pool",
+     "lost"
+    ],
+    "P3 all": [
+     "not in pool",
+     "kept"
+    ]
+   },
+   "lost firings": {
+    "P2 paired": [
+     0,
+     22
+    ],
+    "P2b paired": [
+     0,
+     22
+    ],
+    "P3 paired": [
+     0,
+     22
+    ],
+    "P3 all": [
+     0,
+     37
+    ]
+   },
+   "cause": {
+    "status": [
+     "evaluated",
+     "evaluated"
+    ],
+    "eval_error_1.2.4": null,
+    "primary": {
+     "identifiers_only_1.2.4": {},
+     "identifiers_only_2.1.1": {
+      "Initiated": 1
+     },
+     "boolean": true,
+     "1.2.4": "Channel='Microsoft-Windows-Sysmon/Operational' AND (EventID=3 AND ((Initiated=true AND DestinationPort=9389) AND (NOT (Image LIKE 'C:\\\\Windows\\\\system32\\\\dsac.exe' ESCAPE '\\' OR Image LIKE 'C:\\\\Program Files\\\\Microsoft Monitoring Agent\\\\' ESCAPE '\\' OR (Image LIKE 'C:\\\\Program Files\\\\PowerShell\\\\7\\\\pwsh.exe%' ESCAPE '\\' OR Image LIKE 'C:\\\\Program Files\\\\PowerShell\\\\7-preview\\\\pwsh.ex%' ESCAPE '\\' OR Image LIKE 'C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\%' ESCAPE '\\' OR Image LIKE 'C:\\\\Windows\\\\SysWOW64\\\\WindowsPowerShell\\\\%' ESCAPE '\\')))))",
+     "2.1.1": "Channel='Microsoft-Windows-Sysmon/Operational' AND (EventID=3 AND (((Initiated='true' OR Initiated=1) AND DestinationPort=9389) AND (NOT COALESCE((Image LIKE 'C:\\\\Windows\\\\system32\\\\dsac.exe' ESCAPE '\\' OR Image LIKE 'C:\\\\Program Files\\\\Microsoft Monitoring Agent\\\\' ESCAPE '\\' OR (Image LIKE 'C:\\\\Program Files\\\\PowerShell\\\\7\\\\pwsh.exe%' ESCAPE '\\' OR Image LIKE 'C:\\\\Program Files\\\\PowerShell\\\\7-preview\\\\pwsh.ex%' ESCAPE '\\' OR Image LIKE 'C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\%' ESCAPE '\\' OR Image LIKE 'C:\\\\Windows\\\\SysWOW64\\\\WindowsPowerShell\\\\%' ESCAPE '\\')), 0))))"
+    }
+   }
+  },
+  "rules/windows/network_connection/net_connection_win_office_outbound_non_local_ip.yml": {
+   "P1 firings": [
+    1,
+    21
+   ],
+   "gained": 20,
+   "lost": 0,
+   "P1 firings paired": [
+    1,
+    17
+   ],
+   "paired gained": 16,
+   "paired lost": 0,
+   "status": {},
+   "lost firings": {
+    "P2 paired": [
+     1,
+     17
+    ],
+    "P2b paired": [
+     1,
+     17
+    ],
+    "P3 paired": [
+     0,
+     4
+    ],
+    "P3 all": [
+     0,
+     6
+    ]
+   },
+   "cause": {
+    "status": [
+     "evaluated",
+     "evaluated"
+    ],
+    "eval_error_1.2.4": null,
+    "primary": {
+     "identifiers_only_1.2.4": {},
+     "identifiers_only_2.1.1": {
+      "DestinationIp": 62
+     },
+     "boolean": false,
+     "1.2.4": "Channel='Microsoft-Windows-Sysmon/Operational' AND (EventID=3 AND (((Image LIKE '%\\\\excel.exe' ESCAPE '\\' OR Image LIKE '%\\\\outlook.exe' ESCAPE '\\' OR Image LIKE '%\\\\powerpnt.exe' ESCAPE '\\' OR Image LIKE '%\\\\winword.exe' ESCAPE '\\' OR Image LIKE '%\\\\wordview.exe' ESCAPE '\\') AND Initiated='true') AND (NOT ((DestinationIp LIKE '127.%' ESCAPE '\\' OR DestinationIp LIKE '10.%' ESCAPE '\\' OR DestinationIp LIKE '172.16.%' ESCAPE '\\' OR DestinationIp LIKE '172.17.%' ESCAPE '\\' OR DestinationIp LIKE '172.18.%' ESCAPE '\\' OR DestinationIp LIKE '172.19.%' ESCAPE '\\' OR DestinationIp LIKE '172.20.%' ESCAPE '\\' OR DestinationIp LIKE '172.21.%' ESCAPE '\\' OR DestinationIp LIKE '172.22.%' ESCAPE '\\' OR DestinationIp LIKE '172.23.%' ESCAPE '\\' OR DestinationIp LIKE '172.24.%' ESCAPE '\\' OR DestinationIp LIKE '172.25.%' ESCAPE '\\' OR DestinationIp LIKE '172.26.%' ESCAPE '\\' OR DestinationIp LIKE '172.27.%' ESCAPE '\\' OR DestinationIp LIKE '172.28.%' ESCAPE '\\' OR DestinationIp LIKE '172.29.%' ESCAPE '\\' OR DestinationIp LIKE '172.30.%' ESCAPE '\\' OR DestinationIp LIKE '172.31.%' ESCAPE '\\' OR DestinationIp LIKE '192.168.%' ESCAPE '\\' OR DestinationIp LIKE '169.254.%' ESCAPE '\\' OR DestinationIp='::1' OR DestinationIp LIKE 'fe8%' ESCAPE '\\' OR DestinationIp LIKE 'fe9%' ESCAPE '\\' OR DestinationIp LIKE 'fea%' ESCAPE '\\' OR DestinationIp LIKE 'feb%' ESCAPE '\\' OR DestinationIp LIKE 'fc%' ESCAPE '\\' OR DestinationIp LIKE 'fd%' ESCAPE '\\') OR (DestinationIp LIKE '2.16.56.%' ESCAPE '\\' OR Destina",
+     "2.1.1": "Channel='Microsoft-Windows-Sysmon/Operational' AND (EventID=3 AND (((Image LIKE '%\\\\excel.exe' ESCAPE '\\' OR Image LIKE '%\\\\outlook.exe' ESCAPE '\\' OR Image LIKE '%\\\\powerpnt.exe' ESCAPE '\\' OR Image LIKE '%\\\\winword.exe' ESCAPE '\\' OR Image LIKE '%\\\\wordview.exe' ESCAPE '\\') AND Initiated='true') AND (NOT COALESCE(((DestinationIp LIKE '127.%' ESCAPE '\\' OR DestinationIp LIKE '10.%' ESCAPE '\\' OR DestinationIp LIKE '172.16.%' ESCAPE '\\' OR DestinationIp LIKE '172.17.%' ESCAPE '\\' OR DestinationIp LIKE '172.18.%' ESCAPE '\\' OR DestinationIp LIKE '172.19.%' ESCAPE '\\' OR DestinationIp LIKE '172.20.%' ESCAPE '\\' OR DestinationIp LIKE '172.21.%' ESCAPE '\\' OR DestinationIp LIKE '172.22.%' ESCAPE '\\' OR DestinationIp LIKE '172.23.%' ESCAPE '\\' OR DestinationIp LIKE '172.24.%' ESCAPE '\\' OR DestinationIp LIKE '172.25.%' ESCAPE '\\' OR DestinationIp LIKE '172.26.%' ESCAPE '\\' OR DestinationIp LIKE '172.27.%' ESCAPE '\\' OR DestinationIp LIKE '172.28.%' ESCAPE '\\' OR DestinationIp LIKE '172.29.%' ESCAPE '\\' OR DestinationIp LIKE '172.30.%' ESCAPE '\\' OR DestinationIp LIKE '172.31.%' ESCAPE '\\' OR DestinationIp LIKE '192.168.%' ESCAPE '\\' OR DestinationIp LIKE '169.254.%' ESCAPE '\\' OR DestinationIp='::1' OR DestinationIp='0:0:0:0:0:0:0:1' OR DestinationIp LIKE 'fe8_:%' ESCAPE '\\' OR DestinationIp LIKE 'fe9_:%' ESCAPE '\\' OR DestinationIp LIKE 'fea_:%' ESCAPE '\\' OR DestinationIp LIKE 'feb_:%' ESCAPE '\\' OR DestinationIp LIKE 'fc__:%' ESCAPE '\\' OR DestinationIp LIKE 'fd__:%' ESCAPE '\\'"
+    }
+   }
+  },
+  "rules/windows/network_connection/net_connection_win_python.yml": {
+   "P1 firings": [
+    0,
+    14
+   ],
+   "gained": 14,
+   "lost": 0,
+   "P1 firings paired": [
+    0,
+    10
+   ],
+   "paired gained": 10,
+   "paired lost": 0,
+   "status": {
+    "P2 paired": [
+     "not in pool",
+     "lost"
+    ],
+    "P2b paired": [
+     "not in pool",
+     "lost"
+    ],
+    "P3 paired": [
+     "not in pool",
+     "kept"
+    ],
+    "P3 all": [
+     "not in pool",
+     "kept"
+    ]
+   },
+   "lost firings": {
+    "P2 paired": [
+     0,
+     10
+    ],
+    "P2b paired": [
+     0,
+     10
+    ]
+   },
+   "cause": {
+    "status": [
+     "evaluated",
+     "evaluated"
+    ],
+    "eval_error_1.2.4": null,
+    "primary": "only the wrapping of NOT"
+   }
+  },
+  "rules/windows/network_connection/net_connection_win_rundll32_net_connections.yml": {
+   "P1 firings": [
+    0,
+    12
+   ],
+   "gained": 12,
+   "lost": 0,
+   "P1 firings paired": [
+    0,
+    5
+   ],
+   "paired gained": 5,
+   "paired lost": 0,
+   "status": {
+    "P2 paired": [
+     "not in pool",
+     "lost"
+    ],
+    "P2b paired": [
+     "not in pool",
+     "lost"
+    ],
+    "P3 paired": [
+     "not in pool",
+     "kept"
+    ],
+    "P3 all": [
+     "not in pool",
+     "kept"
+    ]
+   },
+   "lost firings": {
+    "P2 paired": [
+     0,
+     5
+    ],
+    "P2b paired": [
+     0,
+     5
+    ]
+   },
+   "cause": {
+    "status": [
+     "evaluated",
+     "evaluated"
+    ],
+    "eval_error_1.2.4": null,
+    "primary": {
+     "identifiers_only_1.2.4": {},
+     "identifiers_only_2.1.1": {
+      "DestinationIp": 1
+     },
+     "boolean": false,
+     "1.2.4": "Channel='Microsoft-Windows-Sysmon/Operational' AND (EventID=3 AND ((Image LIKE '%\\\\rundll32.exe' ESCAPE '\\' AND Initiated='true') AND (NOT ((DestinationIp LIKE '127.%' ESCAPE '\\' OR DestinationIp LIKE '10.%' ESCAPE '\\' OR DestinationIp LIKE '172.16.%' ESCAPE '\\' OR DestinationIp LIKE '172.17.%' ESCAPE '\\' OR DestinationIp LIKE '172.18.%' ESCAPE '\\' OR DestinationIp LIKE '172.19.%' ESCAPE '\\' OR DestinationIp LIKE '172.20.%' ESCAPE '\\' OR DestinationIp LIKE '172.21.%' ESCAPE '\\' OR DestinationIp LIKE '172.22.%' ESCAPE '\\' OR DestinationIp LIKE '172.23.%' ESCAPE '\\' OR DestinationIp LIKE '172.24.%' ESCAPE '\\' OR DestinationIp LIKE '172.25.%' ESCAPE '\\' OR DestinationIp LIKE '172.26.%' ESCAPE '\\' OR DestinationIp LIKE '172.27.%' ESCAPE '\\' OR DestinationIp LIKE '172.28.%' ESCAPE '\\' OR DestinationIp LIKE '172.29.%' ESCAPE '\\' OR DestinationIp LIKE '172.30.%' ESCAPE '\\' OR DestinationIp LIKE '172.31.%' ESCAPE '\\' OR DestinationIp LIKE '192.168.%' ESCAPE '\\' OR DestinationIp LIKE '169.254.%' ESCAPE '\\' OR DestinationIp='::1' OR DestinationIp LIKE 'fe8%' ESCAPE '\\' OR DestinationIp LIKE 'fe9%' ESCAPE '\\' OR DestinationIp LIKE 'fea%' ESCAPE '\\' OR DestinationIp LIKE 'feb%' ESCAPE '\\' OR DestinationIp LIKE 'fc%' ESCAPE '\\' OR DestinationIp LIKE 'fd%' ESCAPE '\\') OR (DestinationIp LIKE '20.%' ESCAPE '\\' OR DestinationIp LIKE '51.103.%' ESCAPE '\\' OR DestinationIp LIKE '51.104.%' ESCAPE '\\' OR DestinationIp LIKE '51.105.%' ESCAPE '\\') OR CommandLine LIKE '%\\\\system32\\\\PcaSvc.dll,PcaPat",
+     "2.1.1": "Channel='Microsoft-Windows-Sysmon/Operational' AND (EventID=3 AND ((Image LIKE '%\\\\rundll32.exe' ESCAPE '\\' AND Initiated='true') AND (NOT COALESCE(((DestinationIp LIKE '127.%' ESCAPE '\\' OR DestinationIp LIKE '10.%' ESCAPE '\\' OR DestinationIp LIKE '172.16.%' ESCAPE '\\' OR DestinationIp LIKE '172.17.%' ESCAPE '\\' OR DestinationIp LIKE '172.18.%' ESCAPE '\\' OR DestinationIp LIKE '172.19.%' ESCAPE '\\' OR DestinationIp LIKE '172.20.%' ESCAPE '\\' OR DestinationIp LIKE '172.21.%' ESCAPE '\\' OR DestinationIp LIKE '172.22.%' ESCAPE '\\' OR DestinationIp LIKE '172.23.%' ESCAPE '\\' OR DestinationIp LIKE '172.24.%' ESCAPE '\\' OR DestinationIp LIKE '172.25.%' ESCAPE '\\' OR DestinationIp LIKE '172.26.%' ESCAPE '\\' OR DestinationIp LIKE '172.27.%' ESCAPE '\\' OR DestinationIp LIKE '172.28.%' ESCAPE '\\' OR DestinationIp LIKE '172.29.%' ESCAPE '\\' OR DestinationIp LIKE '172.30.%' ESCAPE '\\' OR DestinationIp LIKE '172.31.%' ESCAPE '\\' OR DestinationIp LIKE '192.168.%' ESCAPE '\\' OR DestinationIp LIKE '169.254.%' ESCAPE '\\' OR DestinationIp='::1' OR DestinationIp='0:0:0:0:0:0:0:1' OR DestinationIp LIKE 'fe8_:%' ESCAPE '\\' OR DestinationIp LIKE 'fe9_:%' ESCAPE '\\' OR DestinationIp LIKE 'fea_:%' ESCAPE '\\' OR DestinationIp LIKE 'feb_:%' ESCAPE '\\' OR DestinationIp LIKE 'fc__:%' ESCAPE '\\' OR DestinationIp LIKE 'fd__:%' ESCAPE '\\') OR (DestinationIp LIKE '20.%' ESCAPE '\\' OR DestinationIp LIKE '51.103.%' ESCAPE '\\' OR DestinationIp LIKE '51.104.%' ESCAPE '\\' OR DestinationIp LIKE '51.105.%' ESCAP"
+    }
+   }
+  },
+  "rules/windows/network_connection/net_connection_win_susp_initiated_uncommon_or_suspicious_locations.yml": {
+   "P1 firings": [
+    0,
+    48
+   ],
+   "gained": 48,
+   "lost": 0,
+   "P1 firings paired": [
+    0,
+    7
+   ],
+   "paired gained": 7,
+   "paired lost": 0,
+   "status": {
+    "P2 paired": [
+     "not in pool",
+     "lost"
+    ],
+    "P2b paired": [
+     "not in pool",
+     "lost"
+    ],
+    "P3 paired": [
+     "not in pool",
+     "kept"
+    ],
+    "P3 all": [
+     "not in pool",
+     "kept"
+    ]
+   },
+   "lost firings": {
+    "P2 paired": [
+     0,
+     7
+    ],
+    "P2b paired": [
+     0,
+     7
+    ],
+    "P3 all": [
+     0,
+     14
+    ]
+   },
+   "cause": {
+    "status": [
+     "evaluated",
+     "evaluated"
+    ],
+    "eval_error_1.2.4": null,
+    "primary": "only the wrapping of NOT"
+   }
+  },
+  "rules/windows/powershell/powershell_script/posh_ps_web_request_cmd_and_cmdlets.yml": {
+   "P1 firings": [
+    61,
+    62
+   ],
+   "gained": 1,
+   "lost": 0,
+   "P1 firings paired": [
+    8,
+    9
+   ],
+   "paired gained": 1,
+   "paired lost": 0,
+   "status": {},
+   "lost firings": {
+    "P2 paired": [
+     8,
+     9
+    ],
+    "P2b paired": [
+     8,
+     9
+    ]
+   },
+   "cause": {
+    "status": [
+     "evaluated",
+     "evaluated"
+    ],
+    "eval_error_1.2.4": null,
+    "primary": "only the wrapping of NOT"
+   }
+  },
+  "rules/windows/process_access/proc_access_win_lsass_memdump.yml": {
+   "P1 firings": [
+    37,
+    277
+   ],
+   "gained": 240,
+   "lost": 0,
+   "P1 firings paired": [
+    8,
+    116
+   ],
+   "paired gained": 108,
+   "paired lost": 0,
+   "status": {},
+   "lost firings": {
+    "P2 paired": [
+     8,
+     116
+    ],
+    "P2b paired": [
+     8,
+     116
+    ],
+    "P3 paired": [
+     8,
+     116
+    ],
+    "P3 all": [
+     37,
+     277
+    ]
+   },
+   "cause": {
+    "status": [
+     "evaluated",
+     "evaluated"
+    ],
+    "eval_error_1.2.4": null,
+    "primary": "only the wrapping of NOT"
+   }
+  },
+  "rules-threat-hunting/windows/process_access/proc_access_win_lsass_uncommon_access_flag.yml": {
+   "P1 firings": [
+    0,
+    60
+   ],
+   "gained": 60,
+   "lost": 0,
+   "P1 firings paired": [
+    0,
+    4
+   ],
+   "paired gained": 4,
+   "paired lost": 0,
+   "status": {
+    "P2 paired": [
+     "not in pool",
+     "lost"
+    ],
+    "P2b paired": [
+     "not in pool",
+     "lost"
+    ],
+    "P3 paired": [
+     "not in pool",
+     "lost"
+    ],
+    "P3 all": [
+     "not in pool",
+     "lost"
+    ]
+   },
+   "lost firings": {
+    "P2 paired": [
+     0,
+     4
+    ],
+    "P2b paired": [
+     0,
+     4
+    ],
+    "P3 paired": [
+     0,
+     4
+    ],
+    "P3 all": [
+     0,
+     60
+    ]
+   },
+   "cause": {
+    "status": [
+     "evaluated",
+     "evaluated"
+    ],
+    "eval_error_1.2.4": null,
+    "primary": "only the wrapping of NOT"
+   }
+  },
+  "rules/windows/process_creation/proc_creation_win_csc_susp_dynamic_compilation.yml": {
+   "P1 firings": [
+    514,
+    526
+   ],
+   "gained": 12,
+   "lost": 0,
+   "P1 firings paired": [
+    115,
+    127
+   ],
+   "paired gained": 12,
+   "paired lost": 0,
+   "status": {},
+   "lost firings": {
+    "P2 paired": [
+     115,
+     127
+    ],
+    "P2b paired": [
+     115,
+     127
+    ]
+   },
+   "cause": {
+    "status": [
+     "evaluated",
+     "evaluated"
+    ],
+    "eval_error_1.2.4": null,
+    "audit": "only the wrapping of NOT",
+    "primary": "only the wrapping of NOT"
+   }
+  },
+  "rules/windows/process_creation/proc_creation_win_powershell_script_engine_parent.yml": {
+   "P1 firings": [
+    8,
+    9
+   ],
+   "gained": 1,
+   "lost": 0,
+   "P1 firings paired": [
+    5,
+    6
+   ],
+   "paired gained": 1,
+   "paired lost": 0,
+   "status": {
+    "P2b paired": [
+     "lost",
+     "kept"
+    ]
+   },
+   "lost firings": {
+    "P2 paired": [
+     5,
+     6
+    ]
+   },
+   "cause": {
+    "status": [
+     "evaluated",
+     "evaluated"
+    ],
+    "eval_error_1.2.4": null,
+    "audit": "only the wrapping of NOT",
+    "primary": "only the wrapping of NOT"
+   }
+  },
+  "rules-threat-hunting/windows/process_creation/proc_creation_win_powershell_susp_child_processes.yml": {
+   "P1 firings": [
+    63,
+    63
+   ],
+   "gained": 0,
+   "lost": 0,
+   "P1 firings paired": [
+    39,
+    39
+   ],
+   "paired gained": 0,
+   "paired lost": 0,
+   "status": {
+    "P2b paired": [
+     "lost",
+     "kept"
+    ]
+   },
+   "lost firings": {
+    "P2b paired": [
+     39,
+     22
+    ]
+   },
+   "cause": {
+    "status": [
+     "evaluated",
+     "evaluated"
+    ],
+    "eval_error_1.2.4": null,
+    "audit": "only the wrapping of NOT",
+    "primary": "only the wrapping of NOT"
+   }
+  },
+  "rules/windows/process_creation/proc_creation_win_regsvr32_flags_anomaly.yml": {
+   "P1 firings": [
+    11,
+    9
+   ],
+   "gained": 0,
+   "lost": 2,
+   "P1 firings paired": [
+    2,
+    0
+   ],
+   "paired gained": 0,
+   "paired lost": 2,
+   "status": {
+    "P2 paired": [
+     "lost",
+     "not in pool"
+    ],
+    "P2b paired": [
+     "lost",
+     "not in pool"
+    ],
+    "P3 paired": [
+     "kept",
+     "not in pool"
+    ]
+   },
+   "lost firings": {
+    "P2 paired": [
+     2,
+     0
+    ],
+    "P2b paired": [
+     2,
+     0
+    ]
+   },
+   "cause": {
+    "status": [
+     "evaluated",
+     "evaluated"
+    ],
+    "eval_error_1.2.4": null,
+    "audit": {
+     "identifiers_only_1.2.4": {},
+     "identifiers_only_2.1.1": {},
+     "boolean": false,
+     "1.2.4": "Channel='Security' AND (EventID=4688 AND ((NewProcessName LIKE '%\\\\regsvr32.exe' ESCAPE '\\' AND (CommandLine LIKE '% -i:%' ESCAPE '\\' OR CommandLine LIKE '% /i:%' ESCAPE '\\' OR CommandLine LIKE '% –i:%' ESCAPE '\\' OR CommandLine LIKE '% —i:%' ESCAPE '\\' OR CommandLine LIKE '% ―i:%' ESCAPE '\\')) AND (NOT CommandLine LIKE '% -n %' ESCAPE '\\' OR CommandLine LIKE '% /n %' ESCAPE '\\' OR CommandLine LIKE '% –n %' ESCAPE '\\' OR CommandLine LIKE '% —n %' ESCAPE '\\' OR CommandLine LIKE '% ―n %' ESCAPE '\\')))",
+     "2.1.1": "Channel='Security' AND (EventID=4688 AND ((NewProcessName LIKE '%\\\\regsvr32.exe' ESCAPE '\\' AND (CommandLine LIKE '% -i:%' ESCAPE '\\' OR CommandLine LIKE '% /i:%' ESCAPE '\\' OR CommandLine LIKE '% –i:%' ESCAPE '\\' OR CommandLine LIKE '% —i:%' ESCAPE '\\' OR CommandLine LIKE '% ―i:%' ESCAPE '\\')) AND (NOT COALESCE((CommandLine LIKE '% -n %' ESCAPE '\\' OR CommandLine LIKE '% /n %' ESCAPE '\\' OR CommandLine LIKE '% –n %' ESCAPE '\\' OR CommandLine LIKE '% —n %' ESCAPE '\\' OR CommandLine LIKE '% ―n %' ESCAPE '\\'), 0))))"
+    },
+    "primary": {
+     "identifiers_only_1.2.4": {},
+     "identifiers_only_2.1.1": {},
+     "boolean": false,
+     "1.2.4": "Channel='Microsoft-Windows-Sysmon/Operational' AND (EventID=1 AND ((Image LIKE '%\\\\regsvr32.exe' ESCAPE '\\' AND (CommandLine LIKE '% -i:%' ESCAPE '\\' OR CommandLine LIKE '% /i:%' ESCAPE '\\' OR CommandLine LIKE '% –i:%' ESCAPE '\\' OR CommandLine LIKE '% —i:%' ESCAPE '\\' OR CommandLine LIKE '% ―i:%' ESCAPE '\\')) AND (NOT CommandLine LIKE '% -n %' ESCAPE '\\' OR CommandLine LIKE '% /n %' ESCAPE '\\' OR CommandLine LIKE '% –n %' ESCAPE '\\' OR CommandLine LIKE '% —n %' ESCAPE '\\' OR CommandLine LIKE '% ―n %' ESCAPE '\\')))",
+     "2.1.1": "Channel='Microsoft-Windows-Sysmon/Operational' AND (EventID=1 AND ((Image LIKE '%\\\\regsvr32.exe' ESCAPE '\\' AND (CommandLine LIKE '% -i:%' ESCAPE '\\' OR CommandLine LIKE '% /i:%' ESCAPE '\\' OR CommandLine LIKE '% –i:%' ESCAPE '\\' OR CommandLine LIKE '% —i:%' ESCAPE '\\' OR CommandLine LIKE '% ―i:%' ESCAPE '\\')) AND (NOT COALESCE((CommandLine LIKE '% -n %' ESCAPE '\\' OR CommandLine LIKE '% /n %' ESCAPE '\\' OR CommandLine LIKE '% –n %' ESCAPE '\\' OR CommandLine LIKE '% —n %' ESCAPE '\\' OR CommandLine LIKE '% ―n %' ESCAPE '\\'), 0))))"
+    }
+   }
+  },
+  "rules/windows/process_creation/proc_creation_win_rundll32_parent_explorer.yml": {
+   "P1 firings": [
+    16,
+    16
+   ],
+   "gained": 0,
+   "lost": 0,
+   "P1 firings paired": [
+    1,
+    1
+   ],
+   "paired gained": 0,
+   "paired lost": 0,
+   "status": {
+    "P2b paired": [
+     "lost",
+     "kept"
+    ]
+   },
+   "lost firings": {
+    "P2b paired": [
+     1,
+     0
+    ]
+   },
+   "cause": {
+    "status": [
+     "evaluated",
+     "evaluated"
+    ],
+    "eval_error_1.2.4": null,
+    "audit": "only the wrapping of NOT",
+    "primary": "only the wrapping of NOT"
+   }
+  },
+  "rules/windows/process_creation/proc_creation_win_rundll32_susp_activity.yml": {
+   "P1 firings": [
+    25,
+    26
+   ],
+   "gained": 1,
+   "lost": 0,
+   "P1 firings paired": [
+    9,
+    10
+   ],
+   "paired gained": 1,
+   "paired lost": 0,
+   "status": {},
+   "lost firings": {
+    "P2 paired": [
+     9,
+     10
+    ],
+    "P2b paired": [
+     9,
+     10
+    ]
+   },
+   "cause": {
+    "status": [
+     "evaluated",
+     "evaluated"
+    ],
+    "eval_error_1.2.4": null,
+    "audit": "only the wrapping of NOT",
+    "primary": "only the wrapping of NOT"
+   }
+  },
+  "rules/windows/process_creation/proc_creation_win_rundll32_uncommon_dll_extension.yml": {
+   "P1 firings": [
+    16,
+    17
+   ],
+   "gained": 1,
+   "lost": 0,
+   "P1 firings paired": [
+    3,
+    4
+   ],
+   "paired gained": 1,
+   "paired lost": 0,
+   "status": {},
+   "lost firings": {
+    "P2 paired": [
+     3,
+     4
+    ],
+    "P2b paired": [
+     3,
+     4
+    ]
+   },
+   "cause": {
+    "status": [
+     "evaluated",
+     "evaluated"
+    ],
+    "eval_error_1.2.4": null,
+    "audit": "only the wrapping of NOT",
+    "primary": "only the wrapping of NOT"
+   }
+  },
+  "rules/windows/process_creation/proc_creation_win_schtasks_creation.yml": {
+   "P1 firings": [
+    21,
+    24
+   ],
+   "gained": 3,
+   "lost": 0,
+   "P1 firings paired": [
+    8,
+    11
+   ],
+   "paired gained": 3,
+   "paired lost": 0,
+   "status": {},
+   "lost firings": {
+    "P2 paired": [
+     8,
+     11
+    ],
+    "P2b paired": [
+     8,
+     11
+    ]
+   },
+   "cause": {
+    "status": [
+     "evaluated",
+     "evaluated"
+    ],
+    "eval_error_1.2.4": null,
+    "audit": "only the wrapping of NOT",
+    "primary": "only the wrapping of NOT"
+   }
+  },
+  "rules/windows/process_creation/proc_creation_win_susp_emoji_usage_in_cli_3.yml": {
+   "P1 firings": [
+    0,
+    1
+   ],
+   "gained": 1,
+   "lost": 0,
+   "P1 firings paired": [
+    0,
+    1
+   ],
+   "paired gained": 1,
+   "paired lost": 0,
+   "status": {
+    "P2 paired": [
+     "not in pool",
+     "lost"
+    ],
+    "P2b paired": [
+     "not in pool",
+     "lost"
+    ],
+    "P3 paired": [
+     "not in pool",
+     "kept"
+    ],
+    "P3 all": [
+     "not in pool",
+     "kept"
+    ]
+   },
+   "lost firings": {
+    "P2 paired": [
+     0,
+     1
+    ],
+    "P2b paired": [
+     0,
+     1
+    ]
+   },
+   "cause": {
+    "status": [
+     "evaluated",
+     "evaluated"
+    ],
+    "eval_error_1.2.4": "D1 t6: Expression tree is too large (maximum depth 1000)",
+    "audit": {
+     "identifiers_only_1.2.4": {},
+     "identifiers_only_2.1.1": {},
+     "boolean": false,
+     "1.2.4": "Channel='Security' AND (EventID=4688 AND (CommandLine LIKE '%🦆%' ESCAPE '\\' OR CommandLine LIKE '%🦅%' ESCAPE '\\' OR CommandLine LIKE '%🦉%' ESCAPE '\\' OR CommandLine LIKE '%🦇%' ESCAPE '\\' OR CommandLine LIKE '%🐺%' ESCAPE '\\' OR CommandLine LIKE '%🐗%' ESCAPE '\\' OR CommandLine LIKE '%🐴%' ESCAPE '\\' OR CommandLine LIKE '%🦄%' ESCAPE '\\' OR CommandLine LIKE '%🐝%' ESCAPE '\\' OR CommandLine LIKE '%🪱%' ESCAPE '\\' OR CommandLine LIKE '%🐛%' ESCAPE '\\' OR CommandLine LIKE '%🦋%' ESCAPE '\\' OR CommandLine LIKE '%🐌%' ESCAPE '\\' OR CommandLine LIKE '%🐞%' ESCAPE '\\' OR CommandLine LIKE '%🐜%' ESCAPE '\\' OR CommandLine LIKE '%🪰%' ESCAPE '\\' OR CommandLine LIKE '%🪲%' ESCAPE '\\' OR CommandLine LIKE '%🪳%' ESCAPE '\\' OR CommandLine LIKE '%🦟%' ESCAPE '\\' OR CommandLine LIKE '%🦗%' ESCAPE '\\' OR CommandLine LIKE '%🕷%' ESCAPE '\\' OR CommandLine LIKE '%🕸%' ESCAPE '\\' OR CommandLine LIKE '%🦂%' ESCAPE '\\' OR CommandLine LIKE '%🐢%' ESCAPE '\\' OR CommandLine LIKE '%🐍%' ESCAPE '\\' OR CommandLine LIKE '%🦎%' ESCAPE '\\' OR CommandLine LIKE '%🦖%' ESCAPE '\\' OR CommandLine LIKE '%🦕%' ESCAPE '\\' OR CommandLine LIKE '%🐙%' ESCAPE '\\' OR CommandLine LIKE '%🦑%' ESCAPE '\\' OR CommandLine LIKE '%🦐%' ESCAPE '\\' OR CommandLine LIKE '%🦞%' ESCAPE '\\' OR CommandLine LIKE '%🦀%' ESCAPE '\\' OR CommandLine LIKE '%🪸%' ESCAPE '\\' OR CommandLine LIKE '%🐡%' ESCAPE '\\' OR CommandLine LIKE '%🐠%' ESCAPE '\\' OR CommandLine LIKE '%🐟%' ESCAPE '\\' OR CommandLine LIKE '%🐬%' ESCAPE '\\' OR CommandLine LIKE '%🐳%' ESCAPE '\\' OR CommandLine LIK",
+     "2.1.1": "Channel='Security' AND (EventID=4688 AND ((CommandLine LIKE '%🦆%' ESCAPE '\\' OR CommandLine LIKE '%🦅%' ESCAPE '\\' OR CommandLine LIKE '%🦉%' ESCAPE '\\' OR CommandLine LIKE '%🦇%' ESCAPE '\\' OR CommandLine LIKE '%🐺%' ESCAPE '\\' OR CommandLine LIKE '%🐗%' ESCAPE '\\' OR CommandLine LIKE '%🐴%' ESCAPE '\\' OR CommandLine LIKE '%🦄%' ESCAPE '\\' OR CommandLine LIKE '%🐝%' ESCAPE '\\' OR CommandLine LIKE '%🪱%' ESCAPE '\\' OR CommandLine LIKE '%🐛%' ESCAPE '\\' OR CommandLine LIKE '%🦋%' ESCAPE '\\' OR CommandLine LIKE '%🐌%' ESCAPE '\\' OR CommandLine LIKE '%🐞%' ESCAPE '\\' OR CommandLine LIKE '%🐜%' ESCAPE '\\' OR CommandLine LIKE '%🪰%' ESCAPE '\\' OR CommandLine LIKE '%🪲%' ESCAPE '\\' OR CommandLine LIKE '%🪳%' ESCAPE '\\' OR CommandLine LIKE '%🦟%' ESCAPE '\\' OR CommandLine LIKE '%🦗%' ESCAPE '\\' OR CommandLine LIKE '%🕷%' ESCAPE '\\' OR CommandLine LIKE '%🕸%' ESCAPE '\\' OR CommandLine LIKE '%🦂%' ESCAPE '\\' OR CommandLine LIKE '%🐢%' ESCAPE '\\' OR CommandLine LIKE '%🐍%' ESCAPE '\\' OR CommandLine LIKE '%🦎%' ESCAPE '\\' OR CommandLine LIKE '%🦖%' ESCAPE '\\' OR CommandLine LIKE '%🦕%' ESCAPE '\\' OR CommandLine LIKE '%🐙%' ESCAPE '\\' OR CommandLine LIKE '%🦑%' ESCAPE '\\' OR CommandLine LIKE '%🦐%' ESCAPE '\\' OR CommandLine LIKE '%🦞%' ESCAPE '\\' OR CommandLine LIKE '%🦀%' ESCAPE '\\' OR CommandLine LIKE '%🪸%' ESCAPE '\\' OR CommandLine LIKE '%🐡%' ESCAPE '\\' OR CommandLine LIKE '%🐠%' ESCAPE '\\' OR CommandLine LIKE '%🐟%' ESCAPE '\\' OR CommandLine LIKE '%🐬%' ESCAPE '\\' OR CommandLine LIKE '%🐳%' ESCAPE '\\' OR CommandLine LI"
+    },
+    "primary": {
+     "identifiers_only_1.2.4": {},
+     "identifiers_only_2.1.1": {},
+     "boolean": false,
+     "1.2.4": "Channel='Microsoft-Windows-Sysmon/Operational' AND (EventID=1 AND (CommandLine LIKE '%🦆%' ESCAPE '\\' OR CommandLine LIKE '%🦅%' ESCAPE '\\' OR CommandLine LIKE '%🦉%' ESCAPE '\\' OR CommandLine LIKE '%🦇%' ESCAPE '\\' OR CommandLine LIKE '%🐺%' ESCAPE '\\' OR CommandLine LIKE '%🐗%' ESCAPE '\\' OR CommandLine LIKE '%🐴%' ESCAPE '\\' OR CommandLine LIKE '%🦄%' ESCAPE '\\' OR CommandLine LIKE '%🐝%' ESCAPE '\\' OR CommandLine LIKE '%🪱%' ESCAPE '\\' OR CommandLine LIKE '%🐛%' ESCAPE '\\' OR CommandLine LIKE '%🦋%' ESCAPE '\\' OR CommandLine LIKE '%🐌%' ESCAPE '\\' OR CommandLine LIKE '%🐞%' ESCAPE '\\' OR CommandLine LIKE '%🐜%' ESCAPE '\\' OR CommandLine LIKE '%🪰%' ESCAPE '\\' OR CommandLine LIKE '%🪲%' ESCAPE '\\' OR CommandLine LIKE '%🪳%' ESCAPE '\\' OR CommandLine LIKE '%🦟%' ESCAPE '\\' OR CommandLine LIKE '%🦗%' ESCAPE '\\' OR CommandLine LIKE '%🕷%' ESCAPE '\\' OR CommandLine LIKE '%🕸%' ESCAPE '\\' OR CommandLine LIKE '%🦂%' ESCAPE '\\' OR CommandLine LIKE '%🐢%' ESCAPE '\\' OR CommandLine LIKE '%🐍%' ESCAPE '\\' OR CommandLine LIKE '%🦎%' ESCAPE '\\' OR CommandLine LIKE '%🦖%' ESCAPE '\\' OR CommandLine LIKE '%🦕%' ESCAPE '\\' OR CommandLine LIKE '%🐙%' ESCAPE '\\' OR CommandLine LIKE '%🦑%' ESCAPE '\\' OR CommandLine LIKE '%🦐%' ESCAPE '\\' OR CommandLine LIKE '%🦞%' ESCAPE '\\' OR CommandLine LIKE '%🦀%' ESCAPE '\\' OR CommandLine LIKE '%🪸%' ESCAPE '\\' OR CommandLine LIKE '%🐡%' ESCAPE '\\' OR CommandLine LIKE '%🐠%' ESCAPE '\\' OR CommandLine LIKE '%🐟%' ESCAPE '\\' OR CommandLine LIKE '%🐬%' ESCAPE '\\' OR CommandLine LIKE '%🐳%' ESCA",
+     "2.1.1": "Channel='Microsoft-Windows-Sysmon/Operational' AND (EventID=1 AND ((CommandLine LIKE '%🦆%' ESCAPE '\\' OR CommandLine LIKE '%🦅%' ESCAPE '\\' OR CommandLine LIKE '%🦉%' ESCAPE '\\' OR CommandLine LIKE '%🦇%' ESCAPE '\\' OR CommandLine LIKE '%🐺%' ESCAPE '\\' OR CommandLine LIKE '%🐗%' ESCAPE '\\' OR CommandLine LIKE '%🐴%' ESCAPE '\\' OR CommandLine LIKE '%🦄%' ESCAPE '\\' OR CommandLine LIKE '%🐝%' ESCAPE '\\' OR CommandLine LIKE '%🪱%' ESCAPE '\\' OR CommandLine LIKE '%🐛%' ESCAPE '\\' OR CommandLine LIKE '%🦋%' ESCAPE '\\' OR CommandLine LIKE '%🐌%' ESCAPE '\\' OR CommandLine LIKE '%🐞%' ESCAPE '\\' OR CommandLine LIKE '%🐜%' ESCAPE '\\' OR CommandLine LIKE '%🪰%' ESCAPE '\\' OR CommandLine LIKE '%🪲%' ESCAPE '\\' OR CommandLine LIKE '%🪳%' ESCAPE '\\' OR CommandLine LIKE '%🦟%' ESCAPE '\\' OR CommandLine LIKE '%🦗%' ESCAPE '\\' OR CommandLine LIKE '%🕷%' ESCAPE '\\' OR CommandLine LIKE '%🕸%' ESCAPE '\\' OR CommandLine LIKE '%🦂%' ESCAPE '\\' OR CommandLine LIKE '%🐢%' ESCAPE '\\' OR CommandLine LIKE '%🐍%' ESCAPE '\\' OR CommandLine LIKE '%🦎%' ESCAPE '\\' OR CommandLine LIKE '%🦖%' ESCAPE '\\' OR CommandLine LIKE '%🦕%' ESCAPE '\\' OR CommandLine LIKE '%🐙%' ESCAPE '\\' OR CommandLine LIKE '%🦑%' ESCAPE '\\' OR CommandLine LIKE '%🦐%' ESCAPE '\\' OR CommandLine LIKE '%🦞%' ESCAPE '\\' OR CommandLine LIKE '%🦀%' ESCAPE '\\' OR CommandLine LIKE '%🪸%' ESCAPE '\\' OR CommandLine LIKE '%🐡%' ESCAPE '\\' OR CommandLine LIKE '%🐠%' ESCAPE '\\' OR CommandLine LIKE '%🐟%' ESCAPE '\\' OR CommandLine LIKE '%🐬%' ESCAPE '\\' OR CommandLine LIKE '%🐳%' ESC"
+    }
+   }
+  },
+  "rules-threat-hunting/windows/process_creation/proc_creation_win_susp_parent_execute_itself.yml": {
+   "P1 firings": [
+    808,
+    1183
+   ],
+   "gained": 375,
+   "lost": 0,
+   "P1 firings paired": [
+    21,
+    96
+   ],
+   "paired gained": 75,
+   "paired lost": 0,
+   "status": {
+    "P2b paired": [
+     "lost",
+     "kept"
+    ]
+   },
+   "lost firings": {
+    "P2 paired": [
+     21,
+     96
+    ]
+   },
+   "cause": {
+    "status": [
+     "evaluated",
+     "evaluated"
+    ],
+    "eval_error_1.2.4": null,
+    "audit": "only the wrapping of NOT",
+    "primary": "only the wrapping of NOT"
+   }
+  },
+  "rules/windows/process_creation/proc_creation_win_susp_shell_spawn_susp_program.yml": {
+   "P1 firings": [
+    40,
+    50
+   ],
+   "gained": 10,
+   "lost": 0,
+   "P1 firings paired": [
+    22,
+    32
+   ],
+   "paired gained": 10,
+   "paired lost": 0,
+   "status": {
+    "P2b paired": [
+     "lost",
+     "kept"
+    ]
+   },
+   "lost firings": {
+    "P2 paired": [
+     22,
+     32
+    ]
+   },
+   "cause": {
+    "status": [
+     "evaluated",
+     "evaluated"
+    ],
+    "eval_error_1.2.4": null,
+    "audit": "only the wrapping of NOT",
+    "primary": "only the wrapping of NOT"
+   }
+  },
+  "rules/windows/process_creation/proc_creation_win_susp_userinit_child.yml": {
+   "P1 firings": [
+    1,
+    2
+   ],
+   "gained": 1,
+   "lost": 0,
+   "P1 firings paired": [
+    0,
+    0
+   ],
+   "paired gained": 0,
+   "paired lost": 0,
+   "status": {},
+   "lost firings": {},
+   "cause": {
+    "status": [
+     "evaluated",
+     "evaluated"
+    ],
+    "eval_error_1.2.4": null,
+    "audit": "only the wrapping of NOT",
+    "primary": "only the wrapping of NOT"
+   }
+  },
+  "rules/windows/process_creation/proc_creation_win_uac_bypass_icmluautil.yml": {
+   "P1 firings": [
+    4,
+    7
+   ],
+   "gained": 3,
+   "lost": 0,
+   "P1 firings paired": [
+    1,
+    1
+   ],
+   "paired gained": 0,
+   "paired lost": 0,
+   "status": {},
+   "lost firings": {},
+   "cause": {
+    "status": [
+     "evaluated",
+     "evaluated"
+    ],
+    "eval_error_1.2.4": null,
+    "audit": "only the wrapping of NOT",
+    "primary": "only the wrapping of NOT"
+   }
+  },
+  "rules/windows/process_creation/proc_creation_win_uac_bypass_wsreset.yml": {
+   "P1 firings": [
+    1,
+    2
+   ],
+   "gained": 1,
+   "lost": 0,
+   "P1 firings paired": [
+    0,
+    0
+   ],
+   "paired gained": 0,
+   "paired lost": 0,
+   "status": {},
+   "lost firings": {},
+   "cause": {
+    "status": [
+     "evaluated",
+     "evaluated"
+    ],
+    "eval_error_1.2.4": null,
+    "audit": "only the wrapping of NOT",
+    "primary": "only the wrapping of NOT"
+   }
+  },
+  "rules-threat-hunting/windows/process_creation/proc_creation_win_wmic_recon_system_info.yml": {
+   "P1 firings": [
+    63,
+    87
+   ],
+   "gained": 24,
+   "lost": 0,
+   "P1 firings paired": [
+    39,
+    63
+   ],
+   "paired gained": 24,
+   "paired lost": 0,
+   "status": {},
+   "lost firings": {
+    "P2 paired": [
+     39,
+     63
+    ],
+    "P2b paired": [
+     39,
+     63
+    ]
+   },
+   "cause": {
+    "status": [
+     "evaluated",
+     "evaluated"
+    ],
+    "eval_error_1.2.4": null,
+    "audit": "only the wrapping of NOT",
+    "primary": "only the wrapping of NOT"
+   }
+  },
+  "rules/windows/process_creation/proc_creation_win_wmiprvse_spawning_process.yml": {
+   "P1 firings": [
+    56,
+    72
+   ],
+   "gained": 16,
+   "lost": 0,
+   "P1 firings paired": [
+    34,
+    45
+   ],
+   "paired gained": 11,
+   "paired lost": 0,
+   "status": {
+    "P2b paired": [
+     "lost",
+     "kept"
+    ]
+   },
+   "lost firings": {
+    "P2 paired": [
+     34,
+     45
+    ]
+   },
+   "cause": {
+    "status": [
+     "evaluated",
+     "evaluated"
+    ],
+    "eval_error_1.2.4": null,
+    "audit": "only the wrapping of NOT",
+    "primary": "only the wrapping of NOT"
+   }
+  },
+  "rules/windows/registry/registry_delete/registry_delete_removal_com_hijacking_registry_key.yml": {
+   "P1 firings": [
+    4,
+    2
+   ],
+   "gained": 0,
+   "lost": 2,
+   "P1 firings paired": [
+    4,
+    2
+   ],
+   "paired gained": 0,
+   "paired lost": 2,
+   "status": {},
+   "lost firings": {
+    "P2 paired": [
+     4,
+     2
+    ],
+    "P2b paired": [
+     4,
+     2
+    ],
+    "P3 paired": [
+     3,
+     1
+    ],
+    "P3 all": [
+     3,
+     1
+    ]
+   },
+   "cause": {
+    "status": [
+     "evaluated",
+     "evaluated"
+    ],
+    "eval_error_1.2.4": null,
+    "primary": {
+     "identifiers_only_1.2.4": {},
+     "identifiers_only_2.1.1": {
+      "EventType": 2
+     },
+     "boolean": false,
+     "1.2.4": "Channel='Microsoft-Windows-Sysmon/Operational' AND (EventID=12 AND (TargetObject LIKE '%\\\\shell\\\\open\\\\command' ESCAPE '\\' AND (NOT (Image LIKE '%C:\\\\Windows\\\\explorer.exe' ESCAPE '\\' OR Image LIKE 'C:\\\\Windows\\\\system32\\\\svchost.exe' ESCAPE '\\' OR (Image LIKE 'C:\\\\Windows\\\\System32\\\\msiexec.exe' ESCAPE '\\' OR Image LIKE 'C:\\\\Windows\\\\SysWOW64\\\\msiexec.exe' ESCAPE '\\') OR (Image LIKE 'C:\\\\Program Files\\\\%' ESCAPE '\\' OR Image LIKE 'C:\\\\Program Files (x86)\\\\%' ESCAPE '\\') OR Image LIKE 'C:\\\\Windows\\\\System32\\\\OpenWith.exe' ESCAPE '\\')) AND (NOT ((Image LIKE '%\\\\Dropbox.exe' ESCAPE '\\' AND TargetObject LIKE '%\\\\Dropbox.%' ESCAPE '\\') OR (Image LIKE '%\\\\AppData\\\\Local\\\\Temp\\\\Wireshark\\_uninstaller.exe' ESCAPE '\\' AND TargetObject LIKE '%\\\\wireshark-capture-file\\\\%' ESCAPE '\\') OR (Image LIKE '%peazip%' ESCAPE '\\' AND TargetObject LIKE '%\\\\PeaZip.%' ESCAPE '\\') OR (Image LIKE '%\\\\Everything.exe' ESCAPE '\\' AND TargetObject LIKE '%\\\\Everything.%' ESCAPE '\\') OR Image LIKE 'C:\\\\Windows\\\\Installer\\\\MSI%' ESCAPE '\\' OR (Image LIKE 'C:\\\\Program Files (x86)\\\\Java\\\\%' ESCAPE '\\' AND Image LIKE '%\\\\installer.exe' ESCAPE '\\' AND TargetObject LIKE '%\\\\Classes\\\\WOW6432Node\\\\CLSID\\\\{4299124F-F2C3-41b4-9C73-9236B2AD0E8F}%' ESCAPE '\\') OR Image LIKE '%\\\\Microsoft\\\\EdgeUpdate\\\\Install%' ESCAPE '\\' OR ((Image LIKE 'C:\\\\Program Files (x86)\\\\Avira\\\\Antivirus\\\\' ESCAPE '\\' OR Image LIKE 'C:\\\\Program Files\\\\Avira\\\\Antivirus\\\\' ESCAPE '\\') AND (TargetObject LIKE '%\\\\CLSID\\\\{305CA226-D286-468e-B848-2B",
+     "2.1.1": "Channel='Microsoft-Windows-Sysmon/Operational' AND ((EventID=12 AND (EventType='DeleteKey' OR EventType='DeleteValue')) AND (TargetObject LIKE '%\\\\shell\\\\open\\\\command' ESCAPE '\\' AND (NOT COALESCE((Image LIKE '%C:\\\\Windows\\\\explorer.exe' ESCAPE '\\' OR Image LIKE 'C:\\\\Windows\\\\system32\\\\svchost.exe' ESCAPE '\\' OR (Image LIKE 'C:\\\\Windows\\\\System32\\\\msiexec.exe' ESCAPE '\\' OR Image LIKE 'C:\\\\Windows\\\\SysWOW64\\\\msiexec.exe' ESCAPE '\\') OR (Image LIKE 'C:\\\\Program Files\\\\%' ESCAPE '\\' OR Image LIKE 'C:\\\\Program Files (x86)\\\\%' ESCAPE '\\') OR Image LIKE 'C:\\\\Windows\\\\System32\\\\OpenWith.exe' ESCAPE '\\'), 0)) AND (NOT COALESCE(((Image LIKE '%\\\\Dropbox.exe' ESCAPE '\\' AND TargetObject LIKE '%\\\\Dropbox.%' ESCAPE '\\') OR (Image LIKE '%\\\\AppData\\\\Local\\\\Temp\\\\Wireshark\\_uninstaller.exe' ESCAPE '\\' AND TargetObject LIKE '%\\\\wireshark-capture-file\\\\%' ESCAPE '\\') OR (Image LIKE '%peazip%' ESCAPE '\\' AND TargetObject LIKE '%\\\\PeaZip.%' ESCAPE '\\') OR (Image LIKE '%\\\\Everything.exe' ESCAPE '\\' AND TargetObject LIKE '%\\\\Everything.%' ESCAPE '\\') OR Image LIKE 'C:\\\\Windows\\\\Installer\\\\MSI%' ESCAPE '\\' OR (Image LIKE 'C:\\\\Program Files (x86)\\\\Java\\\\%' ESCAPE '\\' AND Image LIKE '%\\\\installer.exe' ESCAPE '\\' AND TargetObject LIKE '%\\\\Classes\\\\WOW6432Node\\\\CLSID\\\\{4299124F-F2C3-41b4-9C73-9236B2AD0E8F}%' ESCAPE '\\') OR Image LIKE '%\\\\Microsoft\\\\EdgeUpdate\\\\Install%' ESCAPE '\\' OR ((Image LIKE 'C:\\\\Program Files (x86)\\\\Avira\\\\Antivirus\\\\' ESCAPE '\\' OR Image LIKE 'C:\\\\Program Files\\\\Avira\\\\Antivir"
+    }
+   }
+  },
+  "rules/windows/builtin/appxdeployment_server/win_appxpackaging_server_full_trust_package_installation.yml": {
+   "P1 firings": [
+    0,
+    5
+   ],
+   "gained": 5,
+   "lost": 0,
+   "P1 firings paired": [
+    0,
+    0
+   ],
+   "paired gained": 0,
+   "paired lost": 0,
+   "status": {
+    "P3 all": [
+     "not in pool",
+     "kept"
+    ]
+   },
+   "lost firings": {},
+   "cause": {
+    "status": [
+     "evaluated",
+     "evaluated"
+    ],
+    "eval_error_1.2.4": null,
+    "primary": {
+     "identifiers_only_1.2.4": {},
+     "identifiers_only_2.1.1": {
+      "HasFullTrust": 1
+     },
+     "boolean": true,
+     "1.2.4": "Channel='Microsoft-Windows-AppXDeploymentServer/Operational' AND ((EventID=400 AND HasFullTrust=true) AND (NOT ((PackageSourceUri LIKE 'file:///C:/Program\\%20Files/%' ESCAPE '\\' OR PackageSourceUri LIKE 'file:///C:/Program\\%20Files\\%20(x86)/%' ESCAPE '\\') OR (PackageSourceUri LIKE 'https://go.microsoft.com/fwlink/_linkid%' ESCAPE '\\' OR (PackageSourceUri LIKE '%.cdn.microsoft.com%' ESCAPE '\\' OR PackageSourceUri LIKE '%.cdn.office.net/%' ESCAPE '\\')) OR (CallingProcess LIKE 'sysprep.exe%' ESCAPE '\\' OR CallingProcess LIKE 'svchost.exe,AppReadiness%' ESCAPE '\\'))) AND (NOT (PackageSourceUri LIKE 'x-windowsupdate://%' ESCAPE '\\' OR PackageFullName LIKE 'MicrosoftWindows.Client.%' ESCAPE '\\')))",
+     "2.1.1": "Channel='Microsoft-Windows-AppXDeploymentServer/Operational' AND ((EventID=400 AND (HasFullTrust='true' OR HasFullTrust=1)) AND (NOT COALESCE(((PackageSourceUri LIKE 'file:///C:/Program\\%20Files/%' ESCAPE '\\' OR PackageSourceUri LIKE 'file:///C:/Program\\%20Files\\%20(x86)/%' ESCAPE '\\') OR (PackageSourceUri LIKE 'https://go.microsoft.com/fwlink/_linkid%' ESCAPE '\\' OR (PackageSourceUri LIKE '%.cdn.microsoft.com%' ESCAPE '\\' OR PackageSourceUri LIKE '%.cdn.office.net/%' ESCAPE '\\')) OR (CallingProcess LIKE 'sysprep.exe%' ESCAPE '\\' OR CallingProcess LIKE 'svchost.exe,AppReadiness%' ESCAPE '\\')), 0)) AND (NOT COALESCE((PackageSourceUri LIKE 'x-windowsupdate://%' ESCAPE '\\' OR PackageFullName LIKE 'MicrosoftWindows.Client.%' ESCAPE '\\'), 0)))"
+    }
+   }
+  },
+  "rules/windows/builtin/application/mssqlserver/win_mssql_failed_logon_from_external_network.yml": {
+   "P1 firings": [
+    0,
+    10
+   ],
+   "gained": 10,
+   "lost": 0,
+   "P1 firings paired": [
+    0,
+    0
+   ],
+   "paired gained": 0,
+   "paired lost": 0,
+   "status": {
+    "P3 all": [
+     "not in pool",
+     "kept"
+    ]
+   },
+   "lost firings": {},
+   "cause": {
+    "status": [
+     "evaluated",
+     "evaluated"
+    ],
+    "eval_error_1.2.4": null,
+    "primary": "only the wrapping of NOT"
+   }
+  }
+ },
+ "hand-wrapped vs 2.1.1": {
+  "rules/windows/builtin/appxdeployment_server/win_appxpackaging_server_full_trust_package_installation.yml": [
+   0,
+   5
+  ],
+  "rules/windows/driver_load/driver_load_win_vuln_drivers.yml": [
+   0,
+   4
+  ],
+  "rules/windows/image_load/image_load_side_load_vcruntime140.yml": [
+   5,
+   3
+  ],
+  "rules/windows/network_connection/net_connection_win_adws_unusual_connection.yml": [
+   0,
+   51
+  ],
+  "rules/windows/process_creation/proc_creation_win_regsvr32_flags_anomaly.yml": [
+   11,
+   9
+  ],
+  "rules/windows/process_creation/proc_creation_win_susp_emoji_usage_in_cli_3.yml": [
+   0,
+   1
+  ],
+  "rules/windows/registry/registry_delete/registry_delete_removal_com_hijacking_registry_key.yml": [
+   4,
+   2
+  ]
+ },
+ "other": {
+  "124": {
+   "P3 all": {
+    "measures": {
+     "E0": {
+      "n": 905,
+      "tp": 43,
+      "fp": 0,
+      "fn": 60,
+      "tn": 802,
+      "precision": 1.0,
+      "recall": 0.4175,
+      "accuracy": 0.9337,
+      "f1": 0.589
+     },
+     "E1": {
+      "n": 905,
+      "tp": 43,
+      "fp": 0,
+      "fn": 60,
+      "tn": 802,
+      "precision": 1.0,
+      "recall": 0.4175,
+      "accuracy": 0.9337,
+      "f1": 0.589
+     }
+    },
+    "causes E1": {
+     "FN partial_collection": 60
+    },
+    "pool": 905,
+    "rules_lost": 103,
+    "firings_base": 42711,
+    "firings_lost": 5027,
+    "rules_with_gains": 6,
+    "firings_gained": 1689,
+    "causes": {
+     "event_not_collected": 5027
+    }
+   },
+   "P3 paired": {
+    "measures": {
+     "E0": {
+      "n": 498,
+      "tp": 32,
+      "fp": 0,
+      "fn": 20,
+      "tn": 446,
+      "precision": 1.0,
+      "recall": 0.6154,
+      "accuracy": 0.9598,
+      "f1": 0.7619
+     },
+     "E1": {
+      "n": 498,
+      "tp": 32,
+      "fp": 0,
+      "fn": 20,
+      "tn": 446,
+      "precision": 1.0,
+      "recall": 0.6154,
+      "accuracy": 0.9598,
+      "f1": 0.7619
+     }
+    },
+    "causes E1": {
+     "FN partial_collection": 20
+    },
+    "pool": 498,
+    "rules_lost": 52,
+    "firings_base": 16915,
+    "firings_lost": 3498,
+    "rules_with_gains": 6,
+    "firings_gained": 470,
+    "causes": {
+     "event_not_collected": 3498
+    }
+   },
+   "P2b E1F causes": {
+    "FN field_missing": 4,
+    "FN other": 9,
+    "FN value_mismatch": 19
+   },
+   "P2b causes of lost firings": {
+    "event_not_collected": 14058,
+    "field_unavailable": 1264,
+    "other": 18
+   },
+   "P2b mcnemar (pipeline)": {
+    "E1_only_wrong": 205,
+    "E1F_only_wrong": 0,
+    "discordant": 205,
+    "p_exact_two_sided": 3.889e-62
+   },
+   "prediction firing level": {
+    "profile": "P2b",
+    "baseline": "P1",
+    "scope": "paired",
+    "universe_firings": 1584,
+    "universe_rules": 172,
+    "tp": 1244,
+    "fp": 0,
+    "fn": 20,
+    "tn": 320,
+    "precision": 1.0,
+    "recall": 0.9842,
+    "excluded_other_null_negation": {
+     "firings": 18,
+     "predicted_silenced": 0,
+     "rules": {
+      "rules/windows/process_creation/proc_creation_win_rundll32_parent_explorer.yml": 1,
+      "rules-threat-hunting/windows/process_creation/proc_creation_win_powershell_susp_child_processes.yml": 17
+     }
+    }
+   }
+  },
+  "211": {
+   "P3 all": {
+    "measures": {
+     "E0": {
+      "n": 919,
+      "tp": 47,
+      "fp": 0,
+      "fn": 60,
+      "tn": 812,
+      "precision": 1.0,
+      "recall": 0.4393,
+      "accuracy": 0.9347,
+      "f1": 0.6104
+     },
+     "E1": {
+      "n": 919,
+      "tp": 47,
+      "fp": 0,
+      "fn": 60,
+      "tn": 812,
+      "precision": 1.0,
+      "recall": 0.4393,
+      "accuracy": 0.9347,
+      "f1": 0.6104
+     }
+    },
+    "causes E1": {
+     "FN partial_collection": 60
+    },
+    "pool": 919,
+    "rules_lost": 107,
+    "firings_base": 43849,
+    "firings_lost": 5416,
+    "rules_with_gains": 5,
+    "firings_gained": 1675,
+    "causes": {
+     "event_not_collected": 5410,
+     "other": 6
+    }
+   },
+   "P3 paired": {
+    "measures": {
+     "E0": {
+      "n": 507,
+      "tp": 35,
+      "fp": 0,
+      "fn": 21,
+      "tn": 451,
+      "precision": 1.0,
+      "recall": 0.625,
+      "accuracy": 0.9586,
+      "f1": 0.7692
+     },
+     "E1": {
+      "n": 507,
+      "tp": 35,
+      "fp": 0,
+      "fn": 21,
+      "tn": 451,
+      "precision": 1.0,
+      "recall": 0.625,
+      "accuracy": 0.9586,
+      "f1": 0.7692
+     }
+    },
+    "causes E1": {
+     "FN partial_collection": 21
+    },
+    "pool": 507,
+    "rules_lost": 56,
+    "firings_base": 17341,
+    "firings_lost": 3663,
+    "rules_with_gains": 5,
+    "firings_gained": 458,
+    "causes": {
+     "event_not_collected": 3659,
+     "other": 4
+    }
+   },
+   "P2b E1F causes": {
+    "FN field_missing": 5,
+    "FN other": 3,
+    "FN value_mismatch": 18
+   },
+   "P2b causes of lost firings": {
+    "event_not_collected": 14347,
+    "field_unavailable": 1304
+   },
+   "P2b mcnemar (pipeline)": {
+    "E1_only_wrong": 205,
+    "E1F_only_wrong": 0,
+    "discordant": 205,
+    "p_exact_two_sided": 3.889e-62
+   },
+   "prediction firing level": {
+    "profile": "P2b",
+    "baseline": "P1",
+    "scope": "paired",
+    "universe_firings": 1733,
+    "universe_rules": 181,
+    "tp": 1283,
+    "fp": 0,
+    "fn": 21,
+    "tn": 429,
+    "precision": 1.0,
+    "recall": 0.9839,
+    "excluded_other_null_negation": {
+     "firings": 0,
+     "predicted_silenced": 0,
+     "rules": {}
+    }
+   }
+  }
+ },
+ "rules firing without a profile": 968,
+ "rules with a different L or P": []
+}

@@ -1,0 +1,468 @@
+{
+ "versions": {
+  "pySigma": "2.0.3",
+  "pySigma-backend-sqlite": "2.1.1",
+  "pysigma-pipeline-sysmon": "3.0.0",
+  "pysigma-pipeline-windows": "3.0.0",
+  "python": "3.13.15"
+ },
+ "sqlite": "3.50.4",
+ "status": {
+  "evaluated": 2824,
+  "conversion error": 19,
+  "log source not bound to a channel by the pipelines": 17
+ },
+ "skipped": {
+  "not a Windows rule": 896,
+  "Paper 1 parse error": 1
+ },
+ "eval_errors": [],
+ "seconds": 1048,
+ "probe_types": {
+  "|application|primary": [
+   [
+    "Application",
+    "*"
+   ]
+  ],
+  "|applocker|primary": [
+   [
+    "Microsoft-Windows-AppLocker/EXE and DLL",
+    "*"
+   ],
+   [
+    "Microsoft-Windows-AppLocker/MSI and Script",
+    "*"
+   ],
+   [
+    "Microsoft-Windows-AppLocker/Packaged app-Deployment",
+    "*"
+   ],
+   [
+    "Microsoft-Windows-AppLocker/Packaged app-Execution",
+    "*"
+   ]
+  ],
+  "|appmodel-runtime|primary": [
+   [
+    "Microsoft-Windows-AppModel-Runtime/Admin",
+    "*"
+   ]
+  ],
+  "|appxdeployment-server|primary": [
+   [
+    "Microsoft-Windows-AppXDeploymentServer/Operational",
+    "*"
+   ]
+  ],
+  "|appxpackaging-om|primary": [
+   [
+    "Microsoft-Windows-AppxPackaging/Operational",
+    "*"
+   ]
+  ],
+  "|bits-client|primary": [
+   [
+    "Microsoft-Windows-Bits-Client/Operational",
+    "*"
+   ]
+  ],
+  "|capi2|primary": [
+   [
+    "Microsoft-Windows-CAPI2/Operational",
+    "*"
+   ]
+  ],
+  "|certificateservicesclient-lifecycle-system|primary": [
+   [
+    "Microsoft-Windows-CertificateServicesClient-Lifecycle-System/Operational",
+    "*"
+   ]
+  ],
+  "|codeintegrity-operational|primary": [
+   [
+    "Microsoft-Windows-CodeIntegrity/Operational",
+    "*"
+   ]
+  ],
+  "|diagnosis-scripted|primary": [
+   [
+    "Microsoft-Windows-Diagnosis-Scripted/Operational",
+    "*"
+   ]
+  ],
+  "|dns-client|primary": [
+   [
+    "Microsoft-Windows-DNS Client Events/Operational",
+    "*"
+   ]
+  ],
+  "|dns-server|primary": [
+   [
+    "DNS Server",
+    "*"
+   ]
+  ],
+  "|driver-framework|primary": [
+   [
+    "Microsoft-Windows-DriverFrameworks-UserMode/Operational",
+    "*"
+   ]
+  ],
+  "|firewall-as|primary": [
+   [
+    "Microsoft-Windows-Windows Firewall With Advanced Security/Firewall",
+    "*"
+   ]
+  ],
+  "|iis-configuration|primary": [
+   [
+    "Microsoft-IIS-Configuration/Operational",
+    "*"
+   ]
+  ],
+  "|ldap|primary": [
+   [
+    "Microsoft-Windows-LDAP-Client/Debug",
+    "*"
+   ]
+  ],
+  "|lsa-server|primary": [
+   [
+    "Microsoft-Windows-LSA/Operational",
+    "*"
+   ]
+  ],
+  "|msexchange-management|primary": [
+   [
+    "MSExchange Management",
+    "*"
+   ]
+  ],
+  "|ntlm|primary": [
+   [
+    "Microsoft-Windows-NTLM/Operational",
+    "*"
+   ]
+  ],
+  "|openssh|primary": [
+   [
+    "OpenSSH/Operational",
+    "*"
+   ]
+  ],
+  "|security|primary": [
+   [
+    "Security",
+    "*"
+   ]
+  ],
+  "|security-mitigations|primary": [
+   [
+    "Microsoft-Windows-Security-Mitigations/Kernel Mode",
+    "*"
+   ],
+   [
+    "Microsoft-Windows-Security-Mitigations/User Mode",
+    "*"
+   ]
+  ],
+  "|shell-core|primary": [
+   [
+    "Microsoft-Windows-Shell-Core/Operational",
+    "*"
+   ]
+  ],
+  "|smbclient-security|primary": [
+   [
+    "Microsoft-Windows-SmbClient/Security",
+    "*"
+   ]
+  ],
+  "|smbserver-connectivity|primary": [],
+  "|system|primary": [
+   [
+    "System",
+    "*"
+   ]
+  ],
+  "|taskscheduler|primary": [
+   [
+    "Microsoft-Windows-TaskScheduler/Operational",
+    "*"
+   ]
+  ],
+  "|terminalservices-localsessionmanager|primary": [
+   [
+    "Microsoft-Windows-TerminalServices-LocalSessionManager/Operational",
+    "*"
+   ]
+  ],
+  "|windefend|primary": [
+   [
+    "Microsoft-Windows-Windows Defender/Operational",
+    "*"
+   ]
+  ],
+  "|wmi|primary": [
+   [
+    "Microsoft-Windows-WMI-Activity/Operational",
+    "*"
+   ]
+  ],
+  "create_remote_thread||primary": [
+   [
+    "Microsoft-Windows-Sysmon/Operational",
+    "8"
+   ]
+  ],
+  "create_stream_hash||primary": [
+   [
+    "Microsoft-Windows-Sysmon/Operational",
+    "15"
+   ]
+  ],
+  "dns_query||primary": [
+   [
+    "Microsoft-Windows-Sysmon/Operational",
+    "22"
+   ]
+  ],
+  "driver_load||primary": [
+   [
+    "Microsoft-Windows-Sysmon/Operational",
+    "6"
+   ]
+  ],
+  "file_access||primary": [],
+  "file_change||primary": [
+   [
+    "Microsoft-Windows-Sysmon/Operational",
+    "2"
+   ]
+  ],
+  "file_delete||primary": [
+   [
+    "Microsoft-Windows-Sysmon/Operational",
+    "23"
+   ]
+  ],
+  "file_event||primary": [
+   [
+    "Microsoft-Windows-Sysmon/Operational",
+    "11"
+   ]
+  ],
+  "file_executable_detected||primary": [
+   [
+    "Microsoft-Windows-Sysmon/Operational",
+    "29"
+   ]
+  ],
+  "file_rename||primary": [],
+  "image_load||primary": [
+   [
+    "Microsoft-Windows-Sysmon/Operational",
+    "7"
+   ]
+  ],
+  "network_connection||primary": [
+   [
+    "Microsoft-Windows-Sysmon/Operational",
+    "3"
+   ]
+  ],
+  "pipe_created||primary": [
+   [
+    "Microsoft-Windows-Sysmon/Operational",
+    "17"
+   ],
+   [
+    "Microsoft-Windows-Sysmon/Operational",
+    "18"
+   ]
+  ],
+  "ps_classic_start||primary": [
+   [
+    "Windows PowerShell",
+    "400"
+   ]
+  ],
+  "|powershell-classic|primary": [
+   [
+    "Windows PowerShell",
+    "*"
+   ]
+  ],
+  "ps_classic_provider_start||primary": [
+   [
+    "Windows PowerShell",
+    "600"
+   ]
+  ],
+  "ps_module||primary": [
+   [
+    "Microsoft-Windows-PowerShell/Operational",
+    "4103"
+   ],
+   [
+    "PowerShellCore/Operational",
+    "4103"
+   ]
+  ],
+  "ps_script||primary": [
+   [
+    "Microsoft-Windows-PowerShell/Operational",
+    "4104"
+   ],
+   [
+    "PowerShellCore/Operational",
+    "4104"
+   ]
+  ],
+  "process_access||primary": [
+   [
+    "Microsoft-Windows-Sysmon/Operational",
+    "10"
+   ]
+  ],
+  "process_creation||primary": [
+   [
+    "Microsoft-Windows-Sysmon/Operational",
+    "1"
+   ]
+  ],
+  "process_creation||audit": [
+   [
+    "Security",
+    "4688"
+   ]
+  ],
+  "process_tampering||primary": [
+   [
+    "Microsoft-Windows-Sysmon/Operational",
+    "25"
+   ]
+  ],
+  "raw_access_thread||primary": [
+   [
+    "Microsoft-Windows-Sysmon/Operational",
+    "9"
+   ]
+  ],
+  "registry_add||primary": [
+   [
+    "Microsoft-Windows-Sysmon/Operational",
+    "12"
+   ]
+  ],
+  "registry_delete||primary": [
+   [
+    "Microsoft-Windows-Sysmon/Operational",
+    "12"
+   ]
+  ],
+  "registry_event||primary": [
+   [
+    "Microsoft-Windows-Sysmon/Operational",
+    "12"
+   ],
+   [
+    "Microsoft-Windows-Sysmon/Operational",
+    "13"
+   ],
+   [
+    "Microsoft-Windows-Sysmon/Operational",
+    "14"
+   ]
+  ],
+  "registry_event||audit": [
+   [
+    "Security",
+    "4657"
+   ]
+  ],
+  "registry_set||primary": [
+   [
+    "Microsoft-Windows-Sysmon/Operational",
+    "13"
+   ]
+  ],
+  "registry_set||audit": [
+   [
+    "Security",
+    "4657"
+   ]
+  ],
+  "|sysmon|primary": [
+   [
+    "Microsoft-Windows-Sysmon/Operational",
+    "*"
+   ]
+  ],
+  "sysmon_error||primary": [
+   [
+    "Microsoft-Windows-Sysmon/Operational",
+    "255"
+   ]
+  ],
+  "wmi_event||primary": [
+   [
+    "Microsoft-Windows-Sysmon/Operational",
+    "19"
+   ],
+   [
+    "Microsoft-Windows-Sysmon/Operational",
+    "20"
+   ],
+   [
+    "Microsoft-Windows-Sysmon/Operational",
+    "21"
+   ]
+  ],
+  "registry_add||audit": [
+   [
+    "Security",
+    "4657"
+   ]
+  ],
+  "|dns-server-analytic|primary": [
+   [
+    "Microsoft-Windows-DNS-Server/Analytical",
+    "*"
+   ]
+  ],
+  "|smbclient-connectivity|primary": []
+ },
+ "audit_columns": {
+  "process_creation|OriginalFileName": "OriginalFileName",
+  "process_creation|Image": "NewProcessName",
+  "process_creation|CommandLine": "CommandLine",
+  "process_creation|Description": "Description",
+  "process_creation|CurrentDirectory": "CurrentDirectory",
+  "process_creation|ParentImage": "ParentProcessName",
+  "process_creation|ParentCommandLine": "ParentCommandLine",
+  "process_creation|Product": "Product",
+  "process_creation|Hashes": "Hashes",
+  "process_creation|IntegrityLevel": "IntegrityLevel",
+  "process_creation|Provider_Name": "Provider_Name",
+  "process_creation|Company": "Company",
+  "process_creation|User": "User",
+  "process_creation|FileVersion": "FileVersion",
+  "process_creation|ParentUser": "ParentUser",
+  "process_creation|LogonId": "SubjectLogonId",
+  "registry_add|EventType": null,
+  "registry_add|TargetObject": "ObjectName",
+  "registry_event|Image": "ProcessName",
+  "registry_event|TargetObject": "ObjectName",
+  "registry_event|Details": "NewValue",
+  "registry_event|NewName": null,
+  "registry_event|EventType": null,
+  "registry_event|EventID": null,
+  "registry_set|Details": "NewValue",
+  "registry_set|TargetObject": "ObjectName",
+  "registry_set|Image": "ProcessName",
+  "registry_set|User": null,
+  "process_creation|GrandParentImage": "GrandParentImage"
+ }
+}

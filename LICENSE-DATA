@@ -1,0 +1,46 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Satbayev University
+Licensor: Satbayev University
+
+The Supplementary tables, the figures and the per-rule results of this
+repository, with the reports and documentation that describe them, are licensed
+under the Creative Commons Attribution 4.0 International licence. By folder:
+
+  supplementary/                  the Supplementary tables (Table_S*.csv and
+                                  .tsv) and Figure S1
+  figures_en/                     Figures 3-7 (*.png, *.pdf)
+  core/                           the per-rule measurements and what is derived
+                                  from them (*.csv, *.json, *.txt), the
+                                  reports (*.md)
+  paper1/                         the results of the analyses (*.csv, *.json,
+                                  *.txt, *.log), the text of the Supplementary
+                                  (supplementary.md), the reports (*.md), and
+                                  the same file types in paper1/figures/,
+                                  paper1/field_deletion/, paper1/telemetry/,
+                                  paper1/null_semantics/ and
+                                  paper1/naive_baseline/
+  revision/                       the results of the revision analyses (*.csv,
+                                  *.json, *.txt) and the reports (*.md), in the
+                                  folder and in revision/backend21/,
+                                  revision/review_checks/ and
+                                  revision/semantics/
+
+The code (*.py, and the *.yml files) in every folder is under the MIT licence:
+see LICENSE.
+
+You are free to share and adapt this material for any purpose, including
+commercially, provided you give appropriate credit, link to the licence, and
+indicate whether changes were made. README.md, "How to cite", gives the
+reference.
+
+The full legal code is at https://creativecommons.org/licenses/by/4.0/legalcode
+and the summary at https://creativecommons.org/licenses/by/4.0/ . This file
+states the grant; it does not replace that text, and nothing here narrows it.
+
+Under someone else's terms, and not covered by this licence:
+
+  * The SigmaHQ rules, under the Detection Rule License (DRL) 1.1. The corpus
+    is measured but not included here: it is a separate repository at a pinned
+    commit, recorded in core/pins.py. Some files quote rules or derive from
+    them; NOTICE.md lists these files. The DRL 1.1 applies to that content.

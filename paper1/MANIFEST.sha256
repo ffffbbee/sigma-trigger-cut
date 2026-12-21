@@ -1,0 +1,316 @@
+# Artefact manifest — paper1 and the other folders
+
+SHA-256 of every file outside core/ and the repository root. Any SHA-256 tool verifies it. The corpus is not listed: it is a separate repository,
+pinned by commit in `core/pins.py`. The two manifests do not list themselves.
+
+## figures_en/
+
+| file | bytes | sha256 |
+|---|---:|---|
+| `figures_en/figure3_cut_by_min_s.pdf` | 25785 | `d2bf86b595e5bafd073a6ea435eb9f1849ac46c78f1c8f1d8c91604b2569c2c8` |
+| `figures_en/figure3_cut_by_min_s.png` | 141598 | `1e555aa8c4f901e5a80490355796bd6644750e4877a428bcfb3924d64505d0b3` |
+| `figures_en/figure4_shapes.pdf` | 42068 | `c4a84de43009a12adbcc91e7275ed40ccb47acbd3a8b9a2d3510e86c376af570` |
+| `figures_en/figure4_shapes.png` | 255440 | `0a0a10d7486d47ddc1ee08e5bf25aff7ca745e93661caa45c6a09524ae404067` |
+| `figures_en/figure5_null_model_b.pdf` | 26015 | `3459bcf80c60a412c20525bb4de9d6a86fb464b2e66657ce2efe1be6fe73a632` |
+| `figures_en/figure5_null_model_b.png` | 307660 | `242ac1c70b997be6b095aec284ab04d939122e8e2437cd79a021853cb3cb328b` |
+| `figures_en/figure6_field_deletion.pdf` | 36329 | `02993472bd9bd2d249a01511d5434a2aa867853d1759d66cc12939ea3fc71196` |
+| `figures_en/figure6_field_deletion.png` | 288675 | `4611c1488f0ff213feeb8b4efa6a47438a187750e663c081ee5365fb84bd986f` |
+| `figures_en/figure7_profiles.pdf` | 35085 | `c47a8609b48834d77c0c2492389b77880db71e2d5abcc51ee3949aab5bf53310` |
+| `figures_en/figure7_profiles.png` | 269349 | `c94c428d3474ff96456efbd3f4fe9f3cf44d1b42f82d5cb33eb38c89d046fc97` |
+| `figures_en/make_figures_en.py` | 1182 | `0fe3169f64eb460bed7669db14d1f0a046c5848f8b1510015e13c73bed557f43` |
+
+## figures_ru/
+
+| file | bytes | sha256 |
+|---|---:|---|
+| `figures_ru/make_figures_ru.py` | 23667 | `2964e5ffff37f72ed03639553c7dcecc30afebe4cbce04b6a6064006d9e06f66` |
+
+## paper1/
+
+| file | bytes | sha256 |
+|---|---:|---|
+| `paper1/METRICS.md` | 22643 | `85bb99ae360f691c0dcdb4013d82ad7a9659357c8608ca1b88734dcde3351ed5` |
+| `paper1/REPRODUCE.md` | 17394 | `39b4fb6de5635c9c8917a2a72cdcae8fd31fe7f243b0884d985ecdf1ec4fce32` |
+| `paper1/association.py` | 2261 | `998ec33772a43f16b6cc166ca22b38e7b3060f502c33b9070345290b2976b821` |
+| `paper1/calibrate_2021.py` | 16198 | `ab9b9d9dc96df7aa644fc0fc692e6311274f3b657604491ab4cfcf0cc8624a6b` |
+| `paper1/cut_universe.py` | 3535 | `9bf32bcab6f0ac1dd4dfa1e09fb7885c44f1ba04c5a54d7e56e4d501bf7fb4f9` |
+| `paper1/cut_universe_sizes.csv` | 226 | `64fb4a9e08e404e7a536f941ba8033a02865b9326eef08479ba5e9a4cac56711` |
+| `paper1/filter_cut_resistant.csv` | 25260 | `c5226d88a1662fb0f73bbba741c463e72a8116779d9006192b0d1f2f942ac8a4` |
+| `paper1/filter_cut_resistant.py` | 2987 | `004730851056170c5b0de9af664c936f99a386a1e2624e90f719182fab6445f3` |
+| `paper1/fold_case_and_number.csv` | 3739 | `55f274e5e5c8b730bf33e657882fe66a419acc2a9cd80e59aaf182f2cf1b1e60` |
+| `paper1/fold_case_and_number.py` | 7708 | `7709922e105287150491603e97dab01c03d5f19620c9f64877056ea4dca26f11` |
+| `paper1/make_figures.py` | 23775 | `afe2e0220445c511ffa16bd11042f9faa42dc263988ce6144c25d62121b513c1` |
+| `paper1/make_report.py` | 47545 | `7c0a992f4610cffd9f2aa0b38257d3ddd26c054a5a372bfb2db002858d47b578` |
+| `paper1/modifier_census.csv` | 630 | `048d94d4f0f2d89ca49f9d073cec065041c5135a8f2ed63214132d8c8c665b7b` |
+| `paper1/modifier_census.py` | 4060 | `287eee244c2bc7ad66cc5e55294aee8cfd32ab42c2b76b55e1df97363ec25dc3` |
+| `paper1/null_model.csv` | 7181 | `5920cacfdbcd52d09b10ca23171e7d3b6e90d9db618d35a8c0a54587e5348a5b` |
+| `paper1/null_model.py` | 28477 | `41096a2d1b1a203e97f6250977ffdaa09b269133fe6d26e379b745289fc19893` |
+| `paper1/null_model_per_replicate.csv` | 551705 | `97b1b36ea99758bcd1dcc6b591e4b40ca6e00cdcde33ba49a844ccc0a762dc25` |
+| `paper1/provenance.md` | 18387 | `e227c10e5bbb302db2b7642324a3c73323c670e2706e4cb843e54d20b39cea44` |
+| `paper1/rewrite_cost.csv` | 60556 | `ac41aa7f5a37740ed13a28c96cd53fda9697fb1d69371f888a3f5bb2809c9879` |
+| `paper1/rewrite_cost.py` | 5633 | `a022d41f87b4fedc25821d7bc9d597a53e4db643205b99eba6b9b3cbca9fe3b8` |
+| `paper1/run.py` | 8012 | `8dc89f2040fe658078abe27880286deec38234723fa644e2132531eaac0aac73` |
+| `paper1/supplementary.md` | 58968 | `ea5a636051a787b8dfa77b45e3df26665a1f62f7702e320da7f7d6261faa035a` |
+| `paper1/supplementary_numbers.csv` | 2433 | `a330feb322e3d8d75b9afd5c048539ff7cc052323920ab0c284038cecaba1a5b` |
+| `paper1/supplementary_numbers.py` | 11440 | `466529a597fc042a89d62f0911ca9a37bf4151814632475b4824646417e502f6` |
+
+## paper1/field_deletion/
+
+| file | bytes | sha256 |
+|---|---:|---|
+| `paper1/field_deletion/README.md` | 8395 | `c5423534b71442641e5722525d0f489d4d7b30573fb2ef052829e5fdf2f2f13c` |
+| `paper1/field_deletion/Table_S2_field_deletion_per_variant.csv` | 152733 | `7a84c66f76fbc0f5bf5be69ae7a47264b1246bf78e0bb5dfc177db86a86e66e8` |
+| `paper1/field_deletion/ablation_events.py` | 1539 | `7cde8f789c0d98fc288758257801136ca0d8ff5edb815ee33b53c581f64cf772` |
+| `paper1/field_deletion/ablation_run.py` | 4159 | `82fc8d8112834839497cf4771253d5c757c53e22581293b12dd3510105496354` |
+| `paper1/field_deletion/ablation_sqlite_results.csv` | 79395 | `8baa4f30792cb0293cf898bd6a4fb2056c077ff35e310f4129bb0369d1dc7ce7` |
+| `paper1/field_deletion/docker-compose.yml` | 783 | `da2be7ec817161a361a38849b02e89518f19c1237976a7c16b635f0a6de88c4d` |
+| `paper1/field_deletion/siem_ablation.py` | 13673 | `314af09057fabb296b5de4791e6b83585f0d2cd929c0ec1a5fdafb8047aabf48` |
+| `paper1/field_deletion/siem_ablation_offline_reference.csv` | 141469 | `81b140a64a97bd22f2894ce151f913d875f5c8249b77ddd9cdb48b56ff7d9d38` |
+| `paper1/field_deletion/siem_ablation_results.csv` | 142340 | `c212bc311df3674230a49e494286b73c49297086d88595844d7e134c315c9fc2` |
+| `paper1/field_deletion/versions.txt` | 651 | `d6e1bc4e13d452fc114d7302232be3af61f32463ef20af1f21315b0d9a1687f6` |
+
+## paper1/figures/
+
+| file | bytes | sha256 |
+|---|---:|---|
+| `paper1/figures/figure_data.json` | 2770 | `cdb08b79ba76436aa21c7b1173c282f40e66a4d7340369416f23863ae064736d` |
+
+## paper1/naive_baseline/
+
+| file | bytes | sha256 |
+|---|---:|---|
+| `paper1/naive_baseline/README.md` | 1554 | `7060e00b84de52d17dd6e1fa56fdbc1a287f14bac8c8f2dc69d260662e96e0fd` |
+| `paper1/naive_baseline/naive_baseline.json` | 5595 | `d8017595cd1b88209309bff9d74e0e8a2281ba7e6c242aee20ed72c3ba6864aa` |
+| `paper1/naive_baseline/naive_baseline.py` | 4967 | `aec63dc249e59611f25a058c6f05a2b216258c52a62bd6cd8116271c52775b3e` |
+
+## paper1/null_semantics/
+
+| file | bytes | sha256 |
+|---|---:|---|
+| `paper1/null_semantics/README.md` | 5922 | `7e9a6aeb58a3a1f41e00ccd60954802bd2312bcbed6baf5678b512f8935b998f` |
+| `paper1/null_semantics/compare_with_table_s3.py` | 1136 | `d22aa4b41b54234ffe0fef81e3e6b56c6fbbb0b2525a94f77503690003c842ec` |
+| `paper1/null_semantics/requirements_pysigma-1.5.0.txt` | 417 | `f9e36216e65e6c1545b901612aa14af2c59c8d0bc7dbb5a48bc6cb01bc5e84ee` |
+| `paper1/null_semantics/requirements_pysigma-2.0.3.txt` | 391 | `a01e8bd578c5107e2f090d0742ae6f83bedf28b8a0b9227645f6d8972ce674b3` |
+| `paper1/null_semantics/run_posix_paths.py` | 755 | `f9d716ae62cb84c229bec22a3bee16fef8f0ae42a3416f4f0fb2aaf2fde3377b` |
+| `paper1/null_semantics/semantics_check.py` | 5232 | `16d1ff67942263e08ce67d4a939e75e2068af37f99f439b26b2e02df4ddb446b` |
+
+## paper1/null_semantics/results/pysigma-1.5.0/
+
+| file | bytes | sha256 |
+|---|---:|---|
+| `paper1/null_semantics/results/pysigma-1.5.0/ablation.json` | 72563 | `cfc8dffee1b6326ff8524792da9618bae6ea01b58bec78f82074412000e02997` |
+| `paper1/null_semantics/results/pysigma-1.5.0/ablation_run.log` | 78 | `10a544a91fad2d44ca67bb7bbf6504830c28a7c710833804983c10489245ff6d` |
+| `paper1/null_semantics/results/pysigma-1.5.0/compare_with_table_s3.txt` | 59060 | `773664dfb43e56e763033080f96c4401319983f5e144d840bd58e8221482a6ab` |
+| `paper1/null_semantics/results/pysigma-1.5.0/semantics_check.json` | 172255 | `9cf008eeb48e71735d27afdaf633ceb1aaea190436bcc453a7a6cd7237a31945` |
+| `paper1/null_semantics/results/pysigma-1.5.0/semantics_check.txt` | 4294 | `c102f8ddb62127f147e991f2aa83c145999decb10ccecb2cb56a230dc96ac7cb` |
+
+## paper1/null_semantics/results/pysigma-2.0.3/
+
+| file | bytes | sha256 |
+|---|---:|---|
+| `paper1/null_semantics/results/pysigma-2.0.3/ablation.json` | 107410 | `8350f17b3a5a05b967808eeb41509b7a2ee207909f301730ac461751b44008d9` |
+| `paper1/null_semantics/results/pysigma-2.0.3/ablation_run.log` | 87 | `676d7aa5f3e7769e793ccce73ca0095c48938a26d2b26e142b12cafdf6c20531` |
+| `paper1/null_semantics/results/pysigma-2.0.3/compare_with_table_s3.txt` | 127 | `8a7beda05ad89d965ed5ca3439b0f9d3e23f224319d5cd461057fbf772275b58` |
+| `paper1/null_semantics/results/pysigma-2.0.3/semantics_check.json` | 149664 | `c41b3791ff2d86f32f7ecb1437e83d9cbb76b171add2ecf7e388439a2b1de43c` |
+| `paper1/null_semantics/results/pysigma-2.0.3/semantics_check.txt` | 808 | `8b0a4407a705119c398055ebb99fbf5c193f0d37eb21bf114856ac04a37c8e20` |
+
+## paper1/telemetry/
+
+| file | bytes | sha256 |
+|---|---:|---|
+| `paper1/telemetry/README.md` | 7545 | `c41a024cad3fe18c799949daa804742bf7a78f2ac71c974cb9cd7006973f3a9c` |
+| `paper1/telemetry/datasets.json` | 3213 | `a12358d198ccb2768e22d1fbe24a2249f140e9299e6c8f912dd7facdc5702b58` |
+| `paper1/telemetry/mcnemar_p2b.py` | 3419 | `2e23a726422e4846ee0bb504259f8abe61335cd3e3306fabdbb9c0ac4e52c5f8` |
+| `paper1/telemetry/paths.py` | 3170 | `075fa77e7a9c9543685d626b970edd8202b1a7b8adc45ccc4ab56bb303991d43` |
+| `paper1/telemetry/profiles.json` | 6678 | `fe43106b711dc5f9d924411dbd75d01be33491db1b7efee9af4bdff440ca1e18` |
+| `paper1/telemetry/stage1_addendum.py` | 6835 | `eabaab5d47df18c93415e5f632823b147f0dcb646fb18972615ea2d2f6e8fc6b` |
+| `paper1/telemetry/stage1_d3_estimate.py` | 7616 | `b280bcb6139b1fc1cbb02146761ef9e481a73a9426594d01f917f0948f3340d6` |
+| `paper1/telemetry/stage1_d3_fetch.py` | 6928 | `9c59a55b858e132372c9127f218cfbc528bfdc0174a1ab0c9296fe380863d38b` |
+| `paper1/telemetry/stage1_d3_probe.py` | 6293 | `f92b430fa1acc3b005c2be20eb78b3a2873c0c6ece16fe5563d8728981261264` |
+| `paper1/telemetry/stage1_datasets.py` | 29977 | `0449527f83b33829cbb5ae5623e6c0ebc25b1dc4ef69299b338b75be6a0b1992` |
+| `paper1/telemetry/stage2_profiles.py` | 26188 | `9ed993cb21dbf9368b3580389c81cdd13ceedfa9f57a67a3ce0f6e056bb3ba98` |
+| `paper1/telemetry/stage3_analyse.py` | 35795 | `4a1a3c90111356520c7eeecd7c226e5a4f3940453ab97e9d6191b10ec13b370b` |
+| `paper1/telemetry/stage3_backend2.py` | 17704 | `fd3aac02716ea15889acfc85d25f7c93a7edb8fad5c1f2c9683fde19c1db15c0` |
+| `paper1/telemetry/stage3_evaluate.py` | 15060 | `8f553cfa03c71eefb8c5502184820480c396cca02f9faf78747fafe9ed7c565f` |
+| `paper1/telemetry/stage3_p1_excluded.py` | 6752 | `b48a2d55aa6cff42ed7c5acd04a6dba0f576964a871ee0e7dd00a12f3e399da9` |
+| `paper1/telemetry/stage3b_event_prediction.py` | 59571 | `94ab9a41fff5addcc41ffc5242f9ebdea428641812628138585977a849298dfc` |
+| `paper1/telemetry/stage4_field_deletion.py` | 43065 | `b9da575b87e592674c70ee194b61c7722d35cf7f72313ef96c0972fb88eec6b2` |
+
+## paper1/telemetry/results/
+
+| file | bytes | sha256 |
+|---|---:|---|
+| `paper1/telemetry/results/Table_S6_field_deletion_per_rule.csv` | 197312 | `dc4a33910c038a2743f78957ef104b89d5d727fd4c2577dbb4328b840c61e5ff` |
+| `paper1/telemetry/results/mcnemar_p2b_per_rule.csv` | 92878 | `22a67a85a0279e73f521119930028cff447f879d40cfd548c35cb0bea052d632` |
+| `paper1/telemetry/results/rule_operability.csv` | 164109 | `8724235cd6dfde44eec3ad7b93d194f64f4a97f0e9b31d03827fe62f6550ebe9` |
+| `paper1/telemetry/results/stage1_addendum.json` | 24791 | `dfad92f2fffcf5cddd34a8a509080b2fceea47803d25137277aab902204c52a1` |
+| `paper1/telemetry/results/stage3_p1_excluded.csv` | 14080 | `baea1fac124a35946f2fba53d893ecaf97fd162837f9b0b08a9a1c18080d16be` |
+| `paper1/telemetry/results/stage3_p1_excluded.json` | 3051 | `0ad35aa5eba412ae59a97aac98c00918d1f96a2fb7ba97e3d43aad04a5ae8a5d` |
+| `paper1/telemetry/results/stage3b_outcomes.csv` | 567108 | `b222760dd845fdba7d681b1ad4d76a5821bff4bde1c6bd8f63927deb7d3b43d3` |
+| `paper1/telemetry/results/stage3b_predictions.csv` | 327106 | `135e96c5557a5fdf19b6f8353759b3682f77ac64c540ce3187a2c78061e50cf4` |
+| `paper1/telemetry/results/stage3b_profile_types.csv` | 521033 | `10c16c4eb8c6c405f22c24d620afebe4d2aa50d184380361d7ddbecc184982fd` |
+| `paper1/telemetry/results/stage3b_rule_types.csv` | 270308 | `8ab0a0d92ed621941f9a39b5d90bc930cb74c657d27c6c2de491fc2a5952a8a6` |
+| `paper1/telemetry/results/stage3b_summary.json` | 392530 | `a181a4e2339971459363931951fce86652520fc63147d1f775961855d01edcec` |
+| `paper1/telemetry/results/stage4_pip_freeze_s4.txt` | 387 | `87026b2db9866b6b84d2128c6232136ad4a0023dba92a89029f355ea59c5958d` |
+| `paper1/telemetry/results/stage4_pip_freeze_s4ref.txt` | 484 | `45b785bae2502b813a6d068711766a7b1a075afb082e158c70b49b91db27f893` |
+
+## revision/
+
+| file | bytes | sha256 |
+|---|---:|---|
+| `revision/active_branch_test.json` | 3987 | `ece9f0e290997e5eb8c7fe968487988e1b916d41edb9ef84fabc83bea5d34d2b` |
+| `revision/active_branch_test.py` | 11517 | `2382640416176f5955bc4752b7bc236c7595fba59648da03309f78089262349f` |
+| `revision/ci_s2_s6.csv` | 1669 | `0d6e9f3fc5cc54f7795067e1a788c51df63d4da34962b2a11f27d85d4dcc5359` |
+| `revision/ci_s2_s6.py` | 8939 | `a839064a07f7b4c5eddaa82b97565bcacf79fbb03a6b2d3853cf8bfe6cdd909c` |
+| `revision/figure_s1_supplementary.py` | 8519 | `21f62bac8bb2a90b0f9ebc0ee5dbc3e62c576c103849654257da711f99ae1f6b` |
+| `revision/implic.json` | 729517 | `2d2f35f7d69441e88cd77844c7dc89ba726a7f7d78bd06b2045b97931de2044b` |
+| `revision/implic.py` | 6264 | `a3c0bb710f18fc399ceb41a8cada8c4725e92e16fdcbf4dcaa8b330792c53a64` |
+| `revision/make_table_s13.py` | 3035 | `2bbee6ee6c0a5484a9c0adbd5d60ae641fa6caa094cb8a98f40aa5046ec9c1f7` |
+| `revision/null_a_block_diag.py` | 8104 | `9b6780ace43c9f72d4e9b5adba52946ee2256aac3d1dbaa275d4f0e7612d9ece` |
+| `revision/null_a_block_diag.txt` | 1807 | `f0456d45b879e45022493678cb6b656b4ff02a416caf6542800eaacb85bc2f43` |
+| `revision/null_b_high_p_and.csv` | 561 | `e8cb01237df0edd420b88dd19f23980c32faa0212359a9f008c05bb91490a793` |
+| `revision/null_b_high_p_and.py` | 5686 | `6395c90b7b500feada2b4609a678b84b219ea5eba951ae24c3875d335b29d3ac` |
+| `revision/null_b_high_p_and_per_replicate.csv` | 12618 | `44d25537d17269157a0d2659e83daf76d5c5846ebc75d99277e4027791b9ae60` |
+| `revision/null_model_100_per_replicate.csv` | 142981 | `3a005397349ce8c00c2dabb700bca0b196d42534be4bc5621472405999a2d12d` |
+| `revision/r12_null_b.csv` | 355 | `73ba836eca8184cd24d52fdc5fa0e08c49255b69bec4c9906c819c6322724a28` |
+| `revision/r12_null_b_per_replicate.csv` | 6838 | `e923a5a30f152a3fa2f0ff48ddd8982fa60d6cffb7384d8240943837fd625797` |
+| `revision/r12_p_and.csv` | 230 | `b5e38aaec8257125e8336aca6ba0955588ae40ba2bdec411ba478cd9ec830227` |
+| `revision/r12_p_and_positive.py` | 7312 | `63f0482e1801b4ec7df8d425654498c25b4f2bb02b3d16015d357664703ae8a3` |
+| `revision/r18_null_b_unified.py` | 12765 | `a7880afa98d54b671ed3bb54da3ad48402493106927683891fe5ca4396616212` |
+| `revision/r18_null_model.csv` | 2378 | `44eed8965e69a60e24a66948957bc352fac1f1935be27eda50f1ec29efea4ae7` |
+| `revision/r18_null_model_per_replicate.csv` | 135205 | `464b2ffbd86bdba029a526f8fac2919a5105c6fe53051205c54fee8687bdfd0e` |
+| `revision/r1_by_population.csv` | 2282 | `8019801ff16de998dbdd6094e39ff1ab692298a3a32bf9db0931103283b8ff51` |
+| `revision/r1_by_population_per_replicate.csv` | 24769 | `d361c726e965022d07ea35a31fe72232f998e8376254c94cf4a7703d30d9dddc` |
+| `revision/r1_single_field_population.py` | 6888 | `1c26a9d8c88fee59053e600b950b4f03a1be42562d355d7dc4a07163e6052e4e` |
+| `revision/r20_binary_node_composition.csv` | 182 | `bcb0bd734b3dca2505a70b9f41090e817cbd5378cae88e88fe7087dee1486291` |
+| `revision/r20_binary_node_composition.py` | 3864 | `751dc38cae893e86d63de8799c73736df3736815c3bc508e1b0b511ffd11ab01` |
+| `revision/t1_results_augmented.csv` | 843578 | `a949f326a2b488091ec1c06cfe53ddb850c5d5ab54fd8306f98f154c723580c4` |
+| `revision/t2_calibration_units.csv` | 1286 | `65ca43718245e68deb969e60d75f7861b244f172c98dad59f28ee505703ddad5` |
+| `revision/t2_calibration_units.json` | 4080 | `037b61ae8242a779b517df6a8de2d1b8723b10957f6c2e2a3b257c0ed8fe60c6` |
+| `revision/t2_calibration_units.py` | 8508 | `ab8f32f100c92328f7acaf917725fff3398fdd334b45ff8220c17350fb3ebacc` |
+| `revision/t3_null_model_ext.py` | 18886 | `114f8a69bdccb92dd78f91b28ef26444697ef436023c343e163dc35dbe72baad` |
+
+## revision/backend21/
+
+| file | bytes | sha256 |
+|---|---:|---|
+| `revision/backend21/CRITERION.md` | 1928 | `8746b3fb3b37e79c1c9ff5807fca8c558700bf2c2755001ef565cb9142e71128` |
+| `revision/backend21/README.md` | 23604 | `13bc2ae1a0ff4bcf6cb7390cee2f7886947a4206c697fcf8ac2892eaf958e815` |
+| `revision/backend21/analyse.py` | 5306 | `410e6af5ed1c248e37589528b9c82df635e32d331b8403e58b6a0b9877811bb4` |
+| `revision/backend21/check_office_hostnames.py` | 1705 | `69bb293fc2827d07a6806bd7d833c1a484280fb23d413c83d91c11a841f5336e` |
+| `revision/backend21/compare.py` | 11420 | `01d2e0a308b408e57ede84fc3f208110266292127c907f8d4cd76d5278378148` |
+| `revision/backend21/independent_count.py` | 2589 | `c8bb2cac3d1a2a8d7df14c52701e089ec41e579e293a14fbe19f35362374836f` |
+| `revision/backend21/make_report.py` | 22679 | `9517abc936cfc3e6d7cd1f52414fd6ad457d38bc673b73eb8155acc8ab329d67` |
+| `revision/backend21/p2b_decomposition.csv` | 1392 | `f4f4fbb00077126c59e87ff9b46857a17be2a65a6fa36db0f0707552e88df3d7` |
+| `revision/backend21/rules_changed.csv` | 8380 | `22371598e474cf26d217e2acd8cbcbbca2afb45fa4fdbb85557560c3e787e3c7` |
+| `revision/backend21/run_211.py` | 6104 | `05ea162fe2cc4d4fc2b2b5a4346512c4e5795c59cf8d2efddceebdb634ff981d` |
+
+## revision/backend21/data/
+
+| file | bytes | sha256 |
+|---|---:|---|
+| `revision/backend21/data/compare.json` | 70371 | `ec00d34e4d02ae21c7ddaff7180f6e682a10757a284418e72fdc3e47e0bc4932` |
+| `revision/backend21/data/independent_count.json` | 341 | `67184ee0b4b5f314bfa8588be1ccd85b1710c11cc6a8e3d984aaf8740790c052` |
+| `revision/backend21/data/run_info.json` | 9053 | `5a96603538763a07c67e98dfdc8dfc130830d30e15dcbda740209dd77052fd0f` |
+
+## revision/backend21/data/analysis_211/
+
+| file | bytes | sha256 |
+|---|---:|---|
+| `revision/backend21/data/analysis_211/predictions.sha256` | 151 | `c0a2a86a7d7f2d42d25150d76ab4010d068184b45ace002da1440ad1c4a672fb` |
+| `revision/backend21/data/analysis_211/rule_operability.csv` | 112713 | `89cdfdeda12a19f0ac738a742645c217b8b6ecbb0ffbd8ddaa3b58d914566554` |
+| `revision/backend21/data/analysis_211/stage3b_outcomes.csv` | 573937 | `0369327c77721e8592de8a19ed3a6650bf2cbaa2cb122c68db9b49bc1236a8b3` |
+| `revision/backend21/data/analysis_211/stage3b_predictions.csv` | 332818 | `96641f4feaf3cd96720a8f886adc188b1f528424902ada406679cb41f35d6001` |
+| `revision/backend21/data/analysis_211/stage3b_rule_types.csv` | 274175 | `4d616c0377e86523f362f136f5d96ba883d50128ffec96db80715c5101a598bb` |
+| `revision/backend21/data/analysis_211/stage3b_summary.json` | 381739 | `15c3dc624fbd5c452fa1d33dd8823378740eedaf6c2d832bf9bb63445db598a3` |
+| `revision/backend21/data/analysis_211/types_info.json` | 4148 | `910a257507c85de29d4ba0158e4fcd196cb5ba5e724fddffe8d4bdceacff0c75` |
+
+## revision/review_checks/
+
+| file | bytes | sha256 |
+|---|---:|---|
+| `revision/review_checks/README.md` | 8566 | `b61cedde8ea901da6984894706685ce7519a3c28b23e5de72e34b93e89124e2c` |
+| `revision/review_checks/atom_vs_field_cut.csv` | 336625 | `6aa1d0060510910e4d0047252995bffe4a50f25b8e53d8816db39ba9f9453967` |
+| `revision/review_checks/excluded_rule_uncapped.json` | 451 | `2436d85cb1026818ffb0447ebfbeae2faece3a298ce76d739f63b2b992dffcfe` |
+| `revision/review_checks/min_s_314.csv` | 35458 | `4e2f163c7e798c4a9d88d2499deb1bc5fdde54b17383145e52b687c0d620e334` |
+| `revision/review_checks/min_s_exhaustive.csv` | 37273 | `34dfda49c82b557ad4a71203cd4f6251b45b0dd8f6f9f87c63eda99936064a81` |
+| `revision/review_checks/min_s_exhaustive.py` | 5992 | `74d9211e289d5bc163d9e64c3e916aa9cf46aab02bac49d245176f01527a9fa1` |
+| `revision/review_checks/results.json` | 6559 | `4b0ebb0a0f3067161329cfd9acbd8a283bf4d64ad090fce381e1a07003885b14` |
+| `revision/review_checks/review_checks.py` | 16812 | `9609577a45665b963a9af358cb289df9ae61e0b5a0e71a1faddf53982297a909` |
+
+## revision/semantics/
+
+| file | bytes | sha256 |
+|---|---:|---|
+| `revision/semantics/README.md` | 9153 | `3cf71a1f88756335d7f43ea1fe82a33def6659994993b909da75dd66a8257680` |
+| `revision/semantics/compare.json` | 19630 | `6fbbfde2b705576f98ef142b354946769c2f259f0b36040c1d1d70bbec1b789c` |
+| `revision/semantics/compare.py` | 8796 | `d679f2b8828e795a4af50ab7e3bb70fe894e2c52a5286d4a35474a9b2e0cd201` |
+| `revision/semantics/not_translation.md` | 4035 | `d669c46cc8780e1428251f94eff69af2f247f53b2d1a5e0c6da67ad4a9c35e8b` |
+| `revision/semantics/not_translation.py` | 1445 | `5104687a0c382e89ef18d965257ad35f0e91fc73f57386e46f168bb6c4ff6b85` |
+| `revision/semantics/not_translation_pysigma-1.5.0.json` | 1418 | `df687761d3caabb709b429acc04633590555546edd22283fa028ab457538f3f5` |
+| `revision/semantics/not_translation_pysigma-2.0.3.json` | 1443 | `a7292b812609602bdc14105cd0a67f2d3316304ab991b29e7f987245ceade02d` |
+| `revision/semantics/oracle.py` | 11844 | `a609cbf99fdd9e6b6330d05052bceba1c2941d0939f4047e45f239abb8916b14` |
+| `revision/semantics/oracle_corpus.csv` | 758584 | `4a5a9003925e05a6b388733e0804a86bb153fb0f6e16110cc6f7ed4e9064bc6d` |
+| `revision/semantics/run_cases.py` | 1420 | `906306433f8ff1302110287a201674a4a82ecdda828652b449bff9c8f5714e48` |
+
+## revision/semantics/cases/
+
+| file | bytes | sha256 |
+|---|---:|---|
+| `revision/semantics/cases/case01.yml` | 85 | `c6c2278364dd1abbcbcb606b114cd7d94c37ffe4e2011c03022d01d7c8a0c3e6` |
+| `revision/semantics/cases/case02.yml` | 103 | `1c53f848c744497c842909c1edf4f461f57c5ed082fadab3a87935326bd41118` |
+| `revision/semantics/cases/case03.yml` | 97 | `2e44e3d439a13ef90940fbf7f446dcd93cb1ea59009719568b068ba48b105f5d` |
+| `revision/semantics/cases/case04.yml` | 96 | `2bad3f0b20a86193c0b21aa9ccbf96a832ab6b8f65558f23621310c677356cb1` |
+| `revision/semantics/cases/case05.yml` | 104 | `600963b77c24113c1e3d3b7b5f4f4400400e915dbad77b11ea5f1eb53d03f208` |
+| `revision/semantics/cases/case06.yml` | 117 | `b5916bf325b507885b00d0a2adea9f6bc5864a3e69b1472405dea8c6c021bcd0` |
+| `revision/semantics/cases/case07.yml` | 122 | `f9440a125cc2b1467cb90c428a9e1133dcfb4b0ef6e7b8272c8413a46974fdb5` |
+| `revision/semantics/cases/case08.yml` | 130 | `e453314559102ca76ec3e21e9c4916d5bc00d3d495f3335c432a14c7ea5b7a42` |
+| `revision/semantics/cases/case09.yml` | 119 | `e070a173db778f83ec83d19d6e1a58b95f67265713c4e70f9b40af08a478f922` |
+| `revision/semantics/cases/case10.yml` | 87 | `48fafe4154788227edd485a54cefd1d81123a8f96751f05d731baa1de914d95b` |
+| `revision/semantics/cases/case11.yml` | 117 | `e5d853a8f2529870e258a1077f4d26f41838b2a6b094afd73742487ac44fe0fe` |
+| `revision/semantics/cases/case12.yml` | 99 | `4fb64d378abe8f560abb18058f5a142421582680b155779eb4116750c075b78f` |
+| `revision/semantics/cases/case13.yml` | 95 | `46f7fc7636ab2602df4e11c819edaadfc6034f6554aab89fb691afd59d677375` |
+| `revision/semantics/cases/case14.yml` | 112 | `e277a2b74c1c2e6347e00d4898f362a6c3d0bee44007695c9e96ba13a0a556a2` |
+| `revision/semantics/cases/expected.json` | 1020 | `ed49ac16b6a1b0b1c5a1faefbb739036b2c3541668e665ae4e389d101b5fb77e` |
+
+## supplementary/
+
+| file | bytes | sha256 |
+|---|---:|---|
+| `supplementary/Figure_S1.pdf` | 41952 | `392a339ecb0ef69e1d8778d9c7c0737e69ab0daa3d3a681163423f0450eb6fab` |
+| `supplementary/Figure_S1.png` | 645298 | `855d11ae7355c5316a7eebb4cb3c41b4de436862973b69a86636daa05318087f` |
+| `supplementary/Table_S1.csv` | 2271 | `b42ff2544af94697adaacafdc835faea64abfe2377c1da743144eae5b5acb804` |
+| `supplementary/Table_S1.tsv` | 1821 | `98c3ec4d9ddca85d72771e8b2e088ad2cf31a3bcae70661957368a8ea4504afd` |
+| `supplementary/Table_S10.csv` | 13185 | `5195426f894f4aaa744bf3167628a56b559a44d2c48ad94320625f514f386999` |
+| `supplementary/Table_S10.tsv` | 12285 | `72d1f33b4a90a48879f2e09bd1eaccb51cdf3c533d0d31c7b323e8efb3d5bad9` |
+| `supplementary/Table_S11.csv` | 286764 | `98b3639cceb286002ad275016525694341239dc159b302c1d958542e86794abc` |
+| `supplementary/Table_S11.tsv` | 228780 | `afafd5fd0e55fd90f8c8182ebc2d3de4e7f6fb8c4b60b47ef74e25f8483a1438` |
+| `supplementary/Table_S12.csv` | 4857 | `68ce2cfe16162e2fe2a6aebdc7bdfa0005ea74a87841c296678c0ac8e6c92a0f` |
+| `supplementary/Table_S12.tsv` | 4277 | `c1359c86f9b4c8954a40e4730470a7918c75cd8d2a2df56ecc5116333fe532ce` |
+| `supplementary/Table_S13.csv` | 4781 | `21aedce8d187b710bbc906e3e35c8b087d2c7dc50032ef73b77e03898cec8dd1` |
+| `supplementary/Table_S13.tsv` | 4298 | `d086aba68fd8d997c541b12cb9bfabdb42afb3a3c6782122b6eb4e0017a0b748` |
+| `supplementary/Table_S2.csv` | 176223 | `4b09d2a04e694df4f238690df5667f83ea985d28261c049f05ad8e184b7605f6` |
+| `supplementary/Table_S2.tsv` | 152733 | `e7c831df15be0ff54ab2dd4e2c0706d48637ecdd466d9b1fc0dc7d8c07241f1b` |
+| `supplementary/Table_S3.csv` | 88952 | `8db40e38891df764164abd350fbe032cebfc06a7c1b048176efaf410c86e26a6` |
+| `supplementary/Table_S3.tsv` | 79395 | `d3ade5f9107627322c9b05595c5d3e0283e90e6c6ed59aed799b660163012d6c` |
+| `supplementary/Table_S4.csv` | 3328 | `83b4ec75d039541f075c1c88237924b6c64dfa276b26f12fbc2d9bd23bec2213` |
+| `supplementary/Table_S4.tsv` | 2728 | `d41a9dffb325f1804335814ce70d71af812d9121f643fb64ccc4a018de46a064` |
+| `supplementary/Table_S5.csv` | 3823 | `9610c48e21607e760ca526f2d52b6366cbc754e12845a825f4bb7b540b2d7288` |
+| `supplementary/Table_S5.tsv` | 3655 | `1d25648cc665df798254ea9a2a21ca3ae12d07a8aa3721163813576442abb5e2` |
+| `supplementary/Table_S6.csv` | 197312 | `dc4a33910c038a2743f78957ef104b89d5d727fd4c2577dbb4328b840c61e5ff` |
+| `supplementary/Table_S6.tsv` | 158672 | `3bafae6bfac6ed9475433b91099e900164e28962d033267a009bfc03341ad5ef` |
+| `supplementary/Table_S7.csv` | 855 | `57bf6ef273008fa19564aefa296dc8a40449d65ecd048eaf1ab7b30ff2cb8d3d` |
+| `supplementary/Table_S7.tsv` | 765 | `f7d2a20e3c8395f7e38c0bc4ddb444f33701ef77cc1daa002a6a214dd8f092d5` |
+| `supplementary/Table_S8.csv` | 4152 | `4cf97780aaebd8b4ddcc2a823602be06978f62cc9b13c00adb8f740876f25fb6` |
+| `supplementary/Table_S8.tsv` | 4012 | `03b9701cb6c74bffe9cfdb0a93e62d50cc2dbb0c45f1e7b1a334ba79d1e8f497` |
+| `supplementary/Table_S9.csv` | 101056 | `e4c233a2992475fa4a0f5f212115217f3d79a452828d256b6084a8906e092860` |
+| `supplementary/Table_S9.tsv` | 90980 | `0e4d764bbf960de74d19cebd80a2dfdb42d6986904940bfc66c5003a6e17296d` |
+| `supplementary/check_tables.py` | 2233 | `d572a42e26492ed41406392f5b45e9525423653c1d02c46a1b82053b637f58b3` |
+
+## tools/
+
+| file | bytes | sha256 |
+|---|---:|---|
+| `tools/check_csv.py` | 5737 | `2a96e0c167e432ffb2de5690dede953c2ae617517cff2ea256c95c9208898ddc` |
+
+210 files.

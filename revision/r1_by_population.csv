@@ -1,0 +1,22 @@
+arm_id,arm,p,population,n,observed_cut1,observed_share,null_mean,null_sd,null_lo,null_hi,replicates
+A_placement_permuted,Null A — placement permuted,,keywords only,78,0,0.00,0.00,0.00,0.00,0.00,100
+A_placement_permuted,Null A — placement permuted,,one field,1425,1425,100.00,100.00,0.00,100.00,100.00,100
+A_placement_permuted,Null A — placement permuted,,one field and keywords,15,14,93.33,24.87,7.21,13.33,46.67,100
+A_placement_permuted,Null A — placement permuted,,two or more fields,2234,2012,90.06,82.02,0.37,81.15,83.35,100
+A_placement_permuted,Null A — placement permuted,,all,3752,3451,91.98,86.92,0.22,86.38,87.69,100
+B_random_tree_corpus_p,Null B — p(AND) = 0.477,0.477181,keywords only,78,0,0.00,0.00,0.00,0.00,0.00,100
+B_random_tree_corpus_p,Null B — p(AND) = 0.477,0.477181,one field,1425,1425,100.00,100.00,0.00,100.00,100.00,100
+B_random_tree_corpus_p,Null B — p(AND) = 0.477,0.477181,one field and keywords,15,14,93.33,25.20,9.87,6.67,53.33,100
+B_random_tree_corpus_p,Null B — p(AND) = 0.477,0.477181,two or more fields,2234,2012,90.06,61.85,1.04,59.36,64.32,100
+B_random_tree_corpus_p,Null B — p(AND) = 0.477,0.477181,all,3752,3451,91.98,74.91,0.62,73.43,76.39,100
+B_random_tree_p50,Null B — p(AND) = 0.5,0.500000,keywords only,78,0,0.00,0.00,0.00,0.00,0.00,100
+B_random_tree_p50,Null B — p(AND) = 0.5,0.500000,one field,1425,1425,100.00,100.00,0.00,100.00,100.00,100
+B_random_tree_p50,Null B — p(AND) = 0.5,0.500000,one field and keywords,15,14,93.33,27.47,9.10,6.67,46.67,100
+B_random_tree_p50,Null B — p(AND) = 0.5,0.500000,two or more fields,2234,2012,90.06,64.31,1.09,61.86,67.68,100
+B_random_tree_p50,Null B — p(AND) = 0.5,0.500000,all,3752,3451,91.98,76.38,0.65,74.92,78.41,100
+B_sens_p0.154,Null B — p(AND) = 0.154,0.154451,keywords only,78,0,0.00,0.00,0.00,0.00,0.00,100
+B_sens_p0.154,Null B — p(AND) = 0.154,0.154451,one field,1425,1425,100.00,100.00,0.00,100.00,100.00,100
+B_sens_p0.154,Null B — p(AND) = 0.154,0.154451,one field and keywords,15,14,93.33,5.80,5.41,0.00,20.00,100
+B_sens_p0.154,Null B — p(AND) = 0.154,0.154451,two or more fields,2234,2012,90.06,20.97,0.78,18.49,22.47,100
+B_sens_p0.154,Null B — p(AND) = 0.154,0.154451,all,3752,3451,91.98,50.49,0.47,49.01,51.39,100
+# no positive atom,,,,4,0,,,,,,

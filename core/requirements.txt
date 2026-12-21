@@ -1,0 +1,18 @@
+# Exact environment used for every figure and table in the manuscript.
+# Python 3.13.9
+pysigma==1.5.0
+# Pulled in by pysigma, but pinned explicitly: pysigma 1.5.0 with pyparsing 3.3.3
+# fails to parse the condition of 52 of the 204 rules of the field-deletion test
+# ("'str' object is not callable"); with 3.3.2 it parses all of them
+# (paper1/null_semantics/README.md). 3.3.2 is the version in
+# core/environment/pip-freeze-verify.txt.
+pyparsing==3.3.2
+PyYAML==6.0.3
+# Install with pip: the PyPI wheel of matplotlib 3.10.6 carries FreeType 2.6.1, and the
+# released figures are byte-identical only with it. A conda build of the same version uses
+# another FreeType, which moves some text labels by a fraction of a point.
+matplotlib==3.10.6
+pytest==8.4.2
+# Pulled in by matplotlib, but pinned explicitly because the raster
+# output of the figure scripts depends on it.
+pillow==12.3.0

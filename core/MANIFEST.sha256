@@ -1,0 +1,78 @@
+# Artefact manifest — core
+
+SHA-256 of every file of core/ and of the repository root: the measure, the verification, and what they
+produce. Any SHA-256 tool verifies it. The corpus is not listed: it is a separate repository,
+pinned by commit in `core/pins.py`. The two manifests do not list themselves.
+
+## code
+
+| file | bytes | sha256 |
+|---|---:|---|
+| `core/check_local_paths.py` | 4738 | `0a3de04d54b2805b04cc361edc38dd2c0aedb7dc3df82719f008b98f12d2088c` |
+| `core/construct_counts.py` | 5236 | `61967d86d6d7d573b6419d70edf0a66c5bc3616450e541c6f09286c2890889d1` |
+| `core/cosat.py` | 7539 | `97613a5b50b246c4f7d85ae5c37b38f310ebce8e403fed812dfbc7b75071b35d` |
+| `core/fetch_2021.py` | 14581 | `640fd16a43369f7d6fdaba37c304cae01ddc1d838889ba3248f79039bbe1e480` |
+| `core/filter_cut.py` | 6558 | `39daffddc633f8d9e107e2d32dd92ebaa923490ff61ccbedb3c43a34831b7f61` |
+| `core/make_definitions.py` | 5600 | `4bef685cfa207e2e6a7d5463055348b4009eb6e98537df30ffa0e4aa93f803a3` |
+| `core/metamorphic.py` | 28188 | `9220ba094ee595be1dc82e66a7d2dc94f401d6e4f8498b34a72c931bf4ad2a48` |
+| `core/minsupport.py` | 24936 | `03459dc7bd07aa37b94d4add49cba0841d29a954379ac0b35367c61c97aa8a15` |
+| `core/pins.py` | 4121 | `e88da0255d4d1c52a7378697f3fb8debf8dc527471126f833f9137dc567bdf6f` |
+| `core/report_format.py` | 3541 | `22574f44a7fc259572e7c9ad215d0eb923e8de52d740537f4fe3cb5455c86b43` |
+| `core/run_core.py` | 10694 | `22b55a9b76bbe1906d7a40299a722318f329f805c9e1d278cbafb9e0289051e4` |
+| `core/run_corpus.py` | 8370 | `adc41575bf41cfec4e14af91dd86d68293561183ee803f511cb2615e3f07b90d` |
+| `core/step3_metrics.py` | 13503 | `4987f088ef173705b634d133421384456208abcd36e21d8f4d1b1d593680e857` |
+| `core/test_cutf.py` | 7353 | `6bc00b5f49eda2ebdec7adea44933ecb1db1f47dee622e538282ca47be87ab35` |
+| `core/test_minsupport.py` | 17408 | `5c719c5140e1fd695a488a28e1df1376856149849ad505ba80e6ab97ca19fc50` |
+| `core/test_modifiers.py` | 9425 | `d605780660b4bafc1e7c1f4d44dcd49b8ebdb2ddf626fe4b8d4052b48614d7a0` |
+| `core/verify_bruteforce.py` | 4615 | `d7e36fc4c7783a29553d80f4d248207b6c04de70e5201651f186e1093bf854bc` |
+| `core/verify_cutf.py` | 4755 | `d9eab21754080f17df79057af2d7a793b54f9517729c5e4b67771dd7a21c1f8d` |
+
+## documentation
+
+| file | bytes | sha256 |
+|---|---:|---|
+| `core/ALGORITHMS.md` | 17674 | `3707f5438b633beb54f6bfb3c5eefa7d445ad5dbc861b8c7d1988e74bea04085` |
+| `core/METRICS.md` | 3245 | `dddf767596530d4b785eef95ea2ba06bb88f6c2e411568271bd070e465015b5c` |
+| `core/README.md` | 7659 | `0c33db955d16177355f1d9f1e8cfe0566008e3646044b2573e54a18133667ebe` |
+| `core/definitions.md` | 15501 | `58fc20d62a9fa687fa0759ac6187d4990422f74a1adf14c5447cfd0845997747` |
+| `core/metamorphic_preregistration.md` | 12883 | `beb2d210df3540de9a65812a41fdc01516ae6bc5880434663e261771218c77f9` |
+| `core/metamorphic_results.md` | 3438 | `fd1151f1c57bcc7d2fa9c6cc76d0a9f4d056aa6f702e5ec980fb179241b6bc74` |
+
+## data
+
+| file | bytes | sha256 |
+|---|---:|---|
+| `core/calibration.json` | 4406 | `f63ead2b2d5509d6689e35562a08f747a392fd608483392fb5ef4154ddc8fd67` |
+| `core/construct_counts.json` | 613 | `2810855759c578d1e7ccab051704292f6d2aaa506da5643f22a5fdccb125d268` |
+| `core/cosat.csv` | 560387 | `c480ff4025c37cae237071337e0dd83ad495d833f41c418cb30966e2d092622e` |
+| `core/local_paths_allowed.txt` | 1329 | `2c9d7d5d61aff916f89e7225eaf3ecdda742ab3625eca66a98bc9a9fe015743c` |
+| `core/manual_check_30.txt` | 13695 | `9bc84f11f5270a5f8982530a0a19be8a195e0ec68a0b1a42c1859e8104a4b6b0` |
+| `core/metamorphic_results_per_rule.csv` | 33028 | `63c9b5f9aef0657506a14529208ffb7fa209ce8dedb8885aa6db4f23c4985859` |
+| `core/metamorphic_sample.json` | 23339 | `3a0380ae69c224cdfed44480b4fe72076e828c9a95446fe63462948eabcd2581` |
+| `core/pinned.sha256` | 163 | `d33a3e34cb0ce2df49509f652b270d3862d264a79a5367640bd5dba0155d9ac0` |
+| `core/requirements.txt` | 884 | `fd9f1625aeacd82bdefff97f180b3c0f613c2ebf9d3711475df40ced8893ad35` |
+| `core/results.csv` | 842327 | `b58c0be8251b8ee032f98290a50a40c63e3941ee8eb0466532bfbb58bc3c261b` |
+
+## environment
+
+| file | bytes | sha256 |
+|---|---:|---|
+| `core/environment/pip-freeze-main.txt` | 32851 | `ca8a3d2a4d6905ebe2301949bd6ebb2414a3cc24671fceabe1f5f29de59f3b85` |
+| `core/environment/pip-freeze-verify-20260907.txt` | 575 | `659348faef5b9beb00e09983973b42b2702b38b8a5dd4ae9b0357bfb8a99ae0a` |
+| `core/environment/pip-freeze-verify.txt` | 564 | `22128b59533a99c33260f129153315e31893de443cb7797718f46489b057e422` |
+| `core/environment/platform.json` | 296 | `61d0dead437c99733a81983add9395751efd0a8747fe61b4578ec2d4fa2fe6ca` |
+
+## the repository
+
+| file | bytes | sha256 |
+|---|---:|---|
+| `.gitattributes` | 432 | `a18828e92570e6871f4896fbb2a2c4662a26cd80444d6ed9762fbfc706fa8fd4` |
+| `.gitignore` | 1179 | `949b18002a5b81a0ba043c1583e20105973b96aaa2847e55772524f962455c85` |
+| `.zenodo.json` | 1345 | `2579d2e005bef4c0f4ab843ee88350918e0ad2488d3f42912e3a6a556d895bb2` |
+| `CITATION.cff` | 1586 | `1bc0c4bf84f2e25a64da87d287ddf2b1c390c5b566949e112b82cf944cb63d4a` |
+| `LICENSE` | 1076 | `a047369eaf3f412e290ed176559b3811785e48c996b282cd6cdd732ec73d288d` |
+| `LICENSE-DATA` | 2534 | `7d5ab5f034a4e6f2f3f91874c823801932f37d187e182d11b33abac216c428aa` |
+| `NOTICE.md` | 40367 | `584761c5a7a9094338b0bac46440bb3bf343c66d48e46bcda222579c7298d00e` |
+| `README.md` | 18248 | `674950ae951753a2c0fb7ed06698e1f32ded7fc427c09131bd295edb4e12f138` |
+
+46 files.

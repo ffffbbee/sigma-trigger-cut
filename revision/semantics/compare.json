@@ -1,0 +1,671 @@
+{
+ "section4": {
+  "rules/web/webserver_generic/web_webshell_regeorg.yml": {
+   "in_task_list": true,
+   "positive_absence_fields": [
+    "cs-referer",
+    "cs-user-agent"
+   ],
+   "main": {
+    "cut": 1,
+    "necessary": [
+     "cs-method",
+     "cs-referer",
+     "cs-uri-query",
+     "cs-user-agent"
+    ],
+    "family": [
+     [
+      "cs-method"
+     ],
+     [
+      "cs-referer"
+     ],
+     [
+      "cs-uri-query"
+     ],
+     [
+      "cs-user-agent"
+     ]
+    ]
+   },
+   "oracle": {
+    "cut": 1,
+    "reason": null,
+    "necessary": [
+     "cs-method",
+     "cs-uri-query"
+    ],
+    "family": [
+     [
+      "cs-method"
+     ],
+     [
+      "cs-uri-query"
+     ]
+    ]
+   },
+   "family_changed": true,
+   "left_family": [
+    [
+     "cs-referer"
+    ],
+    [
+     "cs-user-agent"
+    ]
+   ],
+   "entered_family": []
+  },
+  "rules/windows/create_remote_thread/create_remote_thread_win_hktl_cactustorch.yml": {
+   "in_task_list": true,
+   "positive_absence_fields": [
+    "StartModule"
+   ],
+   "main": {
+    "cut": 1,
+    "necessary": [
+     "SourceImage",
+     "StartModule",
+     "TargetImage"
+    ],
+    "family": [
+     [
+      "SourceImage"
+     ],
+     [
+      "StartModule"
+     ],
+     [
+      "TargetImage"
+     ]
+    ]
+   },
+   "oracle": {
+    "cut": 1,
+    "reason": null,
+    "necessary": [
+     "SourceImage",
+     "TargetImage"
+    ],
+    "family": [
+     [
+      "SourceImage"
+     ],
+     [
+      "TargetImage"
+     ]
+    ]
+   },
+   "family_changed": true,
+   "left_family": [
+    [
+     "StartModule"
+    ]
+   ],
+   "entered_family": []
+  },
+  "rules/cloud/aws/cloudtrail/aws_cloudtrail_bucket_deleted.yml": {
+   "in_task_list": true,
+   "positive_absence_fields": [
+    "errorCode"
+   ],
+   "main": {
+    "cut": 1,
+    "necessary": [
+     "errorCode",
+     "eventName"
+    ],
+    "family": [
+     [
+      "errorCode"
+     ],
+     [
+      "eventName"
+     ]
+    ]
+   },
+   "oracle": {
+    "cut": 1,
+    "reason": null,
+    "necessary": [
+     "eventName"
+    ],
+    "family": [
+     [
+      "eventName"
+     ]
+    ]
+   },
+   "family_changed": true,
+   "left_family": [
+    [
+     "errorCode"
+    ]
+   ],
+   "entered_family": []
+  },
+  "rules/cloud/aws/cloudtrail/aws_cloudtrail_guardduty_detector_deleted_or_updated.yml": {
+   "in_task_list": true,
+   "positive_absence_fields": [
+    "errorCode"
+   ],
+   "main": {
+    "cut": 1,
+    "necessary": [
+     "errorCode",
+     "eventName",
+     "eventSource"
+    ],
+    "family": [
+     [
+      "errorCode"
+     ],
+     [
+      "eventName"
+     ],
+     [
+      "eventSource"
+     ]
+    ]
+   },
+   "oracle": {
+    "cut": 1,
+    "reason": null,
+    "necessary": [
+     "eventName",
+     "eventSource"
+    ],
+    "family": [
+     [
+      "eventName"
+     ],
+     [
+      "eventSource"
+     ]
+    ]
+   },
+   "family_changed": true,
+   "left_family": [
+    [
+     "errorCode"
+    ]
+   ],
+   "entered_family": []
+  },
+  "rules/cloud/aws/cloudtrail/aws_cloudtrail_ssm_malicious_usage.yml": {
+   "in_task_list": true,
+   "positive_absence_fields": [
+    "errorCode"
+   ],
+   "main": {
+    "cut": 1,
+    "necessary": [
+     "errorCode",
+     "eventName",
+     "eventSource"
+    ],
+    "family": [
+     [
+      "errorCode"
+     ],
+     [
+      "eventName"
+     ],
+     [
+      "eventSource"
+     ]
+    ]
+   },
+   "oracle": {
+    "cut": 1,
+    "reason": null,
+    "necessary": [
+     "eventName",
+     "eventSource"
+    ],
+    "family": [
+     [
+      "eventName"
+     ],
+     [
+      "eventSource"
+     ]
+    ]
+   },
+   "family_changed": true,
+   "left_family": [
+    [
+     "errorCode"
+    ]
+   ],
+   "entered_family": []
+  },
+  "rules/cloud/aws/cloudtrail/aws_cloudtrail_vpc_flow_logs_deleted.yml": {
+   "in_task_list": true,
+   "positive_absence_fields": [
+    "errorCode"
+   ],
+   "main": {
+    "cut": 1,
+    "necessary": [
+     "errorCode",
+     "eventName"
+    ],
+    "family": [
+     [
+      "errorCode"
+     ],
+     [
+      "eventName"
+     ]
+    ]
+   },
+   "oracle": {
+    "cut": 1,
+    "reason": null,
+    "necessary": [
+     "eventName"
+    ],
+    "family": [
+     [
+      "eventName"
+     ]
+    ]
+   },
+   "family_changed": true,
+   "left_family": [
+    [
+     "errorCode"
+    ]
+   ],
+   "entered_family": []
+  },
+  "rules/cloud/azure/signin_logs/azure_ad_risky_sign_ins_with_singlefactorauth_from_unknown_devices.yml": {
+   "in_task_list": true,
+   "positive_absence_fields": [
+    "DeviceDetail.trusttype"
+   ],
+   "main": {
+    "cut": 1,
+    "necessary": [
+     "AuthenticationRequirement",
+     "DeviceDetail.trusttype",
+     "RiskState",
+     "Status"
+    ],
+    "family": [
+     [
+      "AuthenticationRequirement"
+     ],
+     [
+      "DeviceDetail.trusttype"
+     ],
+     [
+      "RiskState"
+     ],
+     [
+      "Status"
+     ]
+    ]
+   },
+   "oracle": {
+    "cut": 1,
+    "reason": null,
+    "necessary": [
+     "AuthenticationRequirement",
+     "RiskState",
+     "Status"
+    ],
+    "family": [
+     [
+      "AuthenticationRequirement"
+     ],
+     [
+      "RiskState"
+     ],
+     [
+      "Status"
+     ]
+    ]
+   },
+   "family_changed": true,
+   "left_family": [
+    [
+     "DeviceDetail.trusttype"
+    ]
+   ],
+   "entered_family": []
+  },
+  "rules-threat-hunting/windows/image_load/image_load_win_signed_dll_no_metadata.yml": {
+   "in_task_list": true,
+   "positive_absence_fields": [
+    "Company",
+    "Description",
+    "FileVersion",
+    "OriginalFileName",
+    "Product"
+   ],
+   "main": {
+    "cut": 1,
+    "necessary": [
+     "Company",
+     "Description",
+     "FileVersion",
+     "OriginalFileName",
+     "Product",
+     "SignatureStatus",
+     "Signed"
+    ],
+    "family": [
+     [
+      "Company"
+     ],
+     [
+      "Description"
+     ],
+     [
+      "FileVersion"
+     ],
+     [
+      "OriginalFileName"
+     ],
+     [
+      "Product"
+     ],
+     [
+      "SignatureStatus"
+     ],
+     [
+      "Signed"
+     ]
+    ]
+   },
+   "oracle": {
+    "cut": 1,
+    "reason": null,
+    "necessary": [
+     "SignatureStatus",
+     "Signed"
+    ],
+    "family": [
+     [
+      "SignatureStatus"
+     ],
+     [
+      "Signed"
+     ]
+    ]
+   },
+   "family_changed": true,
+   "left_family": [
+    [
+     "Company"
+    ],
+    [
+     "Description"
+    ],
+    [
+     "FileVersion"
+    ],
+    [
+     "OriginalFileName"
+    ],
+    [
+     "Product"
+    ]
+   ],
+   "entered_family": []
+  },
+  "rules/windows/process_creation/proc_creation_win_vscode_tunnel_execution.yml": {
+   "in_task_list": false,
+   "positive_absence_fields": [
+    "OriginalFileName"
+   ],
+   "main": {
+    "cut": 1,
+    "necessary": [
+     "CommandLine"
+    ],
+    "family": [
+     [
+      "CommandLine"
+     ]
+    ]
+   },
+   "oracle": {
+    "cut": 1,
+    "reason": null,
+    "necessary": [
+     "CommandLine"
+    ],
+    "family": [
+     [
+      "CommandLine"
+     ]
+    ]
+   },
+   "family_changed": false,
+   "left_family": [],
+   "entered_family": []
+  },
+  "rules/windows/process_creation/proc_creation_win_vscode_tunnel_renamed_execution.yml": {
+   "in_task_list": false,
+   "positive_absence_fields": [
+    "OriginalFileName"
+   ],
+   "main": {
+    "cut": 1,
+    "necessary": [
+     "CommandLine"
+    ],
+    "family": [
+     [
+      "CommandLine"
+     ]
+    ]
+   },
+   "oracle": {
+    "cut": 1,
+    "reason": null,
+    "necessary": [
+     "CommandLine"
+    ],
+    "family": [
+     [
+      "CommandLine"
+     ]
+    ]
+   },
+   "family_changed": false,
+   "left_family": [],
+   "entered_family": []
+  }
+ },
+ "rules_with_positive_absence_atoms": [
+  "rules-threat-hunting/windows/image_load/image_load_win_signed_dll_no_metadata.yml",
+  "rules/cloud/aws/cloudtrail/aws_cloudtrail_bucket_deleted.yml",
+  "rules/cloud/aws/cloudtrail/aws_cloudtrail_guardduty_detector_deleted_or_updated.yml",
+  "rules/cloud/aws/cloudtrail/aws_cloudtrail_ssm_malicious_usage.yml",
+  "rules/cloud/aws/cloudtrail/aws_cloudtrail_vpc_flow_logs_deleted.yml",
+  "rules/cloud/azure/signin_logs/azure_ad_risky_sign_ins_with_singlefactorauth_from_unknown_devices.yml",
+  "rules/web/webserver_generic/web_webshell_regeorg.yml",
+  "rules/windows/create_remote_thread/create_remote_thread_win_hktl_cactustorch.yml",
+  "rules/windows/process_creation/proc_creation_win_vscode_tunnel_execution.yml",
+  "rules/windows/process_creation/proc_creation_win_vscode_tunnel_renamed_execution.yml"
+ ],
+ "section5": {
+  "corrected_rules": [
+   "rules-threat-hunting/windows/image_load/image_load_win_signed_dll_no_metadata.yml",
+   "rules/cloud/aws/cloudtrail/aws_cloudtrail_bucket_deleted.yml",
+   "rules/cloud/aws/cloudtrail/aws_cloudtrail_guardduty_detector_deleted_or_updated.yml",
+   "rules/cloud/aws/cloudtrail/aws_cloudtrail_ssm_malicious_usage.yml",
+   "rules/cloud/aws/cloudtrail/aws_cloudtrail_vpc_flow_logs_deleted.yml",
+   "rules/cloud/azure/signin_logs/azure_ad_risky_sign_ins_with_singlefactorauth_from_unknown_devices.yml",
+   "rules/web/webserver_generic/web_webshell_regeorg.yml",
+   "rules/windows/create_remote_thread/create_remote_thread_win_hktl_cactustorch.yml"
+  ],
+  "before": {
+   "distinct_necessary_fields": 300,
+   "rule_field_instances": 5331,
+   "hhi": 0.076992,
+   "rules_with_necessary_field": 3451,
+   "cut_distribution": {
+    "0": 86,
+    "1": 3451,
+    "2": 147,
+    "3": 46,
+    "4": 18,
+    "5": 6,
+    "6": 1,
+    "7": 1,
+    "error: AntichainOverflow": 1
+   }
+  },
+  "after": {
+   "distinct_necessary_fields": 298,
+   "rule_field_instances": 5318,
+   "hhi": 0.077365,
+   "rules_with_necessary_field": 3451,
+   "cut_distribution": {
+    "0": 86,
+    "1": 3451,
+    "2": 147,
+    "3": 46,
+    "4": 18,
+    "5": 6,
+    "6": 1,
+    "7": 1,
+    "error: AntichainOverflow": 1
+   }
+  },
+  "fields_gone": [
+   "DeviceDetail.trusttype",
+   "errorCode"
+  ]
+ },
+ "undefined_cuts_by_oracle_reason": {
+  "keyword_path": 82,
+  "no_positive": 4
+ },
+ "oracle_reasons_corpus": {
+  "defined": 3671,
+  "keyword_path": 82,
+  "no_positive": 4
+ },
+ "corpus_ordinary": {
+  "rules": 3668,
+  "family_mismatches": 3,
+  "examples": [
+   "rules/windows/file/file_delete/file_delete_win_delete_own_image.yml",
+   "rules/windows/process_creation/proc_creation_win_susp_service_tamper.yml",
+   "rules-threat-hunting/windows/process_creation/proc_creation_win_susp_parent_execute_itself.yml"
+  ]
+ },
+ "section6": {
+  "seed": 20261218,
+  "pool": 3584,
+  "sample": [
+   "rules-emerging-threats/2018/TA/Slingshot/win_security_apt_slingshot.yml",
+   "rules-emerging-threats/2019/Malware/Snatch/proc_creation_win_malware_snatch_ransomware.yml",
+   "rules-emerging-threats/2019/TA/MustangPanda/proc_creation_win_apt_mustangpanda.yml",
+   "rules-emerging-threats/2020/Exploits/CVE-2020-10148/web_cve_2020_10148_solarwinds_exploit.yml",
+   "rules-emerging-threats/2020/TA/GALLIUM/proc_creation_win_apt_gallium_iocs.yml",
+   "rules-emerging-threats/2021/Exploits/CVE-2021-41379/proc_creation_win_exploit_cve_2021_41379.yml",
+   "rules-emerging-threats/2021/Malware/Conti/proc_creation_win_malware_conti_ransomware_commands.yml",
+   "rules-emerging-threats/2023/Exploits/CVE-2023-34362-MOVEit-Transfer-Exploit/proc_creation_win_exploit_cve_2023_34362_moveit_transfer_exploitation_activity.yml",
+   "rules-emerging-threats/2023/Exploits/CVE-2023-36874/proc_creation_win_exploit_cve_2023_36874_fake_wermgr.yml",
+   "rules-emerging-threats/2023/Malware/Ursnif/proc_creation_win_malware_ursnif_cmd_redirection.yml",
+   "rules-emerging-threats/2025/Malware/Shai-Hulud/proc_creation_win_mal_shai_hulud_malicious_node_bun_execution.yml",
+   "rules-threat-hunting/windows/file/file_access/file_access_win_susp_unattend_xml.yml",
+   "rules-threat-hunting/windows/powershell/powershell_script/posh_ps_registry_reconnaissance.yml",
+   "rules-threat-hunting/windows/process_creation/proc_creation_win_schtasks_creation_from_susp_parent.yml",
+   "rules-threat-hunting/windows/process_creation/proc_creation_win_susp_elevated_system_shell.yml",
+   "rules-threat-hunting/windows/process_creation/proc_creation_win_susp_event_log_query.yml",
+   "rules-threat-hunting/windows/process_creation/proc_creation_win_winscp_portable_execution.yml",
+   "rules-threat-hunting/windows/registry/registry_set/registry_set_shell_context_menu_tampering.yml",
+   "rules/application/github/audit/github_push_protection_disabled.yml",
+   "rules/cloud/aws/cloudtrail/aws_cloudtrail_security_group_change_loadbalancer.yml",
+   "rules/cloud/aws/cloudtrail/aws_iam_s3browser_templated_s3_bucket_policy_creation.yml",
+   "rules/cloud/azure/identity_protection/azure_identity_protection_anonymous_ip_address.yml",
+   "rules/cloud/azure/identity_protection/azure_identity_protection_inbox_manipulation.yml",
+   "rules/cloud/azure/signin_logs/azure_mfa_denies.yml",
+   "rules/linux/process_creation/proc_creation_lnx_esxcli_syslog_config_change.yml",
+   "rules/linux/process_creation/proc_creation_lnx_install_suspicious_packages.yml",
+   "rules/linux/process_creation/proc_creation_lnx_python_pty_spawn.yml",
+   "rules/linux/process_creation/proc_creation_lnx_rsync_shell_spawn.yml",
+   "rules/linux/process_creation/proc_creation_lnx_susp_pipe_shell.yml",
+   "rules/macos/process_creation/proc_creation_macos_jamf_usage.yml",
+   "rules/macos/process_creation/proc_creation_macos_nscurl_usage.yml",
+   "rules/macos/process_creation/proc_creation_macos_susp_system_network_discovery.yml",
+   "rules/macos/process_creation/proc_creation_macos_tmutil_delete_backup.yml",
+   "rules/web/proxy_generic/proxy_downloadcradle_webdav.yml",
+   "rules/web/proxy_generic/proxy_pwndrop.yml",
+   "rules/windows/builtin/appxdeployment_server/win_appxdeployment_server_appx_package_deployment_failed_signing_requirements.yml",
+   "rules/windows/builtin/certificate_services_client_lifecycle_system/win_certificateservicesclient_lifecycle_system_cert_exported.yml",
+   "rules/windows/builtin/security/win_security_account_discovery.yml",
+   "rules/windows/builtin/security/win_security_susp_failed_logon_reasons.yml",
+   "rules/windows/builtin/system/service_control_manager/win_system_mal_creddumper.yml",
+   "rules/windows/builtin/system/service_control_manager/win_system_service_install_remote_access_software.yml",
+   "rules/windows/builtin/system/service_control_manager/win_system_service_install_tacticalrmm.yml",
+   "rules/windows/create_remote_thread/create_remote_thread_win_susp_uncommon_target_image.yml",
+   "rules/windows/dns_query/dns_query_win_appinstaller.yml",
+   "rules/windows/file/file_delete/file_delete_win_delete_prefetch.yml",
+   "rules/windows/file/file_event/file_event_win_cscript_wscript_dropper.yml",
+   "rules/windows/file/file_event/file_event_win_csharp_compile_artefact.yml",
+   "rules/windows/file/file_event/file_event_win_msdt_susp_directories.yml",
+   "rules/windows/image_load/image_load_dll_sdiageng_load_by_msdt.yml",
+   "rules/windows/image_load/image_load_office_powershell_dll_load.yml",
+   "rules/windows/image_load/image_load_side_load_aruba_networks_virtual_intranet_access.yml",
+   "rules/windows/image_load/image_load_wmic_remote_xsl_scripting_dlls.yml",
+   "rules/windows/network_connection/net_connection_win_domain_notion_api_susp_communication.yml",
+   "rules/windows/network_connection/net_connection_win_domain_telegram_api_non_browser_access.yml",
+   "rules/windows/pipe_created/pipe_created_pua_paexec_default_pipe.yml",
+   "rules/windows/powershell/powershell_module/posh_pm_invoke_obfuscation_obfuscated_iex.yml",
+   "rules/windows/powershell/powershell_script/posh_ps_prompt_credentials.yml",
+   "rules/windows/powershell/powershell_script/posh_ps_wmi_persistence.yml",
+   "rules/windows/powershell/powershell_script/posh_ps_wmimplant.yml",
+   "rules/windows/process_access/proc_access_win_svchost_susp_access_request.yml",
+   "rules/windows/process_creation/proc_creation_win_curl_upload_file_sharing_websites.yml",
+   "rules/windows/process_creation/proc_creation_win_devcon_disable_vmci_driver.yml",
+   "rules/windows/process_creation/proc_creation_win_dll_sideload_vmware_xfer.yml",
+   "rules/windows/process_creation/proc_creation_win_dxcap_arbitrary_binary_execution.yml",
+   "rules/windows/process_creation/proc_creation_win_forfiles_proxy_execution_.yml",
+   "rules/windows/process_creation/proc_creation_win_hktl_c3_rundll32_pattern.yml",
+   "rules/windows/process_creation/proc_creation_win_hktl_crackmapexec_powershell_obfuscation.yml",
+   "rules/windows/process_creation/proc_creation_win_hktl_handlekatz.yml",
+   "rules/windows/process_creation/proc_creation_win_hktl_jlaive_batch_execution.yml",
+   "rules/windows/process_creation/proc_creation_win_hktl_pchunter.yml",
+   "rules/windows/process_creation/proc_creation_win_iis_appcmd_http_logging.yml",
+   "rules/windows/process_creation/proc_creation_win_java_susp_child_process.yml",
+   "rules/windows/process_creation/proc_creation_win_lolbin_utilityfunctions.yml",
+   "rules/windows/process_creation/proc_creation_win_netsh_port_forwarding.yml",
+   "rules/windows/process_creation/proc_creation_win_powershell_add_windows_capability.yml",
+   "rules/windows/process_creation/proc_creation_win_print_dump_sensitive_files.yml",
+   "rules/windows/process_creation/proc_creation_win_pua_kdu_driver_tool.yml",
+   "rules/windows/process_creation/proc_creation_win_pua_nimgrab.yml",
+   "rules/windows/process_creation/proc_creation_win_pua_system_informer.yml",
+   "rules/windows/process_creation/proc_creation_win_reg_direct_asep_registry_keys_modification.yml",
+   "rules/windows/process_creation/proc_creation_win_reg_disable_sec_services.yml",
+   "rules/windows/process_creation/proc_creation_win_regsvr32_remote_share.yml",
+   "rules/windows/process_creation/proc_creation_win_regsvr32_susp_extensions.yml",
+   "rules/windows/process_creation/proc_creation_win_renamed_boinc.yml",
+   "rules/windows/process_creation/proc_creation_win_renamed_gpg4win.yml",
+   "rules/windows/process_creation/proc_creation_win_renamed_paexec.yml",
+   "rules/windows/process_creation/proc_creation_win_rundll32_webdav_client_execution.yml",
+   "rules/windows/process_creation/proc_creation_win_rundll32_without_parameters.yml",
+   "rules/windows/process_creation/proc_creation_win_susp_abusing_debug_privilege.yml",
+   "rules/windows/process_creation/proc_creation_win_susp_arbitrary_shell_execution_via_settingcontent.yml",
+   "rules/windows/process_creation/proc_creation_win_susp_inline_win_api_access.yml",
+   "rules/windows/process_creation/proc_creation_win_susp_nteventlogfile_usage.yml",
+   "rules/windows/process_creation/proc_creation_win_takeown_recursive_own.yml",
+   "rules/windows/process_creation/proc_creation_win_uac_bypass_computerdefaults.yml",
+   "rules/windows/process_creation/proc_creation_win_uac_bypass_dismhost.yml",
+   "rules/windows/process_creation/proc_creation_win_user_shell_folders_registry_modification.yml",
+   "rules/windows/process_creation/proc_creation_win_wmic_service_manipulation.yml",
+   "rules/windows/process_tampering/proc_tampering_susp_process_hollowing.yml",
+   "rules/windows/registry/registry_set/registry_set_hvci_disallowed_images.yml",
+   "rules/windows/registry/registry_set/registry_set_office_access_vbom_tamper.yml"
+  ],
+  "mismatches": []
+ }
+}

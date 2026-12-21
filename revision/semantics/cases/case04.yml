@@ -1,0 +1,7 @@
+title: case 4
+logsource:
+  product: test
+detection:
+  sel:
+    A|exists: false
+  condition: sel

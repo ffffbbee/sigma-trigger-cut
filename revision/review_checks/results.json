@@ -1,0 +1,426 @@
+{
+ "R3.2": {
+  "rules": 314,
+  "equal": 314,
+  "by_reason": {
+   "skip_atoms": 292,
+   "skip_k": 22
+  },
+  "exhaustive": {
+   "equal": 314,
+   "subsets": 4253442,
+   "most_for_one_rule": 1091059,
+   "atoms_max": 4432
+  },
+  "largest": [
+   [
+    "proc_creation_win_curl_download_susp_file_sharing_domains.yml",
+    72,
+    5,
+    1091059,
+    15082603
+   ],
+   [
+    "proc_creation_win_wget_download_susp_file_sharing_domains.yml",
+    71,
+    5,
+    1031347,
+    14051256
+   ],
+   [
+    "proc_creation_lnx_mal_shai_hulud_malicious_npm_package_installation.yml",
+    1093,
+    3,
+    597872,
+    217626138
+   ],
+   [
+    "proc_creation_win_mal_shai_hulud_malicious_npm_package_installation.yml",
+    1093,
+    3,
+    597872,
+    217626138
+   ]
+  ]
+ },
+ "R3.1": {
+  "rule": "rules/windows/process_creation/proc_creation_win_susp_service_tamper.yml",
+  "atoms": 252,
+  "min_S": 3,
+  "cut_F_oracle": 1
+ },
+ "R3.3": {
+  "undecided": 111,
+  "cut": {
+   "1": 108,
+   "2": 3
+  },
+  "rules_with_cut_ge2": [
+   "rules/windows/process_creation/proc_creation_win_renamed_schtasks_execution.yml",
+   "rules/windows/process_creation/proc_creation_win_renamed_sysinternals_procdump.yml",
+   "rules/windows/process_creation/proc_creation_win_wlrmdr_uncommon_child_process.yml"
+  ],
+  "lower": [
+   3451,
+   3756
+  ],
+  "upper": [
+   3454,
+   3756
+  ]
+ },
+ "R1.3": {
+  "event only": {
+   "rules": 299,
+   "E0": [
+    188,
+    0.5712670932278632,
+    0.6836785253677953
+   ],
+   "E1": [
+    197,
+    0.6020812142963421,
+    0.7124598143337062
+   ],
+   "E1+F": [
+    273,
+    0.8751852843510692,
+    0.942410501735943
+   ]
+  },
+  "field and event": {
+   "rules": 125,
+   "E0": [
+    0,
+    0.0,
+    0.029079837136431474
+   ],
+   "E1": [
+    0,
+    0.0,
+    0.029079837136431474
+   ],
+   "E1+F": [
+    122,
+    0.9314636838893293,
+    0.9950230102509472
+   ]
+  },
+  "field only": {
+   "rules": 8,
+   "E0": [
+    0,
+    0.0,
+    0.36941664755281933
+   ],
+   "E1": [
+    0,
+    0.0,
+    0.36941664755281933
+   ],
+   "E1+F": [
+    7,
+    0.4734903291247936,
+    0.9968402764687481
+   ]
+  },
+  "NULL semantics": {
+   "rules": 2,
+   "E0": [
+    0,
+    0.0,
+    0.841886116991581
+   ],
+   "E1": [
+    0,
+    0.0,
+    0.841886116991581
+   ],
+   "E1+F": [
+    0,
+    0.0,
+    0.841886116991581
+   ]
+  },
+  "field lost, with or without event": {
+   "rules": 133,
+   "E0": [
+    0,
+    0.0,
+    0.02735482628404362
+   ],
+   "E1": [
+    0,
+    0.0,
+    0.02735482628404362
+   ],
+   "E1+F": [
+    129,
+    0.9247864795628771,
+    0.9917459388891765
+   ]
+  },
+  "all lost rules": {
+   "rules": 434,
+   "E0": [
+    188,
+    0.3860036345310509,
+    0.4812727942425018
+   ],
+   "E1": [
+    197,
+    0.40637816663578363,
+    0.5020882439235328
+   ],
+   "E1+F": [
+    402,
+    0.8975035385951076,
+    0.9490230365942609
+   ]
+  }
+ },
+ "R1.2": {
+  "no_active_branch_prediction": [
+   50,
+   33
+  ],
+  "deletions": 18601,
+  "confusion": {
+   "D-single": {
+    "cuts": {
+     "tp": 8940,
+     "fp": 0,
+     "fn": 944,
+     "tn": 3927
+    },
+    "cuts + null filters": {
+     "tp": 8940,
+     "fp": 0,
+     "fn": 944,
+     "tn": 3927
+    },
+    "active branch": {
+     "tp": 9849,
+     "fp": 0,
+     "fn": 35,
+     "tn": 3927
+    },
+    "active branch + null filters": {
+     "tp": 9849,
+     "fp": 0,
+     "fn": 35,
+     "tn": 3927
+    },
+    "naive (any positive field)": {
+     "tp": 9884,
+     "fp": 3927,
+     "fn": 0,
+     "tn": 0
+    }
+   },
+   "D-pair": {
+    "cuts": {
+     "tp": 351,
+     "fp": 0,
+     "fn": 209,
+     "tn": 1003
+    },
+    "cuts + null filters": {
+     "tp": 351,
+     "fp": 0,
+     "fn": 209,
+     "tn": 1003
+    },
+    "active branch": {
+     "tp": 559,
+     "fp": 0,
+     "fn": 1,
+     "tn": 1003
+    },
+    "active branch + null filters": {
+     "tp": 559,
+     "fp": 0,
+     "fn": 1,
+     "tn": 1003
+    },
+    "naive (any positive field)": {
+     "tp": 560,
+     "fp": 1003,
+     "fn": 0,
+     "tn": 0
+    }
+   },
+   "D-cut": {
+    "cuts": {
+     "tp": 577,
+     "fp": 0,
+     "fn": 0,
+     "tn": 0
+    },
+    "cuts + null filters": {
+     "tp": 577,
+     "fp": 0,
+     "fn": 0,
+     "tn": 0
+    },
+    "active branch": {
+     "tp": 577,
+     "fp": 0,
+     "fn": 0,
+     "tn": 0
+    },
+    "active branch + null filters": {
+     "tp": 577,
+     "fp": 0,
+     "fn": 0,
+     "tn": 0
+    },
+    "naive (any positive field)": {
+     "tp": 577,
+     "fp": 0,
+     "fn": 0,
+     "tn": 0
+    }
+   },
+   "D-filter": {
+    "cuts": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 384,
+     "tn": 2266
+    },
+    "cuts + null filters": {
+     "tp": 384,
+     "fp": 0,
+     "fn": 0,
+     "tn": 2266
+    },
+    "active branch": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 384,
+     "tn": 2266
+    },
+    "active branch + null filters": {
+     "tp": 384,
+     "fp": 0,
+     "fn": 0,
+     "tn": 2266
+    },
+    "naive (any positive field)": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 384,
+     "tn": 2266
+    }
+   },
+   "all": {
+    "cuts": {
+     "tp": 9868,
+     "fp": 0,
+     "fn": 1537,
+     "tn": 7196
+    },
+    "cuts + null filters": {
+     "tp": 10252,
+     "fp": 0,
+     "fn": 1153,
+     "tn": 7196
+    },
+    "active branch": {
+     "tp": 10985,
+     "fp": 0,
+     "fn": 420,
+     "tn": 7196
+    },
+    "active branch + null filters": {
+     "tp": 11369,
+     "fp": 0,
+     "fn": 36,
+     "tn": 7196
+    },
+    "naive (any positive field)": {
+     "tp": 11021,
+     "fp": 4930,
+     "fn": 384,
+     "tn": 2266
+    }
+   }
+  },
+  "misses_of_the_last_comparison_by_rule": {
+   "net_connection_win_wscript_cscript_local_connection.yml": 3,
+   "proc_creation_win_plink_port_forwarding.yml": 10,
+   "proc_creation_win_susp_parent_execute_itself.yml": 20,
+   "proc_creation_win_mshta_susp_pattern.yml": 3
+  }
+ },
+ "R1.6": {
+  "D-single": {
+   "k": 8940,
+   "n": 9884,
+   "rules": 900,
+   "bootstrap": [
+    0.8865110572032479,
+    0.9203950542310125
+   ],
+   "rules_fully_predicted": [
+    692,
+    0.739937566819401,
+    0.7960678614723868
+   ]
+  },
+  "D-pair": {
+   "k": 351,
+   "n": 560,
+   "rules": 58,
+   "bootstrap": [
+    0.4886597038556341,
+    0.7659636032308904
+   ],
+   "rules_fully_predicted": [
+    38,
+    0.5188026848764369,
+    0.7750990656336785
+   ]
+  }
+ },
+ "R2.2": {
+  "rules": 3670,
+  "cutF1_atom1": 2510,
+  "cutF1_atom_ge2": 941,
+  "cutF_ge2_atom1": 0,
+  "cutF_ge2_atom_ge2": 219
+ },
+ "3.2": {
+  "top5": [
+   [
+    "CommandLine",
+    1117
+   ],
+   [
+    "Image",
+    681
+   ],
+   [
+    "EventID",
+    391
+   ],
+   [
+    "TargetObject",
+    272
+   ],
+   [
+    "TargetFilename",
+    259
+   ]
+  ],
+  "before": [
+   2720,
+   5331
+  ],
+  "after": [
+   2720,
+   5318
+  ]
+ }
+}

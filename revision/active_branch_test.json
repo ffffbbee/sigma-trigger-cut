@@ -1,0 +1,235 @@
+{
+ "first_event": {
+  "regression": {
+   "rules": 18,
+   "events": 18,
+   "robust": [
+    13,
+    18
+   ],
+   "survived": [
+    13,
+    18
+   ],
+   "n_sat_ge2": [
+    13,
+    18
+   ],
+   "n_sat_distribution": {
+    "1": 5,
+    "2": 8,
+    "3": 4,
+    "4": 1
+   },
+   "robust_vs_survived": {
+    "robust=0,survived=0": 5,
+    "robust=1,survived=1": 13
+   }
+  },
+  "telemetry": {
+   "rules": 64,
+   "events": 64,
+   "robust": [
+    25,
+    64
+   ],
+   "survived": [
+    25,
+    64
+   ],
+   "n_sat_ge2": [
+    28,
+    64
+   ],
+   "n_sat_distribution": {
+    "1": 36,
+    "2": 20,
+    "3": 4,
+    "4": 3,
+    "5": 1
+   },
+   "robust_vs_survived": {
+    "robust=0,survived=0": 39,
+    "robust=1,survived=1": 25
+   }
+  },
+  "fisher_robust": 0.016542997272647457,
+  "boot_diff_robust": [
+   0.078125,
+   0.5607638888888888
+  ],
+  "fisher_survived": 0.016542997272647457,
+  "boot_diff_survived": [
+   0.08680555555555558,
+   0.5607638888888888
+  ]
+ },
+ "all_events": {
+  "regression": {
+   "rules": 18,
+   "events": 24,
+   "robust": [
+    19,
+    24
+   ],
+   "survived": [
+    19,
+    24
+   ],
+   "n_sat_ge2": [
+    19,
+    24
+   ],
+   "n_sat_distribution": {
+    "1": 5,
+    "2": 14,
+    "3": 4,
+    "4": 1
+   },
+   "robust_vs_survived": {
+    "robust=0,survived=0": 5,
+    "robust=1,survived=1": 19
+   }
+  },
+  "telemetry": {
+   "rules": 64,
+   "events": 579,
+   "robust": [
+    295,
+    579
+   ],
+   "survived": [
+    295,
+    579
+   ],
+   "n_sat_ge2": [
+    309,
+    579
+   ],
+   "n_sat_distribution": {
+    "1": 270,
+    "2": 187,
+    "3": 77,
+    "4": 22,
+    "5": 22,
+    "6": 1
+   },
+   "robust_vs_survived": {
+    "robust=0,survived=0": 284,
+    "robust=1,survived=1": 295
+   }
+  },
+  "fisher_robust": 0.0066170546861443955,
+  "boot_diff_robust": [
+   0.003895038950389562,
+   0.4766961651917404
+  ],
+  "fisher_survived": 0.0066170546861443955,
+  "boot_diff_survived": [
+   -0.0031565656565656353,
+   0.47790927021696256
+  ]
+ },
+ "shared_rules": {
+  "robust": {
+   "rules": 10,
+   "regression_higher": 5,
+   "telemetry_higher": 3,
+   "ties": 2,
+   "sign_test_p": 0.7265625,
+   "per_rule": {
+    "0ba1da6d-b6ce-4366-828c-18826c9de23e": [
+     0.0,
+     0.25
+    ],
+    "502b42de-4306-40b4-9596-6f590c81f073": [
+     0.0,
+     0.619
+    ],
+    "514e7e3e-b3b4-4a67-af60-be20f139198b": [
+     1.0,
+     1.0
+    ],
+    "54773c5f-f1cc-4703-9126-2f797d96a69d": [
+     1.0,
+     0.833
+    ],
+    "62f7c9bf-9135-49b2-8aeb-1e54a6ecc13c": [
+     1.0,
+     0.81
+    ],
+    "7530cd3d-7671-43e3-b209-976966f6ea48": [
+     1.0,
+     1.0
+    ],
+    "af491bca-e752-4b44-9c86-df5680533dbc": [
+     1.0,
+     0.5
+    ],
+    "bef37fa2-f205-4a7b-b484-0759bfd5f86f": [
+     1.0,
+     0.667
+    ],
+    "d2b749ee-4225-417e-b20e-a8d2193cbb84": [
+     0.0,
+     0.095
+    ],
+    "df55196f-f105-44d3-a675-e9dfb6cc2f2b": [
+     1.0,
+     0.0
+    ]
+   }
+  },
+  "survived": {
+   "rules": 10,
+   "regression_higher": 5,
+   "telemetry_higher": 3,
+   "ties": 2,
+   "sign_test_p": 0.7265625,
+   "per_rule": {
+    "0ba1da6d-b6ce-4366-828c-18826c9de23e": [
+     0.0,
+     0.25
+    ],
+    "502b42de-4306-40b4-9596-6f590c81f073": [
+     0.0,
+     0.619
+    ],
+    "514e7e3e-b3b4-4a67-af60-be20f139198b": [
+     1.0,
+     1.0
+    ],
+    "54773c5f-f1cc-4703-9126-2f797d96a69d": [
+     1.0,
+     0.833
+    ],
+    "62f7c9bf-9135-49b2-8aeb-1e54a6ecc13c": [
+     1.0,
+     0.81
+    ],
+    "7530cd3d-7671-43e3-b209-976966f6ea48": [
+     1.0,
+     1.0
+    ],
+    "af491bca-e752-4b44-9c86-df5680533dbc": [
+     1.0,
+     0.5
+    ],
+    "bef37fa2-f205-4a7b-b484-0759bfd5f86f": [
+     1.0,
+     0.667
+    ],
+    "d2b749ee-4225-417e-b20e-a8d2193cbb84": [
+     0.0,
+     0.095
+    ],
+    "df55196f-f105-44d3-a675-e9dfb6cc2f2b": [
+     1.0,
+     0.0
+    ]
+   }
+  }
+ },
+ "seed": 20261218,
+ "boot": 10000
+}

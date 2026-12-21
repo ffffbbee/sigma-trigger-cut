@@ -1,0 +1,422 @@
+### 1. [A. min|S|=1, cut=1]  registry_set_provisioning_command_abuse.yml
+condition: selection
+COMPUTED: min|S|=1  cut|F|=1  necessary fields=TargetObject  minimal sets=1
+selection:
+  TargetObject|contains: \SOFTWARE\Microsoft\Provisioning\Commands\
+
+### 2. [A. min|S|=1, cut=1]  proc_creation_win_renamed_ftp.yml
+condition: selection_original and not filter_img
+COMPUTED: min|S|=1  cut|F|=1  necessary fields=OriginalFileName  minimal sets=1
+selection_original:
+  OriginalFileName: ftp.exe
+filter_img:
+  Image|endswith: \ftp.exe
+
+### 3. [A. min|S|=1, cut=1]  gcp_service_account_modified.yml
+condition: selection
+COMPUTED: min|S|=1  cut|F|=1  necessary fields=gcp.audit.method_name  minimal sets=5
+selection:
+  gcp.audit.method_name|endswith:
+  - .serviceAccounts.patch
+  - .serviceAccounts.create
+  - .serviceAccounts.update
+  - '...(+2)'
+
+### 4. [A. min|S|=1, cut=1]  azure_app_owner_added.yml
+condition: selection
+COMPUTED: min|S|=1  cut|F|=1  necessary fields=properties.message  minimal sets=1
+selection:
+  properties.message: Add owner to application
+
+### 5. [A. min|S|=1, cut=1]  azure_identity_protection_password_spray.yml
+condition: selection
+COMPUTED: min|S|=1  cut|F|=1  necessary fields=riskEventType  minimal sets=1
+selection:
+  riskEventType: passwordSpray
+
+### 6. [A. min|S|=1, cut=1]  win_security_user_logoff.yml
+condition: selection
+COMPUTED: min|S|=1  cut|F|=1  necessary fields=EventID  minimal sets=2
+selection:
+  EventID:
+  - 4634
+  - 4647
+
+### 7. [A. min|S|=1, cut=1]  azure_firewall_rule_collection_modified_or_deleted.yml
+condition: selection
+COMPUTED: min|S|=1  cut|F|=1  necessary fields=operationName  minimal sets=6
+selection:
+  operationName:
+  - MICROSOFT.NETWORK/AZUREFIREWALLS/APPLICATIONRULECOLLECTIONS/WRITE
+  - MICROSOFT.NETWORK/AZUREFIREWALLS/APPLICATIONRULECOLLECTIONS/DELETE
+  - MICROSOFT.NETWORK/AZUREFIREWALLS/NATRULECOLLECTIONS/WRITE
+  - '...(+3)'
+
+### 8. [B. min|S|>=2, min|F|=1 (illusory depth)]  zeek_dns_nkn.yml
+condition: selection
+COMPUTED: min|S|=2  cut|F|=1  necessary fields=query  minimal sets=1
+selection:
+  query|contains|all:
+  - seed
+  - .nkn.org
+
+### 9. [B. min|S|>=2, min|F|=1 (illusory depth)]  proc_creation_win_malware_darkgate_autoit3_from_susp_parent_and_location.yml
+condition: all of selection_* and not 1 of filter_main_*
+COMPUTED: min|S|=2  cut|F|=1  necessary fields=ParentImage  minimal sets=6
+selection_proc:
+- Image|endswith: \Autoit3.exe
+- OriginalFileName: AutoIt3.exe
+selection_parent:
+  ParentImage|endswith:
+  - \cmd.exe
+  - \KeyScramblerLogon.exe
+  - \msiexec.exe
+filter_main_legit_autoit_location:
+  Image|endswith:
+  - :\Program Files (x86)\AutoIt3\AutoIt3.exe
+  - :\Program Files\AutoIt3\AutoIt3.exe
+
+### 10. [B. min|S|>=2, min|F|=1 (illusory depth)]  file_delete_win_delete_tomcat_logs.yml
+condition: selection
+COMPUTED: min|S|=3  cut|F|=1  necessary fields=TargetFilename  minimal sets=3
+selection:
+  TargetFilename|contains|all:
+  - \Tomcat
+  - \logs\
+  TargetFilename|contains:
+  - catalina.
+  - _access_log.
+  - localhost.
+
+### 11. [B. min|S|>=2, min|F|=1 (illusory depth)]  proc_creation_win_registry_office_disable_python_security_warnings.yml
+condition: selection
+COMPUTED: min|S|=4  cut|F|=1  necessary fields=CommandLine  minimal sets=1
+selection:
+  CommandLine|contains|all:
+  - \Microsoft\Office\
+  - \Excel\Security
+  - PythonFunctionWarnings
+  CommandLine|contains: ' 0'
+
+### 12. [B. min|S|>=2, min|F|=1 (illusory depth)]  posh_ps_mailboxexport_share.yml
+condition: selection
+COMPUTED: min|S|=3  cut|F|=1  necessary fields=ScriptBlockText  minimal sets=1
+selection:
+  ScriptBlockText|contains|all:
+  - New-MailboxExportRequest
+  - ' -Mailbox '
+  - ' -FilePath \\\\'
+
+### 13. [B. min|S|>=2, min|F|=1 (illusory depth)]  proc_creation_win_sysinternals_psexec_paexec_escalate_system.yml
+condition: all of selection_*
+COMPUTED: min|S|=2  cut|F|=1  necessary fields=CommandLine  minimal sets=27
+selection_sys:
+  CommandLine|contains|windash:
+  - ' -s cmd'
+  - ' -s -i cmd'
+  - ' -i -s cmd'
+  - '...(+6)'
+selection_other:
+  CommandLine|contains:
+  - psexec
+  - paexec
+  - accepteula
+
+### 14. [B. min|S|>=2, min|F|=1 (illusory depth)]  proc_creation_win_mstsc_run_local_rpd_file_susp_parent.yml
+condition: all of selection_*
+COMPUTED: min|S|=2  cut|F|=1  necessary fields=ParentImage  minimal sets=24
+selection_parent:
+  ParentImage|endswith:
+  - \brave.exe
+  - \CCleanerBrowser.exe
+  - \chrome.exe
+  - '...(+9)'
+selection_img:
+- Image|endswith: \mstsc.exe
+- OriginalFileName: mstsc.exe
+
+### 15. [B. min|S|>=2, min|F|=1 (illusory depth)]  posh_ps_computer_discovery_get_adcomputer.yml
+condition: selection
+COMPUTED: min|S|=3  cut|F|=1  necessary fields=ScriptBlockText  minimal sets=4
+selection:
+  ScriptBlockText|contains|all:
+  - 'Get-ADComputer '
+  - ' -Filter \*'
+  ScriptBlockText|contains:
+  - ' | Select '
+  - Out-File
+  - Set-Content
+  - '...(+1)'
+
+### 16. [C. cut|F|>=2 (robust)]  proc_creation_win_renamed_autohotkey.yml
+condition: selection and not filter
+COMPUTED: min|S|=1  cut|F|=3  necessary fields=—  minimal sets=4
+selection:
+- Product|contains: AutoHotkey
+- Description|contains: AutoHotkey
+- OriginalFileName:
+  - AutoHotkey.exe
+  - AutoHotkey.rc
+filter:
+- Image|endswith:
+  - \AutoHotkey.exe
+  - \AutoHotkey32.exe
+  - \AutoHotkey32_UIA.exe
+  - \AutoHotkey64.exe
+  - \AutoHotkey64_UIA.exe
+  - \AutoHotkeyA32.exe
+  - \AutoHotkeyA32_UIA.exe
+  - \AutoHotkeyU32.exe
+  - \AutoHotkeyU32_UIA.exe
+  - \AutoHotkeyU64.exe
+  - \AutoHotkeyU64_UIA.exe
+- Image|contains: \AutoHotkey
+
+### 17. [C. cut|F|>=2 (robust)]  proc_creation_win_hktl_safetykatz.yml
+condition: selection
+COMPUTED: min|S|=1  cut|F|=3  necessary fields=—  minimal sets=3
+selection:
+- Image|endswith: \SafetyKatz.exe
+- OriginalFileName: SafetyKatz.exe
+- Description: SafetyKatz
+
+### 18. [C. cut|F|>=2 (robust)]  proc_creation_win_regsvr32_uncommon_extension.yml
+condition: selection and not 1 of filter_main_* and not 1 of filter_optional_*
+COMPUTED: min|S|=1  cut|F|=2  necessary fields=—  minimal sets=2
+selection:
+- Image|endswith: \regsvr32.exe
+- OriginalFileName: REGSVR32.EXE
+filter_main_legit_ext:
+  CommandLine|contains:
+  - .ax
+  - .cpl
+  - .dll
+  - '...(+1)'
+filter_optional_pascal:
+  CommandLine|contains: .ppl
+filter_optional_avg:
+  CommandLine|contains: .bav
+filter_main_null_4688:
+  CommandLine: null
+filter_main_empty_4688:
+  CommandLine: ''
+
+### 19. [C. cut|F|>=2 (robust)]  proc_creation_win_hktl_crackmapexec_execution.yml
+condition: 1 of selection_* or all of part_localauth*
+COMPUTED: min|S|=1  cut|F|=2  necessary fields=—  minimal sets=2
+selection_binary:
+  Image|endswith: \crackmapexec.exe
+selection_special:
+  CommandLine|contains: ' -M pe_inject '
+selection_execute:
+  CommandLine|contains|all:
+  - ' --local-auth'
+  - ' -u '
+  - ' -x '
+selection_hash:
+  CommandLine|contains|all:
+  - ' --local-auth'
+  - ' -u '
+  - ' -p '
+  - '...(+1)'
+selection_module_mssql:
+  CommandLine|contains|all:
+  - ' mssql '
+  - ' -u '
+  - ' -p '
+  - '...(+2)'
+selection_module_smb1:
+  CommandLine|contains|all:
+  - ' smb '
+  - ' -u '
+  - ' -H '
+  - '...(+2)'
+selection_module_smb2:
+  CommandLine|contains|all:
+  - ' smb '
+  - ' -u '
+  - ' -p '
+  - '...(+1)'
+part_localauth_1:
+  CommandLine|contains|all:
+  - ' --local-auth'
+  - ' -u '
+  - ' -p '
+part_localauth_2:
+  CommandLine|contains|all:
+  - ' 10.'
+  - ' 192.168.'
+  - '/24 '
+
+### 20. [C. cut|F|>=2 (robust)]  proxy_hktl_cobalt_strike_malleable_c2_requests.yml
+condition: 1 of selection_* and not 1 of filter_main_*
+COMPUTED: min|S|=1  cut|F|=2  necessary fields=c-useragent  minimal sets=4
+selection_amazon_1:
+  c-useragent: Mozilla/5.0 (Windows NT 6.1; WOW64; Trident/7.0; rv:11.0) like Gecko
+  cs-method: GET
+  c-uri: /s/ref=nb_sb_noss_1/167-3294888-0262949/field-keywords=books
+  cs-host: www.amazon.com
+  cs-cookie|endswith: =csm-hit=s-24KU11BB82RZSYGJ3BDK|1419899012996
+selection_amazon_2:
+  c-useragent: Mozilla/5.0 (Windows NT 6.1; WOW64; Trident/7.0; rv:11.0) like Gecko
+  cs-method: POST
+  c-uri: /N4215/adj/amzn.us.sr.aps
+  cs-host: www.amazon.com
+selection_generic_1:
+  c-useragent:
+  - Mozilla/4.0 (compatible; MSIE 6.0;Windows NT 5.1)
+  - Mozilla/4.0 (compatible; MSIE 7.0; Windows NT 6.1; WOW64; Trident/4.0; SLCC2; .NET CLR 3.0.30729;
+    .NET4.0C; .NET4.0E )
+  - Mozilla/5.0 (Windows; U; MSIE 7.0; Windows NT 5.2) Java/1.5.0_08
+selection_generic_2:
+  c-useragent|endswith: ; MANM; MANM)
+selection_oscp:
+  c-uri|contains: /oscp/
+  cs-host: ocsp.verisign.com
+selection_onedrive:
+  cs-method: GET
+  c-uri|endswith: \?manifest=wac
+  cs-host: onedrive.live.com
+filter_main_onedrive:
+  c-uri|startswith: http
+  c-uri|contains: ://onedrive.live.com/
+
+### 21. [C. cut|F|>=2 (robust)]  proc_creation_win_renamed_cloudflared.yml
+condition: 1 of selection_* and not 1 of filter_main_*
+COMPUTED: min|S|=1  cut|F|=2  necessary fields=Hashes  minimal sets=38
+selection_cleanup:
+  CommandLine|contains|all:
+  - ' tunnel '
+  - 'cleanup '
+  CommandLine|contains:
+  - '-config '
+  - '-connector-id '
+selection_tunnel:
+  CommandLine|contains|all:
+  - ' tunnel '
+  - ' run '
+  CommandLine|contains:
+  - '-config '
+  - '-credentials-contents '
+  - '-credentials-file '
+  - '...(+1)'
+selection_accountless:
+  CommandLine|contains|all:
+  - -url
+  - tunnel
+selection_hashes:
+  Hashes|contains:
+  - SHA256=2fb6c04c4f95fb8d158af94c137f90ac820716deaf88d8ebec956254e046cb29
+  - SHA256=b3d21940a10fdef5e415ad70331ce257c24fe3bcf7722262302e0421791f87e8
+  - SHA256=1fbd8362b2d2d2e6a5750ae3db69cd1815e6c1d31da48a98b796450971a8e039
+  - '...(+35)'
+filter_main_known_names:
+  Image|endswith:
+  - \cloudflared.exe
+  - \cloudflared-windows-386.exe
+  - \cloudflared-windows-amd64.exe
+
+### 22. [C. cut|F|>=2 (robust)]  driver_load_win_pua_system_informer.yml
+condition: selection
+COMPUTED: min|S|=1  cut|F|=2  necessary fields=—  minimal sets=14
+selection:
+- ImageLoaded|endswith: \SystemInformer.sys
+- Hashes|contains:
+  - SHA256=8B9AD98944AC9886EA4CB07700E71B78BE4A2740934BB7E46CA3B56A7C59AD24
+  - SHA256=A41348BEC147CA4D9EA2869817527EB5CEA2E20202AF599D2B30625433BCF454
+  - SHA256=38EE0A88AF8535A11EFE8D8DA9C6812AA07067B75A64D99705A742589BDD846D
+  - SHA256=A773891ACF203A7EB0C0D30942FB1347648F1CD918AE2BFD9A4857B4DCF5081B
+  - SHA256=4C3B81AC88A987BBDF7D41FA0AECC2CEDF5B9BD2F45E7A21F376D05345FC211D
+  - SHA256=3241BC14BEC51CE6A691B9A3562E5C1D52E9D057D27A3D67FD0B245C350B6D34
+  - SHA256=047C42E9BBA28366868847C7DAFC1E043FB038C796422D37220493517D68EE89
+  - SHA256=18931DC81E95D0020466FA091E16869DBE824E543A4C2C8FE644FA71A0F44FEB
+  - SHA256=B4C2EF76C204273132FDE38F0DED641C2C5EE767652E64E4C4071A4A973B6C1B
+  - SHA256=640954AFC268565F7DAA6E6F81A8EE05311E33E34332B501A3C3FE5B22ADEA97
+  - SHA256=251BE949F662C838718F8AA0A5F8211FB90346D02BD63FF91E6B224E0E01B656
+  - SHA256=E2606F272F7BA054DF16BE464FDA57211EF0D14A0D959F9C8DCB0575DF1186E4
+  - SHA256=3A9E1D17BEEB514F1B9B3BACAEE7420285DE5CBDCE89C5319A992C6CBD1DE138
+
+### 23. [D. min|S|>=3, cut=1]  win_system_susp_rtcore64_service_install.yml
+condition: selection
+COMPUTED: min|S|=3  cut|F|=1  necessary fields=EventID|Provider_Name|ServiceName  minimal sets=1
+selection:
+  Provider_Name: Service Control Manager
+  EventID: 7045
+  ServiceName: RTCore64
+
+### 24. [D. min|S|>=3, cut=1]  win_msi_install_from_web.yml
+condition: selection
+COMPUTED: min|S|=3  cut|F|=1  necessary fields=Data|EventID|Provider_Name  minimal sets=2
+selection:
+  Provider_Name: MsiInstaller
+  EventID:
+  - 1040
+  - 1042
+  Data|contains: ://
+
+### 25. [D. min|S|>=3, cut=1]  aws_sts_getcalleridentity_trufflehog.yml
+condition: selection
+COMPUTED: min|S|=3  cut|F|=1  necessary fields=eventName|eventSource|userAgent  minimal sets=1
+selection:
+  eventSource: sts.amazonaws.com
+  eventName: GetCallerIdentity
+  userAgent|contains: TruffleHog
+
+### 26. [D. min|S|>=3, cut=1]  proc_creation_win_powershell_hide_services_via_set_service.yml
+condition: all of selection_*
+COMPUTED: min|S|=4  cut|F|=1  necessary fields=CommandLine  minimal sets=4
+selection_img:
+- Image|endswith: \pwsh.exe
+- OriginalFileName: pwsh.dll
+selection_sddl:
+  CommandLine|contains|all:
+  - 'Set-Service '
+  - DCLCWPDTSD
+selection_cmdlet:
+  CommandLine|contains:
+  - '-SecurityDescriptorSddl '
+  - '-sd '
+
+### 27. [E. no necessary field]  proc_creation_win_hktl_sharpevtmute.yml
+condition: selection
+COMPUTED: min|S|=1  cut|F|=3  necessary fields=—  minimal sets=4
+selection:
+- Image|endswith: \SharpEvtMute.exe
+- Description: SharpEvtMute
+- CommandLine|contains:
+  - '--Filter "rule '
+  - --Encoded --Filter \"
+
+### 28. [E. no necessary field]  proc_creation_win_apt_mustangpanda.yml
+condition: 1 of selection_*
+COMPUTED: min|S|=1  cut|F|=2  necessary fields=—  minimal sets=5
+selection_cli:
+- CommandLine|contains:
+  - Temp\wtask.exe /create
+  - '%windir:~-3,1%%PUBLIC:~-9,1%'
+  - '/tn "Security Script '
+  - '%windir:~-1,1%'
+- CommandLine|contains|all:
+  - /E:vbscript
+  - C:\Users\
+  - .txt
+  - /F
+selection_img:
+  Image|endswith: Temp\winwsh.exe
+
+### 29. [F. keyword-only (cut n/a)]  cisco_cli_crypto_actions.yml
+condition: keywords
+COMPUTED: min|S|=1  cut|F|=0  necessary fields=—  minimal sets=3
+keywords:
+- crypto pki export
+- crypto pki import
+- crypto pki trustpoint
+
+### 30. [F. keyword-only (cut n/a)]  lnx_shellshock.yml
+condition: keywords
+COMPUTED: min|S|=1  cut|F|=0  necessary fields=—  minimal sets=4
+keywords:
+- (){:;};
+- () {:;};
+- () { :;};
+- '...(+1)'

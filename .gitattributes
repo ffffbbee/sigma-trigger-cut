@@ -1,0 +1,7 @@
+# No line-ending normalisation anywhere in this repository.
+#
+# The pipeline asserts that results.csv is byte-identical across runs, and MANIFEST.sha256
+# records a SHA-256 for every released file. If git rewrote line endings on checkout, a
+# fresh clone would differ from the artefacts those checks were computed against, and the
+# reproducibility claim would fail for a reason that has nothing to do with the measurement.
+* -text

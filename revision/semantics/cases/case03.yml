@@ -1,0 +1,8 @@
+title: case 3
+logsource:
+  product: test
+detection:
+  sel:
+    A: x
+    B: null
+  condition: sel

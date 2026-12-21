@@ -1,0 +1,25 @@
+dataset	deletion	prediction	rules	deletions	TP	FP	FN	TN	precision	recall	accuracy
+D1 EVTX-ATTACK-SAMPLES	single field	cuts, fields absent from the event counted as missing	357	1880	1362	0	253	265	1.0000	0.8433	0.8654
+D1 EVTX-ATTACK-SAMPLES	single field	cuts, rule text only	357	1880	1340	0	275	265	1.0000	0.8297	0.8537
+D1 EVTX-ATTACK-SAMPLES	single field	naive, every positive field	357	1880	1615	265	0	0	0.8590	1.0000	0.8590
+D2 OTRF Security-Datasets	single field	cuts, fields absent from the event counted as missing	289	2665	1975	0	139	551	1.0000	0.9342	0.9478
+D2 OTRF Security-Datasets	single field	cuts, rule text only	289	2665	1959	0	155	551	1.0000	0.9267	0.9418
+D2 OTRF Security-Datasets	single field	naive, every positive field	289	2665	2114	551	0	0	0.7932	1.0000	0.7932
+D3 Splunk attack_data	single field	cuts, fields absent from the event counted as missing	746	9266	5603	0	552	3111	1.0000	0.9103	0.9404
+D3 Splunk attack_data	single field	cuts, rule text only	746	9266	5577	0	578	3111	1.0000	0.9061	0.9376
+D3 Splunk attack_data	single field	naive, every positive field	746	9266	6155	3111	0	0	0.6643	1.0000	0.6643
+all	single field	cuts, fields absent from the event counted as missing	917	13811	8940	0	944	3927	1.0000	0.9045	0.9316
+all	single field	cuts, rule text only	917	13811	8876	0	1008	3927	1.0000	0.8980	0.9270
+all	single field	naive, every positive field	917	13811	9884	3927	0	0	0.7157	1.0000	0.7157
+D1 EVTX-ATTACK-SAMPLES	pair of fields	cuts, fields absent from the event counted as missing	16	159	26	0	14	119	1.0000	0.6500	0.9119
+D1 EVTX-ATTACK-SAMPLES	pair of fields	cuts, rule text only	16	159	19	0	21	119	1.0000	0.4750	0.8679
+D1 EVTX-ATTACK-SAMPLES	pair of fields	naive, every positive field	16	159	40	119	0	0	0.2516	1.0000	0.2516
+D2 OTRF Security-Datasets	pair of fields	cuts, fields absent from the event counted as missing	15	196	60	0	9	127	1.0000	0.8696	0.9541
+D2 OTRF Security-Datasets	pair of fields	cuts, rule text only	15	196	46	0	23	127	1.0000	0.6667	0.8827
+D2 OTRF Security-Datasets	pair of fields	naive, every positive field	15	196	69	127	0	0	0.3520	1.0000	0.3520
+D3 Splunk attack_data	pair of fields	cuts, fields absent from the event counted as missing	60	1208	265	0	186	757	1.0000	0.5876	0.8460
+D3 Splunk attack_data	pair of fields	cuts, rule text only	60	1208	247	0	204	757	1.0000	0.5477	0.8311
+D3 Splunk attack_data	pair of fields	naive, every positive field	60	1208	451	757	0	0	0.3733	1.0000	0.3733
+all	pair of fields	cuts, fields absent from the event counted as missing	62	1563	351	0	209	1003	1.0000	0.6268	0.8663
+all	pair of fields	cuts, rule text only	62	1563	312	0	248	1003	1.0000	0.5571	0.8413
+all	pair of fields	naive, every positive field	62	1563	560	1003	0	0	0.3583	1.0000	0.3583

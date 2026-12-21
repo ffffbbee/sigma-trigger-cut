@@ -1,0 +1,30 @@
+where,quantity,value,definition
+S1,rules the null models run over,3752,rules with a positive atom
+S1,positive atoms over those rules,40249,"leaves of null_model.to_tree, with multiplicity"
+S2,rules using |re,120,modifiers_all of every scored rule
+S2,"rules using |re, share of the scored corpus %",3.2,
+S2,|re rules decided,83,verdict in core/cosat.csv
+S2,|re rules undecided,37,
+S2,|re rules decided: regex never shares its field on a path,76,a positive regex atom that no same-field pair contains
+S2,|re rules decided: regex only under a negation,7,
+S2,undecided rules,111,verdict in core/cosat.csv
+S2,undecided rules without a regular expression,74,
+S2,undecided without a regex: because of an encoding expansion,53,"a SigmaExpansion (|windash, |base64offset) in an undecided pair"
+S2,undecided without a regex: because of a wildcard inside a value,21,a SigmaString with an interior * or a ? in an undecided pair
+S2,"calibration, summed deviation from the published shares, per_item",4.64,"sum over CommandLine, Image, ParentImage of |share at the 2021 commit - published|"
+S2,"calibration, summed deviation from the published shares, per_value",9.32,"sum over CommandLine, Image, ParentImage of |share at the 2021 commit - published|"
+S2,"calibration, summed deviation from the published shares, per_rule",10.85,"sum over CommandLine, Image, ParentImage of |share at the 2021 commit - published|"
+S2,"calibration, summed deviation from the published shares, per_atom",14.82,"sum over CommandLine, Image, ParentImage of |share at the 2021 commit - published|"
+S3,rules with a defined cut,3670,cut_f > 0 in core/results.csv
+S3,rules below the bound,0,n_positive_atoms < cut_f + min_s - 1
+S3,rules at the bound,1404,n_positive_atoms == cut_f + min_s - 1
+S3,"rules at the bound, share %",38.3,
+S3,rules at the bound with k >= 2 and m >= 2,0,
+S3,rules with k >= 2 and m >= 2,12,
+S4,largest antichain below the cap,6480,max of n_antichain over the scored rules
+S4,rules with more than one minimal path,2399,n_antichain > 1
+S4,rules with more than one path of minimum size,2297,n_minsets > 1
+S4,rules with a necessary field over M* and none over M,28,"a field in every path of minimum size, none in every path"
+§3.3,Windows process_creation rules among all rule documents,1417,of 3757
+§3.3,necessary-field occurrences of CommandLine and Image,1798,
+§3.3,of which in Windows process_creation rules,1273,

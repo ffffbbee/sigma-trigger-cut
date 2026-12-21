@@ -1,0 +1,13 @@
+{
+ "rule": "rules/windows/process_creation/proc_creation_win_susp_service_tamper.yml",
+ "corpus_commit": "da9bb07d642a2826e89702445d32c795209ec108",
+ "method": "core/minsupport.py: minsupport.ANTICHAIN_CAP = 10**7, then minsets() and cut_fields() on the parsed condition",
+ "antichain_cap_default": 20000,
+ "antichain_cap_used": 10000000,
+ "paths": 27013,
+ "min_S": 3,
+ "cut_F": 1,
+ "runtime_seconds": 57.7,
+ "python": "3.13.9",
+ "pysigma": "1.5.0"
+}

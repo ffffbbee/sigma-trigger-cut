@@ -1,0 +1,164 @@
+{
+ "pool_P1": 905,
+ "fired_without_profile_but_not_under_P1": 49,
+ "fired_without_profile": 954,
+ "share_lost_by_P1": 0.0514,
+ "channels": {
+  "Security": {
+   "rules": 34,
+   "by_mechanism": {
+    "event_dropped": 34
+   },
+   "rules_firing_on_a_type_P1_keeps_elsewhere": 6,
+   "rules_by_set_of_reasons": {
+    "audit: Detailed File Share not audited for success": 8,
+    "audit: Other Object Access Events not audited for success": 4,
+    "audit: SAM not audited for success": 4,
+    "audit: Security System Extension not audited for success": 4,
+    "audit: Registry not audited for success": 3,
+    "audit: Kernel Object not audited for either result + audit: Kernel Object not audited for success": 2,
+    "audit: Filtering Platform Connection not audited for success": 2,
+    "audit: File System not audited for success": 1,
+    "audit: Other Policy Change Events not audited for success": 1,
+    "audit: Removable Storage not audited for success": 1,
+    "audit: Detailed File Share not audited for either result + audit: Detailed File Share not audited for success": 1,
+    "audit: Sensitive Privilege Use not audited for success": 1,
+    "audit: Security State Change not audited for success": 1,
+    "audit: Other Logon/Logoff Events not audited for success": 1
+   },
+   "rules_by_type": {
+    "4611": 1,
+    "4616": 1,
+    "4656": 6,
+    "4657": 2,
+    "4661": 3,
+    "4662": 1,
+    "4663": 5,
+    "4674": 1,
+    "4697": 3,
+    "4699": 1,
+    "4702": 1,
+    "4800": 1,
+    "5145": 9,
+    "5156": 2,
+    "5447": 1
+   },
+   "type_events_kept_of_total": {
+    "4611": [
+     0,
+     98
+    ],
+    "4616": [
+     0,
+     24
+    ],
+    "4656": [
+     0,
+     17020
+    ],
+    "4657": [
+     0,
+     3603
+    ],
+    "4661": [
+     0,
+     530
+    ],
+    "4662": [
+     29,
+     100
+    ],
+    "4663": [
+     10,
+     305204
+    ],
+    "4674": [
+     0,
+     615
+    ],
+    "4697": [
+     0,
+     62
+    ],
+    "4699": [
+     0,
+     9
+    ],
+    "4702": [
+     0,
+     115
+    ],
+    "4800": [
+     0,
+     2
+    ],
+    "5145": [
+     0,
+     1560
+    ],
+    "5156": [
+     0,
+     10777
+    ],
+    "5447": [
+     0,
+     10284
+    ]
+   },
+   "null_negation_events": 0
+  },
+  "Sysmon": {
+   "rules": 15,
+   "by_mechanism": {
+    "event_dropped": 11,
+    "field_removed": 4
+   },
+   "rules_firing_on_a_type_P1_keeps_elsewhere": 15,
+   "rules_by_set_of_reasons": {
+    "sysmon: excluded by a rule": 11,
+    "field removed: SourceHostname, DestinationHostname": 4
+   },
+   "rules_by_type": {
+    "1": 5,
+    "3": 4,
+    "10": 1,
+    "11": 1,
+    "12": 2,
+    "13": 1,
+    "18": 1
+   },
+   "type_events_kept_of_total": {
+    "1": [
+     17111,
+     35919
+    ],
+    "3": [
+     37178,
+     37499
+    ],
+    "10": [
+     154926,
+     820753
+    ],
+    "11": [
+     30472,
+     32707
+    ],
+    "12": [
+     31119,
+     174924
+    ],
+    "13": [
+     70958,
+     91328
+    ],
+    "18": [
+     1276,
+     5076
+    ]
+   },
+   "null_negation_events": 47
+  }
+ },
+ "note": "rules_by_type counts a rule once per EventID it fires on, so it can exceed rules"
+}

@@ -1,0 +1,9 @@
+title: case 14
+logsource:
+  product: test
+detection:
+  s:
+    S: x
+  f:
+    F: y
+  condition: not (s and not f)

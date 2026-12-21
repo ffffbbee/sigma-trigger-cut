@@ -1,0 +1,9 @@
+item	P1	P2	P2b	P3
+Security audit policy	Stronger Recommendation	Windows Default	Windows Default plus Process Creation (success)	as P1
+CommandLine in event 4688	as collected in the datasets	event 4688 not collected	removed	as P1
+Sysmon	sysmon-modular, Excludes only	not installed	not installed	SwiftOnSecurity sysmon-config
+Reverse DNS host names in Sysmon event 3	removed (DnsLookup=False)	event not collected	event not collected	kept
+PowerShell script block logging	Security Baseline: 4104 on; 4105 and 4106 off	off	off	as P1
+PowerShell module logging (4103, 800)	not set by the sources: as collected in the datasets	off	off	as P1
+Other channels	unchanged	unchanged	unchanged	unchanged
+Data used	all runs; paired runs	paired runs	paired runs	all runs; paired runs

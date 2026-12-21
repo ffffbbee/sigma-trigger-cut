@@ -1,0 +1,9 @@
+title: case 11
+logsource:
+  product: test
+detection:
+  sel:
+    A|contains|all:
+      - x
+      - y
+  condition: sel

@@ -1,0 +1,18 @@
+{
+ "all": {
+  "P1 rules": 919,
+  "P1 firings": 43849,
+  "P3 rules lost": 107,
+  "P3 firings lost": 5416
+ },
+ "paired": {
+  "P1 rules": 507,
+  "P1 firings": 17341,
+  "P2 rules lost": 482,
+  "P2 firings lost": 16086,
+  "P2b rules lost": 437,
+  "P2b firings lost": 15651,
+  "P3 rules lost": 56,
+  "P3 firings lost": 3663
+ }
+}

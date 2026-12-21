@@ -1,0 +1,35 @@
+# rule_documents,3757
+# modifiers_known_to_pysigma,30
+# further_names_that_are_aliases,3
+# modifiers_in_the_corpus,13
+modifier,also_written_as,rules,detection_items,values
+contains,,2416,4614,28227
+endswith,,2059,3434,9717
+all,,828,1182,3153
+startswith,,333,568,1090
+re,,120,202,217
+windash,,87,111,187
+cidr,,25,39,365
+base64offset,,8,9,39
+fieldref,,5,5,5
+expand,,2,2,2
+i,ignorecase,2,2,2
+base64,,1,1,1
+wide,,1,2,5
+cased,,0,0,0
+day,,0,0,0
+dotall,s,0,0,0
+exists,,0,0,0
+gt,,0,0,0
+gte,,0,0,0
+hour,,0,0,0
+lt,,0,0,0
+lte,,0,0,0
+m,multiline,0,0,0
+minute,,0,0,0
+month,,0,0,0
+neq,,0,0,0
+utf16,,0,0,0
+utf16be,,0,0,0
+week,,0,0,0
+year,,0,0,0

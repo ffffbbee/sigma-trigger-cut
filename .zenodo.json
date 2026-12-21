@@ -1,0 +1,22 @@
+{
+  "title": "Minimum firing requirement and minimum attribute cut of Sigma detection rules: measurement code and data",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Sauanova, Klara",
+      "affiliation": "Satbayev University",
+      "orcid": "0000-0001-8484-5446"
+    }
+  ],
+  "description": "<p>Code, per-rule results and checks behind the paper \"Formal Assessment of the Structural Robustness of Sigma Detection Rules to Telemetry Field Loss\" (submitted to Computers, MDPI, manuscript computers-4790162) and its Supplementary Materials. The code is under the MIT licence; the Supplementary tables, figures and per-rule results are under CC BY 4.0 (LICENSE-DATA).</p>",
+  "keywords": [
+    "Sigma rules",
+    "detection engineering",
+    "telemetry",
+    "SIEM",
+    "minimal cut sets"
+  ],
+  "notes": "Author of the program: Klara Sauanova (Satbayev University). Copyright holder: Satbayev University. The program is registered in the State Register of Rights to Copyright Objects of the Republic of Kazakhstan, certificate No. 79678 of 13 October 2026. The full SigmaHQ rule set is not redistributed here. The files listed in NOTICE.md contain excerpts of individual rules; those rules remain under the Detection Rule License 1.1, and their authors are named in its table."
+}

@@ -1,0 +1,30 @@
+{
+  "denominator": 3756,
+  "counting_rule": "a rule counts once if the construct appears anywhere in it",
+  "rules": {
+    "contains": 2415,
+    "endswith": 2058,
+    "all": 827,
+    "windash": 87,
+    "base64offset": 8,
+    "re": 120,
+    "list_of_maps": 887
+  },
+  "occurrences": {
+    "contains": 27664,
+    "endswith": 9558,
+    "all": 2916,
+    "windash": 187,
+    "base64offset": 39,
+    "re": 217
+  },
+  "shares_percent": {
+    "contains": 64.3,
+    "endswith": 54.8,
+    "all": 22.0,
+    "windash": 2.3,
+    "base64offset": 0.2,
+    "re": 3.2,
+    "list_of_maps": 23.6
+  }
+}

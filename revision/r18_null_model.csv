@@ -1,0 +1,22 @@
+arm_id,arm,kind,generator,p,n,replicates,seed,mean,sd,lo,hi,lost
+A_placement_permuted,A  placement permuted,placement,coalesce,,3752,100,137818277,86.9168,0.2225,86.3806,87.6866,0
+B_sens_p0.1,"B  random tree, p(AND)=0.1",random_tree,coalesce,0.100000,3752,100,111012092,45.9688,0.4398,45.016,46.9083,0
+B_sens_p0.154,"B  random tree, p(AND)=0.154",random_tree,coalesce,0.154451,3752,100,3835364617,50.4885,0.4671,49.0139,51.3859,0
+B_sens_p0.2,"B  random tree, p(AND)=0.2",random_tree,coalesce,0.200000,3752,100,2643900546,54.1639,0.5141,53.065,55.6237,0
+B_sens_p0.3,"B  random tree, p(AND)=0.3",random_tree,coalesce,0.300000,3752,100,3969632272,62.1351,0.5676,61.0075,63.4062,0
+B_sens_p0.4,"B  random tree, p(AND)=0.4",random_tree,coalesce,0.400000,3752,100,1983339885,69.6546,0.5803,68.097,71.0288,0
+B_random_tree_corpus_p,"B  random tree, p(AND)=0.477",random_tree,coalesce,0.477181,3752,100,1933037441,74.9088,0.619,73.4275,76.3859,0
+B_random_tree_p50,"B  random tree, p(AND)=0.5",random_tree,coalesce,0.500000,3752,100,922098061,76.3803,0.654,74.92,78.4115,0
+B_sens_p0.6,"B  random tree, p(AND)=0.6",random_tree,coalesce,0.600000,3752,100,2621537433,82.4861,0.5282,81.29,83.5554,0
+B_sens_p0.7,"B  random tree, p(AND)=0.7",random_tree,coalesce,0.700000,3752,100,3980430343,87.5941,0.4492,86.6205,88.806,0
+B_uniform_shape_p0.477,"B  uniform_shape, p(AND)=0.477",random_tree,uniform_shape,0.477181,3752,100,3120816679,75.7023,0.5745,74.2271,77.1055,0
+B_uniform_shape_p0.5,"B  uniform_shape, p(AND)=0.5",random_tree,uniform_shape,0.500000,3752,100,3538745638,76.9776,0.5146,75.5597,78.3582,0
+B_uniform_split_p0.477,"B  uniform_split, p(AND)=0.477",random_tree,uniform_split,0.477181,3752,100,3937204680,74.9347,0.5917,73.3475,76.0394,0
+B_uniform_split_p0.5,"B  uniform_split, p(AND)=0.5",random_tree,uniform_split,0.500000,3752,100,1755010223,76.5394,0.5606,75.1066,78.1183,0
+A_relabel_positive_corpus_p,"A'' own tree, positive joins redrawn at p=0.477",relabel_positive,coalesce,0.477181,3752,100,2709585573,71.2468,0.5691,69.8827,72.6013,0
+A_relabel_positive_p50,"A' own tree, positive joins redrawn at p=0.5",relabel_positive,coalesce,0.500000,3752,100,1859229997,72.8028,0.5874,71.4552,74.2271,0
+# observed_on_arm_base,,,,,3752,,,91.98,,,,
+# observed,,,,,3756,,,91.88,,,,
+# p_corpus,,,,0.477181,,,,,,,,
+# p_binary_nodes,,,,0.154451,,,,,,,,
+# p_every_node,,,,0.545471,,,,,,,,

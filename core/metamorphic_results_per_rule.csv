@@ -1,0 +1,251 @@
+operator,path,holds,detail,min_s_before,min_s_after,cut_f_before,cut_f_after,escape_before,escape_after
+O1,rules-emerging-threats/2021/Exploits/CVE-2021-1675/registry_event_cve_2021_1675_mimikatz_printernightmare_drivers.yml,1,"min|S| 1->2, cut|F| 1->1",1,2,1,1,0,0
+O1,rules-emerging-threats/2021/Exploits/CVE-2021-21972/web_cve_2021_21972_vsphere_unauth_rce_exploit.yml,1,"min|S| 2->3, cut|F| 1->1",2,3,1,1,0,0
+O1,rules-emerging-threats/2021/Exploits/CVE-2021-40444/proc_creation_win_exploit_cve_2021_40444_office_directory_traversal.yml,1,"min|S| 2->3, cut|F| 1->1",2,3,1,1,0,0
+O1,rules-emerging-threats/2021/Malware/Goofy-Guineapig/file_event_win_malware_goofy_guineapig_file_indicators.yml,1,"min|S| 1->2, cut|F| 1->1",1,2,1,1,0,0
+O1,rules-emerging-threats/2023/Exploits/CVE-2023-22518/proc_creation_win_exploit_cve_2023_22518_confluence_tomcat_child_proc.yml,1,"min|S| 3->4, cut|F| 1->1",3,4,1,1,0,0
+O1,rules-emerging-threats/2023/Exploits/CVE-2023-46214/web_cve_2023_46214_rce_splunk_enterprise.yml,1,"min|S| 5->6, cut|F| 1->1",5,6,1,1,0,0
+O1,rules-emerging-threats/2023/Malware/Pikabot/proc_creation_win_malware_pikabot_rundll32_uncommon_extension.yml,1,"min|S| 3->4, cut|F| 1->1",3,4,1,1,15,15
+O1,rules-threat-hunting/windows/process_creation/proc_creation_win_powershell_crypto_namespace.yml,1,"min|S| 3->4, cut|F| 1->1",3,4,1,1,0,0
+O1,rules-threat-hunting/windows/process_creation/proc_creation_win_tasklist_basic_execution.yml,1,"min|S| 1->2, cut|F| 3->1",1,2,3,1,0,0
+O1,rules/application/opencanary/opencanary_ssh_new_connection.yml,1,"min|S| 1->2, cut|F| 1->1",1,2,1,1,0,0
+O1,rules/application/rpc_firewall/rpc_firewall_efs_abuse.yml,1,"min|S| 3->4, cut|F| 1->1",3,4,1,1,0,0
+O1,rules/linux/process_creation/proc_creation_lnx_doas_execution.yml,1,"min|S| 1->2, cut|F| 1->1",1,2,1,1,0,0
+O1,rules/windows/builtin/security/win_security_codeintegrity_check_failure.yml,1,"min|S| 1->2, cut|F| 1->1",1,2,1,1,5,5
+O1,rules/windows/file/file_event/file_event_win_desktop_ini_created_by_uncommon_process.yml,1,"min|S| 1->2, cut|F| 1->1",1,2,1,1,8,8
+O1,rules/windows/file/file_event/file_event_win_susp_windows_terminal_profile.yml,1,"min|S| 2->3, cut|F| 1->1",2,3,1,1,0,0
+O1,rules/windows/powershell/powershell_script/posh_ps_export_certificate.yml,1,"min|S| 1->2, cut|F| 1->1",1,2,1,1,1,1
+O1,rules/windows/process_creation/proc_creation_win_browsers_chromium_load_extension.yml,1,"min|S| 2->3, cut|F| 1->1",2,3,1,1,0,0
+O1,rules/windows/process_creation/proc_creation_win_gup_download.yml,1,"min|S| 3->4, cut|F| 1->1",3,4,1,1,1,1
+O1,rules/windows/process_creation/proc_creation_win_hktl_doppelganger.yml,1,"min|S| 1->2, cut|F| 2->1",1,2,2,1,0,0
+O1,rules/windows/process_creation/proc_creation_win_mstsc_run_local_rdp_file_susp_location.yml,1,"min|S| 3->4, cut|F| 1->1",3,4,1,1,0,0
+O1,rules/windows/process_creation/proc_creation_win_net_user_default_accounts_manipulation.yml,1,"min|S| 3->4, cut|F| 1->1",3,4,1,1,2,2
+O1,rules/windows/process_creation/proc_creation_win_pua_nsudo.yml,1,"min|S| 2->3, cut|F| 1->1",2,3,1,1,0,0
+O1,rules/windows/process_creation/proc_creation_win_rundll32_shell32_susp_execution.yml,1,"min|S| 4->5, cut|F| 1->1",4,5,1,1,0,0
+O1,rules/windows/process_creation/proc_creation_win_uac_bypass_msconfig_gui.yml,1,"min|S| 3->4, cut|F| 1->1",3,4,1,1,0,0
+O1,rules/windows/registry/registry_set/registry_set_pua_sysinternals_execution_via_eula.yml,1,"min|S| 1->2, cut|F| 1->1",1,2,1,1,0,0
+O2,rules-emerging-threats/2020/TA/Greenbug/proc_creation_win_apt_greenbug_may20.yml,1,"min|S| 1->2, cut|F| 2->1",1,2,2,1,0,0
+O2,rules-emerging-threats/2021/Exploits/CVE-2021-41773/web_cve_2021_41773_apache_path_traversal.yml,1,"min|S| 2->3, cut|F| 1->1",2,3,1,1,0,0
+O2,rules-emerging-threats/2021/TA/HAFNIUM/proc_creation_win_apt_hafnium.yml,1,"min|S| 1->2, cut|F| 2->1",1,2,2,1,0,0
+O2,rules-emerging-threats/2023/Exploits/CVE-2023-34362-MOVEit-Transfer-Exploit/proc_creation_win_exploit_cve_2023_34362_moveit_transfer_exploitation_activity.yml,1,"min|S| 3->4, cut|F| 1->1",3,4,1,1,0,0
+O2,rules-emerging-threats/2023/TA/3CX-Supply-Chain/proc_creation_win_malware_3cx_compromise_execution.yml,1,"min|S| 1->2, cut|F| 2->1",1,2,2,1,0,0
+O2,rules-emerging-threats/2024/TA/Forest-Blizzard/proc_creation_win_apt_forest_blizzard_activity.yml,1,"min|S| 1->2, cut|F| 2->1",1,2,2,1,0,0
+O2,rules-emerging-threats/2026/Exploits/RedSun/win_defender_exploit_redsun_tiering_engine_detected_as_eicar.yml,1,"min|S| 3->4, cut|F| 1->1",3,4,1,1,0,0
+O2,rules/linux/auditd/execve/lnx_auditd_modify_system_firewall.yml,1,"min|S| 3->4, cut|F| 1->1",3,4,1,1,0,0
+O2,rules/macos/process_creation/proc_creation_macos_xattr_gatekeeper_bypass.yml,1,"min|S| 3->4, cut|F| 1->1",3,4,1,1,0,0
+O2,rules/windows/driver_load/driver_load_win_pua_process_hacker.yml,1,"min|S| 1->2, cut|F| 2->1",1,2,2,1,0,0
+O2,rules/windows/network_connection/net_connection_win_domain_external_ip_lookup.yml,1,"min|S| 1->2, cut|F| 1->1",1,2,1,1,21,21
+O2,rules/windows/process_creation/proc_creation_win_bitsadmin_download_file_sharing_domains.yml,1,"min|S| 3->4, cut|F| 1->1",3,4,1,1,0,0
+O2,rules/windows/process_creation/proc_creation_win_browsers_chromium_mockbin_abuse.yml,1,"min|S| 3->4, cut|F| 1->1",3,4,1,1,0,0
+O2,rules/windows/process_creation/proc_creation_win_hktl_pchunter.yml,1,"min|S| 1->2, cut|F| 4->1",1,2,4,1,0,0
+O2,rules/windows/process_creation/proc_creation_win_hktl_sharpup.yml,1,"min|S| 1->2, cut|F| 3->1",1,2,3,1,0,0
+O2,rules/windows/process_creation/proc_creation_win_hktl_silenttrinity_stager.yml,1,"min|S| 1->2, cut|F| 1->1",1,2,1,1,0,0
+O2,rules/windows/process_creation/proc_creation_win_pua_nps.yml,1,"min|S| 1->2, cut|F| 3->1",1,2,3,1,0,0
+O2,rules/windows/process_creation/proc_creation_win_rar_susp_greedy_compression.yml,1,"min|S| 4->5, cut|F| 1->1",4,5,1,1,0,0
+O2,rules/windows/process_creation/proc_creation_win_registry_special_accounts_hide_user.yml,1,"min|S| 5->6, cut|F| 1->1",5,6,1,1,0,0
+O2,rules/windows/process_creation/proc_creation_win_remote_access_tools_gotoopener.yml,1,"min|S| 1->2, cut|F| 3->1",1,2,3,1,0,0
+O2,rules/windows/process_creation/proc_creation_win_remote_access_tools_logmein.yml,1,"min|S| 1->2, cut|F| 3->1",1,2,3,1,0,0
+O2,rules/windows/process_creation/proc_creation_win_sdbinst_susp_extension.yml,1,"min|S| 1->2, cut|F| 2->1",1,2,2,1,8,8
+O2,rules/windows/process_creation/proc_creation_win_sysinternals_pssuspend_execution.yml,1,"min|S| 1->2, cut|F| 2->1",1,2,2,1,0,0
+O2,rules/windows/registry/registry_event/registry_event_add_local_hidden_user.yml,1,"min|S| 3->4, cut|F| 1->1",3,4,1,1,0,0
+O2,rules/windows/registry/registry_set/registry_set_timeproviders_dllname.yml,1,"min|S| 2->3, cut|F| 1->1",2,3,1,1,3,3
+O3,rules-emerging-threats/2025/Exploits/CVE-2025-31324/web_lnx_exploit_cve_2025_31324_sap_netviewer_webshell.yml,1,"min|S| 3->1, cut|F| 1->2",3,1,1,2,0,0
+O3,rules-threat-hunting/windows/process_creation/proc_creation_win_attrib_system.yml,1,"min|S| 2->1, cut|F| 1->3",2,1,1,3,0,0
+O3,rules-threat-hunting/windows/process_creation/proc_creation_win_curl_useragent.yml,1,"min|S| 2->1, cut|F| 1->3",2,1,1,3,0,0
+O3,rules-threat-hunting/windows/process_creation/proc_creation_win_net_execution.yml,1,"min|S| 2->1, cut|F| 1->3",2,1,1,3,0,0
+O3,rules/cloud/gcp/gworkspace/admin/gcp_gworkspace_mfa_disabled.yml,1,"min|S| 3->1, cut|F| 1->2",3,1,1,2,0,0
+O3,rules/linux/process_creation/proc_creation_lnx_python_base64_encoded_execution.yml,1,"min|S| 5->1, cut|F| 1->2",5,1,1,2,0,0
+O3,rules/linux/process_creation/proc_creation_lnx_susp_history_delete.yml,1,"min|S| 2->1, cut|F| 1->2",2,1,1,2,0,0
+O3,rules/windows/builtin/system/service_control_manager/win_system_invoke_obfuscation_obfuscated_iex_services.yml,1,"min|S| 2->1, cut|F| 1->2",2,1,1,2,0,0
+O3,rules/windows/network_connection/net_connection_win_susp_file_sharing_domains_susp_folders.yml,1,"min|S| 3->1, cut|F| 1->2",3,1,1,2,0,0
+O3,rules/windows/process_creation/proc_creation_win_acccheckconsole_execution.yml,1,"min|S| 2->1, cut|F| 1->3",2,1,1,3,0,0
+O3,rules/windows/process_creation/proc_creation_win_bginfo_suspicious_child_process.yml,1,"min|S| 2->1, cut|F| 1->2",2,1,1,2,0,0
+O3,rules/windows/process_creation/proc_creation_win_certoc_download.yml,1,"min|S| 3->1, cut|F| 1->3",3,1,1,3,0,0
+O3,rules/windows/process_creation/proc_creation_win_certoc_load_dll.yml,1,"min|S| 2->1, cut|F| 1->3",2,1,1,3,0,0
+O3,rules/windows/process_creation/proc_creation_win_hktl_cobaltstrike_bloopers_modules.yml,1,"min|S| 2->1, cut|F| 1->3",2,1,1,3,0,0
+O3,rules/windows/process_creation/proc_creation_win_iis_appcmd_http_logging.yml,1,"min|S| 5->1, cut|F| 1->3",5,1,1,3,0,0
+O3,rules/windows/process_creation/proc_creation_win_msedge_proxy_download.yml,1,"min|S| 2->1, cut|F| 1->3",2,1,1,3,0,0
+O3,rules/windows/process_creation/proc_creation_win_net_use_mount_internet_share.yml,1,"min|S| 3->1, cut|F| 1->3",3,1,1,3,0,0
+O3,rules/windows/process_creation/proc_creation_win_powershell_susp_parent_process.yml,1,"min|S| 2->1, cut|F| 1->6",2,1,1,6,0,0
+O3,rules/windows/process_creation/proc_creation_win_reg_delete_safeboot.yml,1,"min|S| 3->1, cut|F| 1->3",3,1,1,3,0,0
+O3,rules/windows/process_creation/proc_creation_win_runonce_execution.yml,1,"min|S| 2->1, cut|F| 1->3",2,1,1,3,0,0
+O3,rules/windows/process_creation/proc_creation_win_susp_electron_execution_proxy.yml,1,"min|S| 2->1, cut|F| 1->3",2,1,1,3,0,0
+O3,rules/windows/process_creation/proc_creation_win_wbadmin_delete_all_backups.yml,1,"min|S| 4->1, cut|F| 1->3",4,1,1,3,0,0
+O3,rules/windows/process_creation/proc_creation_win_where_browser_data_recon.yml,1,"min|S| 2->1, cut|F| 1->3",2,1,1,3,0,0
+O3,rules/windows/process_creation/proc_creation_win_wmic_recon_csproduct.yml,1,"min|S| 2->1, cut|F| 1->3",2,1,1,3,0,0
+O3,rules/windows/process_creation/proc_creation_win_wmic_recon_product_class.yml,1,"min|S| 2->1, cut|F| 1->3",2,1,1,3,0,0
+O4,rules-emerging-threats/2021/Exploits/CVE-2021-22123/web_cve_2021_22123_fortinet_exploit.yml,1,cut|F| 1->2,2,1,1,2,2,2
+O4,rules-emerging-threats/2021/Exploits/CVE-2021-27905/web_cve_2021_27905_apache_solr_exploit.yml,1,cut|F| 1->2,4,1,1,2,0,0
+O4,rules-emerging-threats/2021/Exploits/CVE-2021-42321/win_exchange_cve_2021_42321.yml,1,cut|F| 1->2,2,1,1,2,0,0
+O4,rules-emerging-threats/2021/Malware/Small-Sieve/registry_set_malware_small_sieve_evasion_typo.yml,1,cut|F| 1->2,2,1,1,2,0,0
+O4,rules-emerging-threats/2023/Exploits/CVE-2023-36874/proc_creation_win_exploit_cve_2023_36874_fake_wermgr.yml,1,cut|F| 1->2,2,1,1,2,0,0
+O4,rules-emerging-threats/2023/Malware/COLDSTEEL/win_system_malware_coldsteel_persistence_service.yml,1,cut|F| 1->2,4,1,1,2,0,0
+O4,rules-emerging-threats/2023/Malware/Ursnif/proc_creation_win_malware_ursnif_cmd_redirection.yml,1,cut|F| 1->2,4,1,1,2,0,0
+O4,rules-threat-hunting/windows/process_creation/proc_creation_win_winscp_command_open_ftp.yml,1,cut|F| 1->2,4,1,1,2,0,0
+O4,rules/application/github/audit/github_disable_high_risk_configuration.yml,1,cut|F| 1->2,1,1,1,2,0,0
+O4,rules/cloud/aws/cloudtrail/aws_cloudtrail_bedrock_guardrail_deleted.yml,1,cut|F| 1->2,2,1,1,2,0,0
+O4,rules/cloud/aws/cloudtrail/aws_cloudtrail_imds_malicious_usage.yml,1,cut|F| 1->2,1,1,1,2,3,3
+O4,rules/linux/process_creation/proc_creation_lnx_nohup_susp_execution.yml,1,cut|F| 1->2,2,1,1,2,0,0
+O4,rules/windows/builtin/security/win_security_metasploit_authentication.yml,1,cut|F| 1->2,2,1,1,2,0,0
+O4,rules/windows/file/file_event/file_event_win_office_macro_files_from_susp_process.yml,1,cut|F| 1->2,2,1,1,2,0,0
+O4,rules/windows/image_load/image_load_dll_unsigned_node_load.yml,1,cut|F| 1->2,2,1,1,2,4,4
+O4,rules/windows/powershell/powershell_script/posh_ps_script_with_upload_capabilities.yml,1,cut|F| 1->2,2,1,1,2,0,0
+O4,rules/windows/process_creation/proc_creation_win_cmdl32_arbitrary_file_download.yml,1,cut|F| 1->2,3,1,1,2,0,0
+O4,rules/windows/process_creation/proc_creation_win_diskshadow_script_mode_susp_location.yml,1,cut|F| 1->2,3,1,1,2,0,0
+O4,rules/windows/process_creation/proc_creation_win_installutil_download.yml,1,cut|F| 1->2,2,1,1,2,0,0
+O4,rules/windows/process_creation/proc_creation_win_lolbin_gather_network_info.yml,1,cut|F| 1->2,2,1,1,2,0,0
+O4,rules/windows/process_creation/proc_creation_win_powershell_msexchange_transport_agent.yml,1,cut|F| 1->2,1,1,1,2,0,0
+O4,rules/windows/process_creation/proc_creation_win_powershell_set_service_disabled.yml,1,cut|F| 1->2,4,1,1,2,0,0
+O4,rules/windows/process_creation/proc_creation_win_sc_service_tamper_for_persistence.yml,1,cut|F| 1->2,3,1,1,2,0,0
+O4,rules/windows/process_creation/proc_creation_win_sysinternals_procdump_lsass.yml,1,cut|F| 1->2,2,1,1,2,0,0
+O4,rules/windows/registry/registry_set/registry_set_disable_windows_firewall.yml,1,cut|F| 1->2,2,1,1,2,0,0
+O5,rules-emerging-threats/2021/Exploits/CVE-2021-1675/image_load_exploit_cve_2021_1675_spoolsv_dll_load.yml,1,"min|S| 3->3, escape 0->2",3,3,1,1,0,2
+O5,rules-emerging-threats/2021/Exploits/CVE-2021-2109/web_cve_2021_2109_weblogic_rce_exploit.yml,1,"min|S| 4->4, escape 0->2",4,4,1,1,0,2
+O5,rules-emerging-threats/2021/Exploits/CVE-2021-40444/file_event_win_exploit_cve_2021_40444.yml,1,"min|S| 3->3, escape 3->5",3,3,1,1,3,5
+O5,rules-emerging-threats/2021/Malware/Devil-Bait/proc_creation_win_malware_devil_bait_output_redirect.yml,1,"min|S| 5->5, escape 0->2",5,5,1,1,0,2
+O5,rules-emerging-threats/2022/TA/ACTINIUM/proc_creation_win_apt_actinium_persistence.yml,1,"min|S| 4->4, escape 0->2",4,4,1,1,0,2
+O5,rules-emerging-threats/2023/Exploits/CVE-2023-36884/win_security_exploit_cve_2023_36884_office_windows_html_rce_share_access_pattern.yml,1,"min|S| 3->3, escape 0->2",3,3,1,1,0,2
+O5,rules-emerging-threats/2023/Malware/Griffon/proc_creation_win_malware_griffon_patterns.yml,1,"min|S| 3->3, escape 0->2",3,3,1,1,0,2
+O5,rules-threat-hunting/windows/process_creation/proc_creation_win_findstr_password_recon.yml,1,"min|S| 2->2, escape 0->2",2,2,1,1,0,2
+O5,rules-threat-hunting/windows/process_creation/proc_creation_win_susp_execution_path_webserver.yml,1,"min|S| 1->1, escape 4->6",1,1,1,1,4,6
+O5,rules/application/opencanary/opencanary_mssql_login_sqlauth.yml,1,"min|S| 1->1, escape 0->2",1,1,1,1,0,2
+O5,rules/application/opencanary/opencanary_portscan_nmap_xmas_scan.yml,1,"min|S| 1->1, escape 0->2",1,1,1,1,0,2
+O5,rules/linux/builtin/sshd/lnx_sshd_susp_ssh.yml,1,"min|S| 1->1, escape 0->2",1,1,0,0,0,2
+O5,rules/windows/builtin/code_integrity/win_codeintegrity_revoked_driver_loaded.yml,1,"min|S| 1->1, escape 0->2",1,1,1,1,0,2
+O5,rules/windows/create_stream_hash/create_stream_hash_file_sharing_domains_download_unusual_extension.yml,1,"min|S| 2->2, escape 0->2",2,2,1,1,0,2
+O5,rules/windows/file/file_event/file_event_win_msdt_susp_directories.yml,1,"min|S| 2->2, escape 0->2",2,2,1,1,0,2
+O5,rules/windows/powershell/powershell_classic/posh_pc_download_via_webclient.yml,1,"min|S| 2->2, escape 0->2",2,2,1,1,0,2
+O5,rules/windows/powershell/powershell_script/posh_ps_vbscript_registry_modification.yml,1,"min|S| 3->3, escape 0->2",3,3,1,1,0,2
+O5,rules/windows/process_creation/proc_creation_win_curl_upload_file_sharing_websites.yml,1,"min|S| 3->3, escape 0->2",3,3,1,1,0,2
+O5,rules/windows/process_creation/proc_creation_win_dnscmd_discovery.yml,1,"min|S| 2->2, escape 0->2",2,2,1,1,0,2
+O5,rules/windows/process_creation/proc_creation_win_lolbin_mpiexec.yml,1,"min|S| 2->2, escape 0->2",2,2,1,1,0,2
+O5,rules/windows/process_creation/proc_creation_win_lolbin_replace.yml,1,"min|S| 2->2, escape 0->2",2,2,1,1,0,2
+O5,rules/windows/process_creation/proc_creation_win_powershell_hide_services_via_set_service.yml,1,"min|S| 4->4, escape 0->2",4,4,1,1,0,2
+O5,rules/windows/process_creation/proc_creation_win_regsvr32_susp_child_process.yml,1,"min|S| 2->2, escape 2->4",2,2,1,1,2,4
+O5,rules/windows/process_creation/proc_creation_win_susp_remote_desktop_tunneling.yml,1,"min|S| 2->2, escape 0->2",2,2,1,1,0,2
+O5,rules/windows/registry/registry_set/registry_set_enabling_cor_profiler_env_variables.yml,1,"min|S| 1->1, escape 0->2",1,1,1,1,0,2
+O6,rules-emerging-threats/2021/Exploits/CVE-2021-1675/registry_event_cve_2021_1675_mimikatz_printernightmare_drivers.yml,1,"min|S| 1->1, cut|F| 1->1",1,1,1,1,0,0
+O6,rules-emerging-threats/2021/Exploits/CVE-2021-21972/web_cve_2021_21972_vsphere_unauth_rce_exploit.yml,1,"min|S| 2->2, cut|F| 1->1",2,2,1,1,0,0
+O6,rules-emerging-threats/2021/Exploits/CVE-2021-40444/proc_creation_win_exploit_cve_2021_40444.yml,1,"min|S| 2->2, cut|F| 1->1",2,2,1,1,2,2
+O6,rules-emerging-threats/2021/Malware/FoggyWeb/image_load_malware_foggyweb_nobelium.yml,1,"min|S| 1->1, cut|F| 1->1",1,1,1,1,0,0
+O6,rules-emerging-threats/2023/Exploits/CVE-2023-21554/win_cve_2023_21554_msmq_corrupted_packet.yml,1,"min|S| 3->3, cut|F| 1->1",3,3,1,1,0,0
+O6,rules-emerging-threats/2023/Exploits/CVE-2023-43261/proxy_exploit_cve_2023_43261_milesight_information_disclosure.yml,1,"min|S| 3->3, cut|F| 1->1",3,3,1,1,0,0
+O6,rules-emerging-threats/2023/Malware/Pikabot/proc_creation_win_malware_pikabot_discovery.yml,1,"min|S| 2->2, cut|F| 1->1",2,2,1,1,0,0
+O6,rules-threat-hunting/windows/process_creation/proc_creation_win_office_svchost_parent.yml,1,"min|S| 2->2, cut|F| 1->1",2,2,1,1,0,0
+O6,rules-threat-hunting/windows/process_creation/proc_creation_win_susp_script_exec_from_compressed_parent.yml,1,"min|S| 4->4, cut|F| 1->1",4,4,1,1,0,0
+O6,rules/application/opencanary/opencanary_smb_file_open.yml,1,"min|S| 1->1, cut|F| 1->1",1,1,1,1,0,0
+O6,rules/application/rpc_firewall/rpc_firewall_atsvc_lateral_movement.yml,1,"min|S| 4->4, cut|F| 1->1",4,4,1,1,0,0
+O6,rules/linux/process_creation/proc_creation_lnx_curl_wget_exec_tmp.yml,1,"min|S| 3->3, cut|F| 1->1",3,3,1,1,0,0
+O6,rules/windows/builtin/security/win_security_ad_user_enumeration.yml,1,"min|S| 3->3, cut|F| 1->1",3,3,1,1,2,2
+O6,rules/windows/file/file_event/file_event_win_comodo_itsm_potentially_suspicious_file_creation.yml,1,"min|S| 2->2, cut|F| 1->1",2,2,1,1,0,0
+O6,rules/windows/file/file_event/file_event_win_susp_lnk_double_extension.yml,1,"min|S| 2->2, cut|F| 1->1",2,2,1,1,8,8
+O6,rules/windows/powershell/powershell_script/posh_ps_create_volume_shadow_copy.yml,1,"min|S| 3->3, cut|F| 1->1",3,3,1,1,0,0
+O6,rules/windows/process_creation/proc_creation_win_bcdedit_susp_execution.yml,1,"min|S| 2->2, cut|F| 1->1",2,2,1,1,0,0
+O6,rules/windows/process_creation/proc_creation_win_fsutil_drive_enumeration.yml,1,"min|S| 2->2, cut|F| 1->1",2,2,1,1,0,0
+O6,rules/windows/process_creation/proc_creation_win_hktl_certify.yml,0,"min|S| 1->1, cut|F| 4->1",1,1,4,1,0,0
+O6,rules/windows/process_creation/proc_creation_win_msiexec_install_remote.yml,1,"min|S| 4->4, cut|F| 1->1",4,4,1,1,2,2
+O6,rules/windows/process_creation/proc_creation_win_mstsc_run_local_rpd_file_susp_parent.yml,1,"min|S| 2->2, cut|F| 1->1",2,2,1,1,0,0
+O6,rules/windows/process_creation/proc_creation_win_pua_frp.yml,0,"min|S| 1->1, cut|F| 3->1",1,1,3,1,0,0
+O6,rules/windows/process_creation/proc_creation_win_rundll32_ads_stored_dll_execution.yml,1,"min|S| 2->2, cut|F| 1->1",2,2,1,1,0,0
+O6,rules/windows/process_creation/proc_creation_win_tscon_rdp_session_hijacking.yml,1,"min|S| 2->2, cut|F| 1->1",2,2,1,1,0,0
+O6,rules/windows/registry/registry_set/registry_set_persistence_shim_database_susp_application.yml,1,"min|S| 2->2, cut|F| 1->1",2,2,1,1,0,0
+O7,rules-emerging-threats/2020/TA/Winnti/proc_creation_win_apt_winnti_mal_hk_jan20.yml,1,"cut|F| 1->2, necessary ['Image']->[]",1,1,1,2,0,0
+O7,rules-emerging-threats/2021/Malware/FoggyWeb/image_load_malware_foggyweb_nobelium.yml,1,"cut|F| 1->2, necessary ['ImageLoaded']->[]",1,1,1,2,0,0
+O7,rules-emerging-threats/2021/Malware/Moriya-Rootkit/file_event_win_moriya_rootkit.yml,1,"cut|F| 1->2, necessary ['TargetFilename']->[]",1,1,1,2,0,0
+O7,rules-emerging-threats/2022/Malware/Raspberry-Robin/proc_creation_win_malware_raspberry_robin_single_dot_ending_file.yml,1,"cut|F| 1->2, necessary ['CommandLine']->[]",1,1,1,2,0,0
+O7,rules-emerging-threats/2023/TA/Diamond-Sleet/file_event_win_apt_diamond_sleet_indicators.yml,1,"cut|F| 1->2, necessary ['TargetFilename']->[]",1,1,1,2,0,0
+O7,rules-emerging-threats/2026/Exploits/CVE-2026-63030/web_exploit_cve_2026_63030_wp2shell_tool_useragent.yml,1,"cut|F| 1->2, necessary ['cs-user-agent']->[]",1,1,1,2,0,0
+O7,rules-threat-hunting/network/net_dns_low_reputation_etld.yml,1,"cut|F| 1->2, necessary ['query']->[]",1,1,1,2,0,0
+O7,rules-threat-hunting/windows/file/file_event/file_event_win_dump_file_creation.yml,1,"cut|F| 1->2, necessary ['TargetFilename']->[]",1,1,1,2,0,0
+O7,rules/application/github/audit/github_pages_site_changed_to_public.yml,1,"cut|F| 1->2, necessary ['action']->[]",1,1,1,2,0,0
+O7,rules/cloud/azure/identity_protection/azure_identity_protection_atypical_travel.yml,1,"cut|F| 1->2, necessary ['riskEventType']->[]",1,1,1,2,0,0
+O7,rules/cloud/azure/identity_protection/azure_identity_protection_token_issuer_anomaly.yml,1,"cut|F| 1->2, necessary ['riskEventType']->[]",1,1,1,2,0,0
+O7,rules/cloud/gcp/audit/gcp_sql_database_modified_or_deleted.yml,1,"cut|F| 1->2, necessary ['gcp.audit.method_name']->[]",1,1,1,2,0,0
+O7,rules/identity/okta/okta_security_threat_detected.yml,1,"cut|F| 1->2, necessary ['eventType']->[]",1,1,1,2,0,0
+O7,rules/identity/okta/okta_user_account_locked_out.yml,1,"cut|F| 1->2, necessary ['displayMessage']->[]",1,1,1,2,0,0
+O7,rules/windows/driver_load/driver_load_win_susp_temp_use.yml,1,"cut|F| 1->2, necessary ['ImageLoaded']->[]",1,1,1,2,0,0
+O7,rules/windows/file/file_delete/file_delete_win_delete_powershell_command_history.yml,1,"cut|F| 1->2, necessary ['TargetFilename']->[]",1,1,1,2,0,0
+O7,rules/windows/file/file_event/file_event_win_hktl_hivenightmare_file_exports.yml,1,"cut|F| 1->2, necessary ['TargetFilename']->[]",1,1,1,2,0,0
+O7,rules/windows/network_connection/net_connection_win_domain_ngrok_tunnel.yml,1,"cut|F| 1->2, necessary ['DestinationHostname']->[]",1,1,1,2,0,0
+O7,rules/windows/pipe_created/pipe_created_hktl_cobaltstrike_re.yml,1,"cut|F| 1->2, necessary ['PipeName']->[]",1,1,1,2,0,0
+O7,rules/windows/powershell/powershell_script/posh_ps_capture_screenshots.yml,1,"cut|F| 1->2, necessary ['ScriptBlockText']->[]",1,1,1,2,0,0
+O7,rules/windows/process_creation/proc_creation_win_powershell_get_clipboard.yml,1,"cut|F| 1->2, necessary ['CommandLine']->[]",1,1,1,2,0,0
+O7,rules/windows/process_creation/proc_creation_win_quickassist_execution.yml,1,"cut|F| 1->2, necessary ['Image']->[]",1,1,1,2,0,0
+O7,rules/windows/process_creation/proc_creation_win_susp_cli_obfuscation_escape_char.yml,1,"cut|F| 1->2, necessary ['CommandLine']->[]",1,1,1,2,0,0
+O7,rules/windows/process_creation/proc_creation_win_susp_crypto_mining_monero.yml,1,"cut|F| 1->2, necessary ['CommandLine']->[]",1,1,1,2,3,3
+O7,rules/windows/registry/registry_set/registry_set_change_rdp_port.yml,1,"cut|F| 1->2, necessary ['TargetObject']->[]",1,1,1,2,1,1
+O6b,rules-emerging-threats/2021/Exploits/CVE-2021-22005/web_cve_2021_22005_vmware_file_upload.yml,1,"min|S| 2->2, cut|F| 1->1",2,2,1,1,0,0
+O6b,rules-emerging-threats/2021/Exploits/CVE-2021-26814/web_cve_2021_26814_wzuh_rce.yml,1,"min|S| 1->1, cut|F| 1->1",1,1,1,1,0,0
+O6b,rules-emerging-threats/2021/Malware/FoggyWeb/image_load_malware_foggyweb_nobelium.yml,1,"min|S| 1->1, cut|F| 1->1",1,1,1,1,0,0
+O6b,rules-emerging-threats/2021/TA/PRIVATELOG/image_load_usp_svchost_clfsw32.yml,1,"min|S| 2->2, cut|F| 1->1",2,2,1,1,0,0
+O6b,rules-emerging-threats/2023/Exploits/CVE-2023-36884/proxy_exploit_cve_2023_36884_office_windows_html_rce_extenstion_ip_pattern_traffic.yml,1,"min|S| 2->2, cut|F| 1->1",2,2,1,1,0,0
+O6b,rules-emerging-threats/2023/Exploits/CVE-2023-4966/web_exploit_cve_2023_4966_citrix_sensitive_information_disclosure_exploit.yml,1,"min|S| 3->3, cut|F| 1->1",3,3,1,1,0,0
+O6b,rules-emerging-threats/2023/Malware/SNAKE/proc_creation_win_malware_snake_installer_cli_args.yml,1,"min|S| 1->1, cut|F| 1->1",1,1,1,1,0,0
+O6b,rules/application/kubernetes/audit/kubernetes_audit_pod_in_system_namespace.yml,1,"min|S| 3->3, cut|F| 1->1",3,3,1,1,0,0
+O6b,rules/application/opencanary/opencanary_ftp_login_attempt.yml,1,"min|S| 1->1, cut|F| 1->1",1,1,1,1,0,0
+O6b,rules/application/opencanary/opencanary_portscan_syn_scan.yml,1,"min|S| 1->1, cut|F| 1->1",1,1,1,1,0,0
+O6b,rules/application/opencanary/opencanary_ssh_new_connection.yml,1,"min|S| 1->1, cut|F| 1->1",1,1,1,1,0,0
+O6b,rules/application/opencanary/opencanary_tftp_request.yml,1,"min|S| 1->1, cut|F| 1->1",1,1,1,1,0,0
+O6b,rules/cloud/azure/privileged_identity_management/azure_pim_invalid_license.yml,1,"min|S| 1->1, cut|F| 1->1",1,1,1,1,0,0
+O6b,rules/linux/process_creation/proc_creation_lnx_susp_exec_from_dev_shm.yml,1,"min|S| 1->1, cut|F| 1->1",1,1,1,1,0,0
+O6b,rules/windows/builtin/security/account_management/win_security_diagtrack_eop_default_login_username.yml,1,"min|S| 3->3, cut|F| 1->1",3,3,1,1,0,0
+O6b,rules/windows/builtin/security/win_security_windows_defender_exclusions_registry_modified.yml,1,"min|S| 2->2, cut|F| 1->1",2,2,1,1,0,0
+O6b,rules/windows/file/file_event/file_event_win_susp_vscode_powershell_profile.yml,1,"min|S| 1->1, cut|F| 1->1",1,1,1,1,0,0
+O6b,rules/windows/powershell/powershell_module/posh_pm_invoke_obfuscation_clip.yml,1,"min|S| 1->1, cut|F| 1->1",1,1,1,1,0,0
+O6b,rules/windows/powershell/powershell_script/posh_ps_copy_item_system_directory.yml,1,"min|S| 1->1, cut|F| 1->1",1,1,1,1,0,0
+O6b,rules/windows/process_creation/proc_creation_win_at_interactive_execution.yml,1,"min|S| 2->2, cut|F| 1->1",2,2,1,1,0,0
+O6b,rules/windows/process_creation/proc_creation_win_device_credential_deployment.yml,1,"min|S| 1->1, cut|F| 1->1",1,1,1,1,0,0
+O6b,rules/windows/process_creation/proc_creation_win_sftp_proxy_command_execution.yml,1,"min|S| 2->2, cut|F| 1->1",2,2,1,1,0,0
+O6b,rules/windows/process_creation/proc_creation_win_splwow64_cli_anomaly.yml,1,"min|S| 2->2, cut|F| 1->1",2,2,1,1,0,0
+O6b,rules/windows/registry/registry_set/registry_set_disabled_microsoft_defender_eventlog.yml,1,"min|S| 2->2, cut|F| 1->1",2,2,1,1,0,0
+O6b,rules/windows/registry/registry_set/registry_set_uac_disable_secure_desktop_prompt.yml,1,"min|S| 2->2, cut|F| 1->1",2,2,1,1,0,0
+O8,rules-emerging-threats/2021/Exploits/CVE-2021-40539/web_cve_2021_40539_adselfservice.yml,1,"min|S| 1->3 (k=3), cut|F| 1->1",1,3,1,1,0,0
+O8,rules-emerging-threats/2021/Exploits/CVE-2021-42321/win_exchange_cve_2021_42321.yml,1,"min|S| 2->3 (k=2), cut|F| 1->1",2,3,1,1,0,0
+O8,rules-emerging-threats/2022/Exploits/CVE-2022-26134/proc_creation_lnx_exploit_cve_2022_26134_atlassian_confluence.yml,1,"min|S| 3->12 (k=10), cut|F| 1->1",3,12,1,1,0,0
+O8,rules-emerging-threats/2022/Malware/SocGholish/proc_creation_win_malware_socgholish_fakeupdates_activity.yml,0,"min|S| 7->8 (k=6), cut|F| 1->1",7,8,1,1,0,0
+O8,rules-emerging-threats/2023/Exploits/CVE-2023-36884/proxy_exploit_cve_2023_36884_office_windows_html_rce_traffic.yml,1,"min|S| 2->12 (k=11), cut|F| 1->1",2,12,1,1,0,0
+O8,rules-emerging-threats/2023/Malware/COLDSTEEL/proc_creation_win_malware_coldsteel_cleanup.yml,1,"min|S| 4->6 (k=3), cut|F| 1->1",4,6,1,1,0,0
+O8,rules-threat-hunting/windows/registry/registry_set/registry_set_service_image_path_user_controlled_folder.yml,1,"min|S| 4->6 (k=3), cut|F| 1->1",4,6,1,1,8,8
+O8,rules/category/antivirus/av_remote_access_toolkit.yml,1,"min|S| 1->46 (k=46), cut|F| 1->1",1,46,1,1,0,0
+O8,rules/linux/auditd/execve/lnx_auditd_susp_service_reload_or_restart.yml,1,"min|S| 3->4 (k=2), cut|F| 1->1",3,4,1,1,0,0
+O8,rules/linux/process_creation/proc_creation_lnx_base64_shebang_cli.yml,1,"min|S| 1->5 (k=5), cut|F| 1->1",1,5,1,1,0,0
+O8,rules/linux/process_creation/proc_creation_lnx_bpf_kprob_tracing_enabled.yml,0,"min|S| 3->2 (k=2), cut|F| 1->1",3,2,1,1,0,0
+O8,rules/windows/builtin/dns_client/win_dns_client_put_io.yml,1,"min|S| 2->3 (k=2), cut|F| 1->1",2,3,1,1,0,0
+O8,rules/windows/dns_query/dns_query_win_common_malware_hosting_services.yml,1,"min|S| 1->7 (k=7), cut|F| 1->1",1,7,1,1,0,0
+O8,rules/windows/pipe_created/pipe_created_sysinternals_psexec_default_pipe_susp_location.yml,1,"min|S| 2->6 (k=5), cut|F| 1->1",2,6,1,1,0,0
+O8,rules/windows/powershell/powershell_script/posh_ps_dsinternals_cmdlets.yml,1,"min|S| 1->63 (k=63), cut|F| 1->1",1,63,1,1,0,0
+O8,rules/windows/process_creation/proc_creation_win_auditpol_nt_resource_kit_usage.yml,1,"min|S| 1->7 (k=7), cut|F| 1->1",1,7,1,1,0,0
+O8,rules/windows/process_creation/proc_creation_win_lolbin_susp_grpconv.yml,1,"min|S| 1->2 (k=2), cut|F| 1->1",1,2,1,1,0,0
+O8,rules/windows/process_creation/proc_creation_win_powershell_base64_encoded_obfusc.yml,1,"min|S| 1->24 (k=24), cut|F| 1->1",1,24,1,1,0,0
+O8,rules/windows/process_creation/proc_creation_win_powershell_public_folder.yml,1,"min|S| 2->13 (k=12), cut|F| 1->1",2,13,1,1,0,0
+O8,rules/windows/process_creation/proc_creation_win_powershell_susp_download_patterns.yml,1,"min|S| 1->6 (k=6), cut|F| 1->1",1,6,1,1,0,0
+O8,rules/windows/process_creation/proc_creation_win_susp_emoji_usage_in_cli_2.yml,1,"min|S| 1->994 (k=994), cut|F| 1->1",1,994,1,1,0,0
+O8,rules/windows/process_creation/proc_creation_win_susp_emoji_usage_in_cli_4.yml,1,"min|S| 1->745 (k=745), cut|F| 1->1",1,745,1,1,0,0
+O8,rules/windows/registry/registry_event/registry_event_susp_lsass_dll_load.yml,1,"min|S| 1->2 (k=2), cut|F| 1->1",1,2,1,1,3,3
+O8,rules/windows/registry/registry_set/registry_set_change_winevt_channelaccess.yml,1,"min|S| 3->5 (k=3), cut|F| 1->1",3,5,1,1,3,3
+O8,rules/windows/registry/registry_set/registry_set_pua_sysinternals_susp_execution_via_eula.yml,1,"min|S| 2->11 (k=10), cut|F| 1->1",2,11,1,1,0,0
+O8b,rules-emerging-threats/2021/Exploits/CVE-2021-1675/image_load_exploit_cve_2021_1675_spoolsv_dll_load.yml,1,"min|S| 3->4 (k=2), cut|F| 1->1",3,4,1,1,0,0
+O8b,rules-emerging-threats/2021/Exploits/CVE-2021-40539/web_cve_2021_40539_manageengine_adselfservice_exploit.yml,1,"min|S| 1->3 (k=3), cut|F| 1->1",1,3,1,1,0,0
+O8b,rules-emerging-threats/2021/Exploits/SystemNightmare-Exploit/proc_creation_win_exploit_other_systemnightmare.yml,1,"min|S| 1->3 (k=3), cut|F| 1->1",1,3,1,1,0,0
+O8b,rules-emerging-threats/2022/Exploits/CVE-2022-33891/proc_creation_lnx_exploit_cve_2022_33891_spark_shell_command_injection.yml,1,"min|S| 2->3 (k=2), cut|F| 1->1",2,3,1,1,0,0
+O8b,rules-emerging-threats/2023/Malware/Pikabot/proc_creation_win_malware_pikabot_rundll32_uncommon_extension.yml,1,"min|S| 3->7 (k=5), cut|F| 1->1",3,7,1,1,15,15
+O8b,rules-emerging-threats/2023/TA/3CX-Supply-Chain/net_connection_win_malware_3cx_compromise_beaconing_activity.yml,1,"min|S| 2->22 (k=21), cut|F| 1->1",2,22,1,1,0,0
+O8b,rules-emerging-threats/2023/TA/EquationGroup/proxy_apt_equation_group_triangulation_c2_coms.yml,1,"min|S| 1->15 (k=15), cut|F| 1->1",1,15,1,1,0,0
+O8b,rules-emerging-threats/2026/Exploits/CVE-2026-54121/win_security_adcs_certighost_cert_issued_via_chase.yml,1,"min|S| 2->3 (k=2), cut|F| 1->1",2,3,1,1,1,1
+O8b,rules/linux/auditd/execve/lnx_auditd_susp_service_reload_or_restart.yml,1,"min|S| 3->4 (k=2), cut|F| 1->1",3,4,1,1,0,0
+O8b,rules/linux/process_creation/proc_creation_lnx_base64_shebang_cli.yml,1,"min|S| 1->5 (k=5), cut|F| 1->1",1,5,1,1,0,0
+O8b,rules/linux/process_creation/proc_creation_lnx_malware_gobrat_grep_payload_discovery.yml,1,"min|S| 2->5 (k=4), cut|F| 1->1",2,5,1,1,0,0
+O8b,rules/linux/process_creation/proc_creation_lnx_services_stop_and_disable.yml,1,"min|S| 2->3 (k=2), cut|F| 1->1",2,3,1,1,8,8
+O8b,rules/linux/process_creation/proc_creation_lnx_susp_curl_useragent.yml,1,"min|S| 2->3 (k=2), cut|F| 1->1",2,3,1,1,0,0
+O8b,rules/windows/builtin/security/win_security_susp_scheduled_task_delete_or_disable.yml,1,"min|S| 2->8 (k=7), cut|F| 1->1",2,8,1,1,3,3
+O8b,rules/windows/builtin/system/service_control_manager/win_system_mal_creddumper.yml,1,"min|S| 3->9 (k=7), cut|F| 1->1",3,9,1,1,0,0
+O8b,rules/windows/file/file_event/file_event_win_office_publisher_files_in_susp_locations.yml,1,"min|S| 2->5 (k=4), cut|F| 1->1",2,5,1,1,0,0
+O8b,rules/windows/image_load/image_load_office_powershell_dll_load.yml,1,"min|S| 2->3 (k=2), cut|F| 1->1",2,3,1,1,0,0
+O8b,rules/windows/powershell/powershell_script/posh_ps_susp_zip_compress.yml,1,"min|S| 1->3 (k=3), cut|F| 1->1",1,3,1,1,0,0
+O8b,rules/windows/process_creation/proc_creation_win_cmd_sticky_key_like_backdoor_execution.yml,1,"min|S| 3->8 (k=6), cut|F| 1->1",3,8,1,1,0,0
+O8b,rules/windows/process_creation/proc_creation_win_powershell_console_history_file_access.yml,1,"min|S| 1->2 (k=2), cut|F| 1->1",1,2,1,1,0,0
+O8b,rules/windows/process_creation/proc_creation_win_powershell_susp_parameter_variation.yml,1,"min|S| 2->109 (k=108), cut|F| 1->1",2,109,1,1,0,0
+O8b,rules/windows/process_creation/proc_creation_win_susp_ntfs_short_name_use_cli.yml,1,"min|S| 1->18 (k=18), cut|F| 1->1",1,18,1,1,3,3
+O8b,rules/windows/process_creation/proc_creation_win_susp_web_request_cmd_and_cmdlets.yml,1,"min|S| 1->10 (k=10), cut|F| 1->1",1,10,1,1,0,0
+O8b,rules/windows/registry/registry_set/registry_set_disable_system_restore.yml,1,"min|S| 3->4 (k=2), cut|F| 1->1",3,4,1,1,0,0
+O8b,rules/windows/registry/registry_set/registry_set_lsass_usermode_dumping.yml,1,"min|S| 2->3 (k=2), cut|F| 1->1",2,3,1,1,0,0

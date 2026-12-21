@@ -1,0 +1,154 @@
+{
+  "selection": "rules/windows/process_creation",
+  "uetz_published": {
+    "CommandLine": 45.0,
+    "Image": 29.0,
+    "ParentImage": 10.0
+  },
+  "years": {
+    "2021": {
+      "failures": 1,
+      "files": 292,
+      "per_atom": {
+        "CommandLine": 54.56431535269709,
+        "Image": 25.103734439834025,
+        "ParentImage": 8.644536652835408,
+        "_total": 1446
+      },
+      "per_item": {
+        "CommandLine": 43.38335607094134,
+        "Image": 31.377899045020463,
+        "ParentImage": 10.641200545702592,
+        "_total": 733
+      },
+      "per_rule": {
+        "CommandLine": 38.80597014925373,
+        "Image": 31.343283582089555,
+        "ParentImage": 12.313432835820896,
+        "_total": 536
+      },
+      "per_value": {
+        "CommandLine": 52.138728323699425,
+        "Image": 27.803468208092486,
+        "ParentImage": 9.017341040462428,
+        "_total": 1730
+      },
+      "raw": {
+        "per_atom": {
+          "CommandLine": 789,
+          "Description": 14,
+          "EventID": 11,
+          "Image": 363,
+          "OriginalFileName": 41,
+          "ParentCommandLine": 12,
+          "ParentImage": 125,
+          "sha1": 20
+        },
+        "per_item": {
+          "CommandLine": 318,
+          "Description": 16,
+          "EventID": 12,
+          "Image": 230,
+          "ParentCommandLine": 12,
+          "ParentImage": 78,
+          "Product": 8,
+          "User": 8
+        },
+        "per_rule": {
+          "CommandLine": 208,
+          "Description": 13,
+          "EventID": 11,
+          "Image": 168,
+          "OriginalFileName": 8,
+          "ParentCommandLine": 9,
+          "ParentImage": 66,
+          "User": 8
+        },
+        "per_value": {
+          "CommandLine": 902,
+          "Description": 16,
+          "EventID": 12,
+          "Image": 481,
+          "OriginalFileName": 41,
+          "ParentCommandLine": 17,
+          "ParentImage": 156,
+          "sha1": 20
+        }
+      },
+      "rules": 304,
+      "rules_extra": 300
+    },
+    "2026": {
+      "failures": 0,
+      "files": 1185,
+      "per_atom": {
+        "CommandLine": 69.38367129135538,
+        "Image": 15.661686232657418,
+        "ParentImage": 3.135005336179296,
+        "_total": 14992
+      },
+      "per_item": {
+        "CommandLine": 43.43786295005807,
+        "Image": 26.922183507549363,
+        "ParentImage": 8.08362369337979,
+        "_total": 4305
+      },
+      "per_rule": {
+        "CommandLine": 31.29822207312982,
+        "Image": 31.29822207312982,
+        "ParentImage": 8.185172760818517,
+        "_total": 2981
+      },
+      "per_value": {
+        "CommandLine": 67.46201257094037,
+        "Image": 16.824311954598155,
+        "ParentImage": 4.241166778543968,
+        "_total": 16387
+      },
+      "raw": {
+        "per_atom": {
+          "CommandLine": 10402,
+          "Description": 82,
+          "Hashes": 432,
+          "Image": 2348,
+          "IntegrityLevel": 76,
+          "OriginalFileName": 930,
+          "ParentCommandLine": 136,
+          "ParentImage": 470
+        },
+        "per_item": {
+          "CommandLine": 1870,
+          "Description": 73,
+          "Hashes": 39,
+          "Image": 1159,
+          "OriginalFileName": 598,
+          "ParentCommandLine": 82,
+          "ParentImage": 348,
+          "Product": 48
+        },
+        "per_rule": {
+          "CommandLine": 933,
+          "Description": 70,
+          "Hashes": 39,
+          "Image": 933,
+          "OriginalFileName": 582,
+          "ParentCommandLine": 58,
+          "ParentImage": 244,
+          "Product": 47
+        },
+        "per_value": {
+          "CommandLine": 11055,
+          "Description": 85,
+          "Hashes": 432,
+          "Image": 2757,
+          "IntegrityLevel": 82,
+          "OriginalFileName": 938,
+          "ParentCommandLine": 193,
+          "ParentImage": 695
+        }
+      },
+      "rules": 1185,
+      "rules_extra": 1185
+    }
+  }
+}

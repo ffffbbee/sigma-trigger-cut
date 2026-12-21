@@ -1,0 +1,9 @@
+title: case 2
+logsource:
+  product: test
+detection:
+  a:
+    A: x
+  b:
+    B: null
+  condition: a or b

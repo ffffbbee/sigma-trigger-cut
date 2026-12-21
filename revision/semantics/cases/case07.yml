@@ -1,0 +1,9 @@
+title: case 7
+logsource:
+  product: test
+detection:
+  sel:
+    S: x
+  filter:
+    F: null
+  condition: sel and not filter

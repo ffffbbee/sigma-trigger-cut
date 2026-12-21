@@ -1,0 +1,241 @@
+{
+ "excluded_null_negation": 18,
+ "predictors": {
+  "cut": {
+   "tp": 1244,
+   "fp": 0,
+   "fn": 20,
+   "tn": 320,
+   "n": 1584,
+   "precision": 1.0,
+   "recall": 0.9842,
+   "accuracy": 0.9874,
+   "rules": {
+    "nopred_kept": 39,
+    "nopred_lost": 6,
+    "pred_lost": 129
+   }
+  },
+  "nec": {
+   "tp": 1241,
+   "fp": 0,
+   "fn": 23,
+   "tn": 320,
+   "n": 1584,
+   "precision": 1.0,
+   "recall": 0.9818,
+   "accuracy": 0.9855,
+   "rules": {
+    "nopred_kept": 39,
+    "nopred_lost": 8,
+    "pred_lost": 127
+   }
+  },
+  "pos": {
+   "tp": 1264,
+   "fp": 174,
+   "fn": 0,
+   "tn": 146,
+   "n": 1584,
+   "precision": 0.879,
+   "recall": 1.0,
+   "accuracy": 0.8902,
+   "rules": {
+    "nopred_kept": 30,
+    "pred_kept": 9,
+    "pred_lost": 135
+   }
+  },
+  "any": {
+   "tp": 1264,
+   "fp": 178,
+   "fn": 0,
+   "tn": 142,
+   "n": 1584,
+   "precision": 0.8766,
+   "recall": 1.0,
+   "accuracy": 0.8876,
+   "rules": {
+    "nopred_kept": 27,
+    "pred_kept": 12,
+    "pred_lost": 135
+   }
+  }
+ },
+ "rules_where_cut_differs_from_naive": [
+  {
+   "path": "rules-emerging-threats/2022/Malware/Hermetic-Wiper/proc_creation_win_malware_hermetic_wiper_activity.yml",
+   "cut_f": "2",
+   "necessary": "",
+   "firings": {
+    "cut=False pos=True any=True lost=True": 6
+   }
+  },
+  {
+   "path": "rules-threat-hunting/windows/process_creation/proc_creation_win_tasklist_basic_execution.yml",
+   "cut_f": "3",
+   "necessary": "",
+   "firings": {
+    "cut=False pos=True any=True lost=False": 4,
+    "cut=False pos=True any=True lost=True": 1
+   }
+  },
+  {
+   "path": "rules/windows/process_creation/proc_creation_win_ftp_arbitrary_command_execution.yml",
+   "cut_f": "2",
+   "necessary": "",
+   "firings": {
+    "cut=False pos=True any=True lost=False": 123
+   }
+  },
+  {
+   "path": "rules/windows/process_creation/proc_creation_win_hktl_purplesharp_indicators.yml",
+   "cut_f": "3",
+   "necessary": "",
+   "firings": {
+    "cut=False pos=True any=True lost=False": 2
+   }
+  },
+  {
+   "path": "rules/windows/process_creation/proc_creation_win_hktl_rubeus.yml",
+   "cut_f": "4",
+   "necessary": "",
+   "firings": {
+    "cut=False pos=True any=True lost=False": 4
+   }
+  },
+  {
+   "path": "rules/windows/process_creation/proc_creation_win_hktl_sharpview.yml",
+   "cut_f": "3",
+   "necessary": "",
+   "firings": {
+    "cut=False pos=True any=True lost=False": 1
+   }
+  },
+  {
+   "path": "rules/windows/process_creation/proc_creation_win_powershell_susp_parent_process.yml",
+   "cut_f": "1",
+   "necessary": "ParentImage",
+   "firings": {
+    "cut=False pos=True any=True lost=False": 3
+   }
+  },
+  {
+   "path": "rules/windows/process_creation/proc_creation_win_pua_chisel.yml",
+   "cut_f": "2",
+   "necessary": "",
+   "firings": {
+    "cut=False pos=True any=True lost=True": 1
+   }
+  },
+  {
+   "path": "rules/windows/process_creation/proc_creation_win_pua_seatbelt.yml",
+   "cut_f": "4",
+   "necessary": "",
+   "firings": {
+    "cut=False pos=True any=True lost=False": 1
+   }
+  },
+  {
+   "path": "rules/windows/process_creation/proc_creation_win_regsvr32_susp_child_process.yml",
+   "cut_f": "1",
+   "necessary": "Image|ParentImage",
+   "firings": {
+    "cut=False pos=False any=True lost=False": 1
+   }
+  },
+  {
+   "path": "rules/windows/process_creation/proc_creation_win_regsvr32_susp_parent.yml",
+   "cut_f": "1",
+   "necessary": "Image|ParentImage",
+   "firings": {
+    "cut=False pos=False any=True lost=False": 1
+   }
+  },
+  {
+   "path": "rules/windows/process_creation/proc_creation_win_susp_execution_from_public_folder_as_parent.yml",
+   "cut_f": "1",
+   "necessary": "ParentImage",
+   "firings": {
+    "cut=False pos=True any=True lost=False": 2
+   }
+  },
+  {
+   "path": "rules/windows/process_creation/proc_creation_win_susp_local_system_owner_account_discovery.yml",
+   "cut_f": "2",
+   "necessary": "",
+   "firings": {
+    "cut=False pos=True any=True lost=False": 34,
+    "cut=False pos=True any=True lost=True": 2
+   }
+  },
+  {
+   "path": "rules/windows/process_creation/proc_creation_win_susp_ntds.yml",
+   "cut_f": "2",
+   "necessary": "",
+   "firings": {
+    "cut=False pos=True any=True lost=True": 9
+   }
+  },
+  {
+   "path": "rules/windows/process_creation/proc_creation_win_webshell_susp_process_spawned_from_webserver.yml",
+   "cut_f": "1",
+   "necessary": "Image|ParentImage",
+   "firings": {
+    "cut=False pos=False any=True lost=False": 2
+   }
+  },
+  {
+   "path": "rules/windows/process_creation/proc_creation_win_wmiprvse_susp_child_processes.yml",
+   "cut_f": "1",
+   "necessary": "Image|ParentImage",
+   "firings": {
+    "cut=False pos=True any=True lost=True": 1
+   }
+  }
+ ],
+ "rules_where_cut_differs_from_necessary": [
+  {
+   "path": "rules/windows/process_creation/proc_creation_win_cmd_path_traversal.yml",
+   "cut_f": "2",
+   "cases": [
+    {
+     "removed": [
+      "CommandLine"
+     ],
+     "min_cuts": [
+      [
+       "CommandLine",
+       "ParentCommandLine"
+      ]
+     ],
+     "cut": true,
+     "nec": false,
+     "lost": true,
+     "firings": 1
+    }
+   ]
+  },
+  {
+   "path": "rules/windows/process_creation/proc_creation_win_renamed_sysinternals_procdump.yml",
+   "cut_f": "2",
+   "cases": [
+    {
+     "removed": [
+      "CommandLine"
+     ],
+     "min_cuts": [
+      [
+       "CommandLine",
+       "OriginalFileName"
+      ]
+     ],
+     "cut": true,
+     "nec": false,
+     "lost": true,
+     "firings": 2
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+# Released files that contain an absolute local path and must keep it, with the reason
+#
+# check_local_paths.py fails on any released file that records the filesystem of the machine
+# that produced it, because such a file does not reproduce at a reader's. Two files match
+# that pattern and neither of them is that: one carries paths as *data* — the values Sigma
+# rules match on, quoted from the corpus — and one is a record of an environment, where the
+# path is what pip reported.
+#
+# The distinction the check cannot draw on its own is between a path the artefact *was
+# produced at* and a path the artefact is *about*. That is a judgement, so it is written
+# down rather than encoded, and an entry without a reason is not an entry.
+#
+# Format: path<TAB>reason. Lines beginning with # are comments.
+
+core/environment/pip-freeze-main.txt	the `pip freeze` of the environment of record, quoted as printed except that the account names in the paths are replaced by <build-account>. Several packages resolve to file:// URLs under the build account of the conda channel they came from, not under this machine's; rewriting them would make the record disagree with what pip printed
+core/manual_check_30.txt	the worksheet of 30 rules read by hand: the paths are inside the rules' own detection items, which is what was being read

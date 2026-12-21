@@ -1,0 +1,16 @@
+{
+ "case01.yml": {"cut": 1, "family": [["A"]], "reason": null},
+ "case02.yml": {"cut": null, "family": null, "reason": "absence_path"},
+ "case03.yml": {"cut": 1, "family": [["A"]], "reason": null},
+ "case04.yml": {"cut": null, "family": null, "reason": "absence_path"},
+ "case05.yml": {"cut": 1, "family": [["A"], ["B"]], "reason": null},
+ "case06.yml": {"cut": 2, "family": [["A", "B"]], "reason": null},
+ "case07.yml": {"cut": 1, "family": [["S"]], "reason": null, "suppression_fields": ["F"]},
+ "case08.yml": {"cut": 1, "family": [["S"]], "reason": null, "suppression_fields": ["F"]},
+ "case09.yml": {"cut": 1, "family": [["S"]], "reason": null, "suppression_fields": []},
+ "case10.yml": {"cut": 1, "family": [["A"]], "reason": null},
+ "case11.yml": {"cut": 1, "family": [["A"]], "reason": null, "min_s": 2},
+ "case12.yml": {"cut": 1, "family": [["A"], ["B"]], "reason": null},
+ "case13.yml": {"cut": 1, "family": [["A"], ["B"]], "reason": null},
+ "case14.yml": {"positive_fields": ["F"], "negative_fields": ["S"]}
+}

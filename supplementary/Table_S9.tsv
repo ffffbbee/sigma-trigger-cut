@@ -1,0 +1,458 @@
+channel	event_id	audit_subcategory	P1	P2	P2b	P3	basis_P1	basis_P2	basis_P2b	basis_P3
+Security	1100		collected	collected	collected	collected	event log service event: not governed by the audit policy	event log service event: not governed by the audit policy	event log service event: not governed by the audit policy	event log service event: not governed by the audit policy
+Security	1102		collected	collected	collected	collected	event log service event: not governed by the audit policy	event log service event: not governed by the audit policy	event log service event: not governed by the audit policy	event log service event: not governed by the audit policy
+Security	1104		collected	collected	collected	collected	event log service event: not governed by the audit policy	event log service event: not governed by the audit policy	event log service event: not governed by the audit policy	event log service event: not governed by the audit policy
+Security	1105		collected	collected	collected	collected	event log service event: not governed by the audit policy	event log service event: not governed by the audit policy	event log service event: not governed by the audit policy	event log service event: not governed by the audit policy
+Security	1108		collected	collected	collected	collected	event log service event: not governed by the audit policy	event log service event: not governed by the audit policy	event log service event: not governed by the audit policy	event log service event: not governed by the audit policy
+Security	4608	Security State Change	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4609	Security State Change	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4610	Security System Extension	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4611	Security System Extension	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4612	System Integrity	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4614	Security System Extension	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4615	System Integrity	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4616	Security State Change	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4618	System Integrity	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4621	Security State Change	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4622	Security System Extension	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4624	Logon	collected	collected	collected	collected	subcategory audited (F+S)	subcategory audited (F+S)	subcategory audited (F+S)	subcategory audited (F+S)
+Security	4625	Logon	collected	collected	collected	collected	subcategory audited (F+S)	subcategory audited (F+S)	subcategory audited (F+S)	subcategory audited (F+S)
+Security	4626	Logon	collected	collected	collected	collected	subcategory audited (F+S)	subcategory audited (F+S)	subcategory audited (F+S)	subcategory audited (F+S)
+Security	4627	Group Membership	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4634	Logoff	collected	collected	collected	collected	subcategory audited (S)	subcategory audited (S)	subcategory audited (S)	subcategory audited (S)
+Security	4646	IPsec Main Mode	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4647	Logoff	collected	collected	collected	collected	subcategory audited (S)	subcategory audited (S)	subcategory audited (S)	subcategory audited (S)
+Security	4648	Logon	collected	collected	collected	collected	subcategory audited (F+S)	subcategory audited (F+S)	subcategory audited (F+S)	subcategory audited (F+S)
+Security	4649	Other Logon/Logoff Events	partially collected	not collected	not collected	partially collected	audited only on host role dc	subcategory not audited	subcategory not audited	audited only on host role dc
+Security	4650	IPsec Main Mode	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4651	IPsec Main Mode	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4652	IPsec Main Mode	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4653	IPsec Main Mode	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4654	IPsec Quick Mode	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4655	IPsec Main Mode	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4656	Handle Manipulation	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4657	Registry	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4658	Handle Manipulation	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4659	Kernel | SAM	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4660	Kernel | SAM	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4661	Kernel | SAM	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4662	Directory Service Access	partially collected	not collected	not collected	partially collected	audited only on host role dc	subcategory not audited	subcategory not audited	audited only on host role dc
+Security	4663	Kernel | SAM	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4664	File System	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4665	Application Generated	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4666	Application Generated	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4667	Application Generated	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4668	Application Generated	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4670	Subcategory (special)	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4671	Other Object Access Events	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4672	Sensitive Privilege Use / Non Sensitive Privilege Use	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4673	Sensitive Privilege Use / Non Sensitive Privilege Use	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4674	Sensitive Privilege Use / Non Sensitive Privilege Use	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4675	Logon	collected	collected	collected	collected	subcategory audited (F+S)	subcategory audited (F+S)	subcategory audited (F+S)	subcategory audited (F+S)
+Security	4688	Process Creation	collected	not collected	collected	collected	subcategory audited (F+S)	subcategory not audited	subcategory audited (S)	subcategory audited (F+S)
+Security	4689	Process Termination	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4690	Handle Manipulation	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4691	Other Object Access Events	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4692	DPAPI Activity	collected	not collected	not collected	collected	subcategory audited (F+S)	subcategory not audited	subcategory not audited	subcategory audited (F+S)
+Security	4693	DPAPI Activity	collected	not collected	not collected	collected	subcategory audited (F+S)	subcategory not audited	subcategory not audited	subcategory audited (F+S)
+Security	4694	DPAPI Activity	collected	not collected	not collected	collected	subcategory audited (F+S)	subcategory not audited	subcategory not audited	subcategory audited (F+S)
+Security	4695	DPAPI Activity	collected	not collected	not collected	collected	subcategory audited (F+S)	subcategory not audited	subcategory not audited	subcategory audited (F+S)
+Security	4696	Process Creation	collected	not collected	collected	collected	subcategory audited (F+S)	subcategory not audited	subcategory audited (S)	subcategory audited (F+S)
+Security	4697	Security System Extension	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4698	Other Object Access Events	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4699	Other Object Access Events	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4700	Other Object Access Events	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4701	Other Object Access Events	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4702	Other Object Access Events	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4703	Authorization Policy Change	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4704	Authorization Policy Change	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4705	Authorization Policy Change	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4706	Authorization Policy Change	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4707	Authorization Policy Change	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4709	Filtering Platform Policy Change	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4710	Filtering Platform Policy Change	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4711	Filtering Platform Policy Change	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4712	Filtering Platform Policy Change	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4713	Authentication Policy Change	collected	collected	collected	collected	subcategory audited (F+S)	subcategory audited (S)	subcategory audited (S)	subcategory audited (F+S)
+Security	4714	Authorization Policy Change	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4715	Audit Policy Change	collected	collected	collected	collected	subcategory audited (F+S)	subcategory audited (S)	subcategory audited (S)	subcategory audited (F+S)
+Security	4716	Authentication Policy Change	collected	collected	collected	collected	subcategory audited (F+S)	subcategory audited (S)	subcategory audited (S)	subcategory audited (F+S)
+Security	4717	Authentication Policy Change	collected	collected	collected	collected	subcategory audited (F+S)	subcategory audited (S)	subcategory audited (S)	subcategory audited (F+S)
+Security	4718	Authentication Policy Change	collected	collected	collected	collected	subcategory audited (F+S)	subcategory audited (S)	subcategory audited (S)	subcategory audited (F+S)
+Security	4719	Audit Policy Change	collected	collected	collected	collected	subcategory audited (F+S)	subcategory audited (S)	subcategory audited (S)	subcategory audited (F+S)
+Security	4720	User Account Management	collected	collected	collected	collected	subcategory audited (F+S)	subcategory audited (S)	subcategory audited (S)	subcategory audited (F+S)
+Security	4722	User Account Management	collected	collected	collected	collected	subcategory audited (F+S)	subcategory audited (S)	subcategory audited (S)	subcategory audited (F+S)
+Security	4723	User Account Management	collected	collected	collected	collected	subcategory audited (F+S)	subcategory audited (S)	subcategory audited (S)	subcategory audited (F+S)
+Security	4724	User Account Management	collected	collected	collected	collected	subcategory audited (F+S)	subcategory audited (S)	subcategory audited (S)	subcategory audited (F+S)
+Security	4725	User Account Management	collected	collected	collected	collected	subcategory audited (F+S)	subcategory audited (S)	subcategory audited (S)	subcategory audited (F+S)
+Security	4726	User Account Management	collected	collected	collected	collected	subcategory audited (F+S)	subcategory audited (S)	subcategory audited (S)	subcategory audited (F+S)
+Security	4727	Security Group Management	collected	not collected	not collected	collected	subcategory audited (F+S)	subcategory not audited	subcategory not audited	subcategory audited (F+S)
+Security	4728	Security Group Management	collected	not collected	not collected	collected	subcategory audited (F+S)	subcategory not audited	subcategory not audited	subcategory audited (F+S)
+Security	4729	Security Group Management	collected	not collected	not collected	collected	subcategory audited (F+S)	subcategory not audited	subcategory not audited	subcategory audited (F+S)
+Security	4730	Security Group Management	collected	not collected	not collected	collected	subcategory audited (F+S)	subcategory not audited	subcategory not audited	subcategory audited (F+S)
+Security	4731	Security Group Management	collected	not collected	not collected	collected	subcategory audited (F+S)	subcategory not audited	subcategory not audited	subcategory audited (F+S)
+Security	4732	Security Group Management	collected	not collected	not collected	collected	subcategory audited (F+S)	subcategory not audited	subcategory not audited	subcategory audited (F+S)
+Security	4733	Security Group Management	collected	not collected	not collected	collected	subcategory audited (F+S)	subcategory not audited	subcategory not audited	subcategory audited (F+S)
+Security	4734	Security Group Management	collected	not collected	not collected	collected	subcategory audited (F+S)	subcategory not audited	subcategory not audited	subcategory audited (F+S)
+Security	4735	Security Group Management	collected	not collected	not collected	collected	subcategory audited (F+S)	subcategory not audited	subcategory not audited	subcategory audited (F+S)
+Security	4737	Security Group Management	collected	not collected	not collected	collected	subcategory audited (F+S)	subcategory not audited	subcategory not audited	subcategory audited (F+S)
+Security	4738	User Account Management	collected	collected	collected	collected	subcategory audited (F+S)	subcategory audited (S)	subcategory audited (S)	subcategory audited (F+S)
+Security	4739	Authentication Policy Change	collected	collected	collected	collected	subcategory audited (F+S)	subcategory audited (S)	subcategory audited (S)	subcategory audited (F+S)
+Security	4740	User Account Management	collected	collected	collected	collected	subcategory audited (F+S)	subcategory audited (S)	subcategory audited (S)	subcategory audited (F+S)
+Security	4742	Computer Account Management	collected	not collected	not collected	collected	subcategory audited (F+S)	subcategory not audited	subcategory not audited	subcategory audited (F+S)
+Security	4743	Computer Account Management	collected	not collected	not collected	collected	subcategory audited (F+S)	subcategory not audited	subcategory not audited	subcategory audited (F+S)
+Security	4744	Distribution Group Management	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4745	Distribution Group Management	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4746	Distribution Group Management	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4747	Distribution Group Management	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4748	Distribution Group Management	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4749	Distribution Group Management	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4750	Distribution Group Management	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4751	Distribution Group Management	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4752	Distribution Group Management	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4753	Distribution Group Management	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4754	Security Group Management	collected	not collected	not collected	collected	subcategory audited (F+S)	subcategory not audited	subcategory not audited	subcategory audited (F+S)
+Security	4755	Security Group Management	collected	not collected	not collected	collected	subcategory audited (F+S)	subcategory not audited	subcategory not audited	subcategory audited (F+S)
+Security	4756	Security Group Management	collected	not collected	not collected	collected	subcategory audited (F+S)	subcategory not audited	subcategory not audited	subcategory audited (F+S)
+Security	4757	Security Group Management	collected	not collected	not collected	collected	subcategory audited (F+S)	subcategory not audited	subcategory not audited	subcategory audited (F+S)
+Security	4758	Security Group Management	collected	not collected	not collected	collected	subcategory audited (F+S)	subcategory not audited	subcategory not audited	subcategory audited (F+S)
+Security	4759	Distribution Group Management	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4760	Distribution Group Management	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4761	Distribution Group Management	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4762	Distribution Group Management	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4764	Security Group Management	collected	not collected	not collected	collected	subcategory audited (F+S)	subcategory not audited	subcategory not audited	subcategory audited (F+S)
+Security	4765	User Account Management	collected	collected	collected	collected	subcategory audited (F+S)	subcategory audited (S)	subcategory audited (S)	subcategory audited (F+S)
+Security	4766	User Account Management	collected	collected	collected	collected	subcategory audited (F+S)	subcategory audited (S)	subcategory audited (S)	subcategory audited (F+S)
+Security	4767	User Account Management	collected	collected	collected	collected	subcategory audited (F+S)	subcategory audited (S)	subcategory audited (S)	subcategory audited (F+S)
+Security	4768	Kerberos Authentication Service	collected	not collected	not collected	collected	subcategory audited (F+S)	subcategory not audited	subcategory not audited	subcategory audited (F+S)
+Security	4769	Kerberos Service Ticket Operations	collected	not collected	not collected	collected	subcategory audited (F+S)	subcategory not audited	subcategory not audited	subcategory audited (F+S)
+Security	4770	Kerberos Service Ticket Operations	collected	not collected	not collected	collected	subcategory audited (F+S)	subcategory not audited	subcategory not audited	subcategory audited (F+S)
+Security	4771	Kerberos Authentication Service	collected	not collected	not collected	collected	subcategory audited (F+S)	subcategory not audited	subcategory not audited	subcategory audited (F+S)
+Security	4772	Kerberos Authentication Service	collected	not collected	not collected	collected	subcategory audited (F+S)	subcategory not audited	subcategory not audited	subcategory audited (F+S)
+Security	4773	Kerberos Authentication Service	collected	not collected	not collected	collected	subcategory audited (F+S)	subcategory not audited	subcategory not audited	subcategory audited (F+S)
+Security	4774	Credential Validation	collected	not collected	not collected	collected	subcategory audited (F+S)	subcategory not audited	subcategory not audited	subcategory audited (F+S)
+Security	4775	Credential Validation	collected	not collected	not collected	collected	subcategory audited (F+S)	subcategory not audited	subcategory not audited	subcategory audited (F+S)
+Security	4776	Credential Validation	collected	not collected	not collected	collected	subcategory audited (F+S)	subcategory not audited	subcategory not audited	subcategory audited (F+S)
+Security	4777	Credential Validation	collected	not collected	not collected	collected	subcategory audited (F+S)	subcategory not audited	subcategory not audited	subcategory audited (F+S)
+Security	4778	Other Logon/Logoff Events	partially collected	not collected	not collected	partially collected	audited only on host role dc	subcategory not audited	subcategory not audited	audited only on host role dc
+Security	4779	Other Logon/Logoff Events	partially collected	not collected	not collected	partially collected	audited only on host role dc	subcategory not audited	subcategory not audited	audited only on host role dc
+Security	4780	User Account Management	collected	collected	collected	collected	subcategory audited (F+S)	subcategory audited (S)	subcategory audited (S)	subcategory audited (F+S)
+Security	4781	User Account Management	collected	collected	collected	collected	subcategory audited (F+S)	subcategory audited (S)	subcategory audited (S)	subcategory audited (F+S)
+Security	4782	Other Account Management Events	collected	not collected	not collected	collected	subcategory audited (F+S)	subcategory not audited	subcategory not audited	subcategory audited (F+S)
+Security	4783	Application Group Management	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4784	Application Group Management	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4785	Application Group Management	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4786	Application Group Management	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4787	Application Group Management	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4788	Application Group Management	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4789	Application Group Management	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4790	Application Group Management	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4791	Application Group Management	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4792	Application Group Management	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4793	Other Account Management Events	collected	not collected	not collected	collected	subcategory audited (F+S)	subcategory not audited	subcategory not audited	subcategory audited (F+S)
+Security	4794	User Account Management	collected	collected	collected	collected	subcategory audited (F+S)	subcategory audited (S)	subcategory audited (S)	subcategory audited (F+S)
+Security	4797	User Account Management	collected	collected	collected	collected	subcategory audited (F+S)	subcategory audited (S)	subcategory audited (S)	subcategory audited (F+S)
+Security	4798	User Account Management	collected	collected	collected	collected	subcategory audited (F+S)	subcategory audited (S)	subcategory audited (S)	subcategory audited (F+S)
+Security	4799	Security Group Management	collected	not collected	not collected	collected	subcategory audited (F+S)	subcategory not audited	subcategory not audited	subcategory audited (F+S)
+Security	4800	Other Logon/Logoff Events	partially collected	not collected	not collected	partially collected	audited only on host role dc	subcategory not audited	subcategory not audited	audited only on host role dc
+Security	4801	Other Logon/Logoff Events	partially collected	not collected	not collected	partially collected	audited only on host role dc	subcategory not audited	subcategory not audited	audited only on host role dc
+Security	4802	Other Logon/Logoff Events	partially collected	not collected	not collected	partially collected	audited only on host role dc	subcategory not audited	subcategory not audited	audited only on host role dc
+Security	4803	Other Logon/Logoff Events	partially collected	not collected	not collected	partially collected	audited only on host role dc	subcategory not audited	subcategory not audited	audited only on host role dc
+Security	4816	System Integrity	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4817	Audit Policy Change	collected	collected	collected	collected	subcategory audited (F+S)	subcategory audited (S)	subcategory audited (S)	subcategory audited (F+S)
+Security	4818	Central Access Policy Staging	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4819	Other Policy Change Events	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4820	Kerberos Authentication Service	collected	not collected	not collected	collected	subcategory audited (F+S)	subcategory not audited	subcategory not audited	subcategory audited (F+S)
+Security	4821	Kerberos Service Ticket Operations	collected	not collected	not collected	collected	subcategory audited (F+S)	subcategory not audited	subcategory not audited	subcategory audited (F+S)
+Security	4822	Credential Validation	collected	not collected	not collected	collected	subcategory audited (F+S)	subcategory not audited	subcategory not audited	subcategory audited (F+S)
+Security	4823	Credential Validation	collected	not collected	not collected	collected	subcategory audited (F+S)	subcategory not audited	subcategory not audited	subcategory audited (F+S)
+Security	4824	Kerberos Authentication Service	collected	not collected	not collected	collected	subcategory audited (F+S)	subcategory not audited	subcategory not audited	subcategory audited (F+S)
+Security	4825	Other Logon/Logoff Events	partially collected	not collected	not collected	partially collected	audited only on host role dc	subcategory not audited	subcategory not audited	audited only on host role dc
+Security	4826	Other Policy Change Events	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4864	Authentication Policy Change	collected	collected	collected	collected	subcategory audited (F+S)	subcategory audited (S)	subcategory audited (S)	subcategory audited (F+S)
+Security	4865	Authentication Policy Change	collected	collected	collected	collected	subcategory audited (F+S)	subcategory audited (S)	subcategory audited (S)	subcategory audited (F+S)
+Security	4866	Authentication Policy Change	collected	collected	collected	collected	subcategory audited (F+S)	subcategory audited (S)	subcategory audited (S)	subcategory audited (F+S)
+Security	4867	Authentication Policy Change	collected	collected	collected	collected	subcategory audited (F+S)	subcategory audited (S)	subcategory audited (S)	subcategory audited (F+S)
+Security	4868	Certification Services	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4869	Certification Services	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4870	Certification Services	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4871	Certification Services	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4872	Certification Services	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4873	Certification Services	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4874	Certification Services	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4875	Certification Services	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4876	Certification Services	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4877	Certification Services	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4878	Certification Services	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4879	Certification Services	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4880	Certification Services	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4881	Certification Services	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4882	Certification Services	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4883	Certification Services	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4884	Certification Services	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4885	Certification Services	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4886	Certification Services	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4887	Certification Services	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4888	Certification Services	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4889	Certification Services	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4890	Certification Services	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4891	Certification Services	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4892	Certification Services	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4893	Certification Services	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4894	Certification Services	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4895	Certification Services	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4896	Certification Services	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4897	Certification Services	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4898	Certification Services	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4899	Certification Services	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4900	Certification Services	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4902	Audit Policy Change	collected	collected	collected	collected	subcategory audited (F+S)	subcategory audited (S)	subcategory audited (S)	subcategory audited (F+S)
+Security	4904	Audit Policy Change	collected	collected	collected	collected	subcategory audited (F+S)	subcategory audited (S)	subcategory audited (S)	subcategory audited (F+S)
+Security	4905	Audit Policy Change	collected	collected	collected	collected	subcategory audited (F+S)	subcategory audited (S)	subcategory audited (S)	subcategory audited (F+S)
+Security	4906	Audit Policy Change	collected	collected	collected	collected	subcategory audited (F+S)	subcategory audited (S)	subcategory audited (S)	subcategory audited (F+S)
+Security	4907	Audit Policy Change	collected	collected	collected	collected	subcategory audited (F+S)	subcategory audited (S)	subcategory audited (S)	subcategory audited (F+S)
+Security	4908	Audit Policy Change	collected	collected	collected	collected	subcategory audited (F+S)	subcategory audited (S)	subcategory audited (S)	subcategory audited (F+S)
+Security	4909	Other Policy Change Events	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4910	Other Policy Change Events	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4911	Authorization Policy Change	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4912	Audit Policy Change	collected	collected	collected	collected	subcategory audited (F+S)	subcategory audited (S)	subcategory audited (S)	subcategory audited (F+S)
+Security	4913	Authorization Policy Change	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4928	Detailed Directory Service Replication	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4929	Detailed Directory Service Replication	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4930	Detailed Directory Service Replication	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4931	Detailed Directory Service Replication	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4932	Directory Service Replication	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4933	Directory Service Replication	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4934	Detailed Directory Service Replication	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4935	Detailed Directory Service Replication	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4936	Detailed Directory Service Replication	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4937	Detailed Directory Service Replication	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4944	MPSSVC Rule-Level Policy Change	collected	not collected	not collected	collected	subcategory audited (S)	subcategory not audited	subcategory not audited	subcategory audited (S)
+Security	4945	MPSSVC Rule-Level Policy Change	collected	not collected	not collected	collected	subcategory audited (S)	subcategory not audited	subcategory not audited	subcategory audited (S)
+Security	4946	MPSSVC Rule-Level Policy Change	collected	not collected	not collected	collected	subcategory audited (S)	subcategory not audited	subcategory not audited	subcategory audited (S)
+Security	4947	MPSSVC Rule-Level Policy Change	collected	not collected	not collected	collected	subcategory audited (S)	subcategory not audited	subcategory not audited	subcategory audited (S)
+Security	4948	MPSSVC Rule-Level Policy Change	collected	not collected	not collected	collected	subcategory audited (S)	subcategory not audited	subcategory not audited	subcategory audited (S)
+Security	4949	MPSSVC Rule-Level Policy Change	collected	not collected	not collected	collected	subcategory audited (S)	subcategory not audited	subcategory not audited	subcategory audited (S)
+Security	4950	MPSSVC Rule-Level Policy Change	collected	not collected	not collected	collected	subcategory audited (S)	subcategory not audited	subcategory not audited	subcategory audited (S)
+Security	4951	MPSSVC Rule-Level Policy Change	collected	not collected	not collected	collected	subcategory audited (S)	subcategory not audited	subcategory not audited	subcategory audited (S)
+Security	4952	MPSSVC Rule-Level Policy Change	collected	not collected	not collected	collected	subcategory audited (S)	subcategory not audited	subcategory not audited	subcategory audited (S)
+Security	4953	MPSSVC Rule-Level Policy Change	collected	not collected	not collected	collected	subcategory audited (S)	subcategory not audited	subcategory not audited	subcategory audited (S)
+Security	4954	MPSSVC Rule-Level Policy Change	collected	not collected	not collected	collected	subcategory audited (S)	subcategory not audited	subcategory not audited	subcategory audited (S)
+Security	4956	MPSSVC Rule-Level Policy Change	collected	not collected	not collected	collected	subcategory audited (S)	subcategory not audited	subcategory not audited	subcategory audited (S)
+Security	4957	MPSSVC Rule-Level Policy Change	collected	not collected	not collected	collected	subcategory audited (S)	subcategory not audited	subcategory not audited	subcategory audited (S)
+Security	4958	MPSSVC Rule-Level Policy Change	collected	not collected	not collected	collected	subcategory audited (S)	subcategory not audited	subcategory not audited	subcategory audited (S)
+Security	4960	IPsec Driver	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4961	IPsec Driver	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4962	IPsec Driver	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4963	IPsec Driver	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4964	Special Logon	collected	collected	collected	collected	subcategory audited (F+S)	subcategory audited (S)	subcategory audited (S)	subcategory audited (F+S)
+Security	4965	IPsec Driver	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4976	IPsec Main Mode	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4977	IPsec Quick Mode	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4978	IPsec Extended Mode	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4979	IPsec Extended Mode	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4980	IPsec Extended Mode	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4981	IPsec Extended Mode	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4982	IPsec Extended Mode	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4983	IPsec Extended Mode	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4984	IPsec Extended Mode	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	4985	File System	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5024	Other System Events	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5025	Other System Events	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5027	Other System Events	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5028	Other System Events	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5029	Other System Events	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5030	Other System Events	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5031	Filtering Platform Connection	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5032	Other System Events	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5033	Other System Events	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5034	Other System Events	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5035	Other System Events	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5037	Other System Events	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5038	System Integrity	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5039	Registry	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5040	Filtering Platform Policy Change	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5041	Filtering Platform Policy Change	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5042	Filtering Platform Policy Change	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5043	Filtering Platform Policy Change	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5044	Filtering Platform Policy Change	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5045	Filtering Platform Policy Change	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5046	Filtering Platform Policy Change	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5047	Filtering Platform Policy Change	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5048	Filtering Platform Policy Change	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5049	IPsec Main Mode	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5050	Other System Events	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5051	File System	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5056	System Integrity	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5057	System Integrity	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5058	Other System Events	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5059	Other System Events	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5060	System Integrity	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5061	System Integrity	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5062	System Integrity	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5063	Other Policy Change Events	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5064	Other Policy Change Events	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5065	Other Policy Change Events	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5066	Other Policy Change Events	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5067	Other Policy Change Events	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5068	Other Policy Change Events	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5069	Other Policy Change Events	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5070	Other Policy Change Events	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5071	Other System Events	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5120	Certification Services	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5121	Certification Services	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5122	Certification Services	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5123	Certification Services	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5124	Certification Services	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5125	Certification Services	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5126	Certification Services	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5127	Certification Services	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5136	Directory Service Changes	partially collected	not collected	not collected	partially collected	audited only on host role dc	subcategory not audited	subcategory not audited	audited only on host role dc
+Security	5137	Directory Service Changes	partially collected	not collected	not collected	partially collected	audited only on host role dc	subcategory not audited	subcategory not audited	audited only on host role dc
+Security	5138	Directory Service Changes	partially collected	not collected	not collected	partially collected	audited only on host role dc	subcategory not audited	subcategory not audited	audited only on host role dc
+Security	5139	Directory Service Changes	partially collected	not collected	not collected	partially collected	audited only on host role dc	subcategory not audited	subcategory not audited	audited only on host role dc
+Security	5140	File Share	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5141	Directory Service Changes	partially collected	not collected	not collected	partially collected	audited only on host role dc	subcategory not audited	subcategory not audited	audited only on host role dc
+Security	5142	File Share	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5143	File Share	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5144	File Share	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5145	Detailed File Share	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5146	Filtering Platform Packet Drop	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5147	Filtering Platform Packet Drop	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5148	Other Object Access Events	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5149	Other Object Access Events	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5150	Filtering Platform Connection	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5151	Filtering Platform Connection	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5152	Filtering Platform Packet Drop	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5153	Filtering Platform Packet Drop	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5154	Filtering Platform Connection	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5155	Filtering Platform Connection	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5156	Filtering Platform Connection	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5157	Filtering Platform Connection	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5158	Filtering Platform Connection	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5159	Filtering Platform Connection	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5168	File Share	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5169	Directory Service Access	partially collected	not collected	not collected	partially collected	audited only on host role dc	subcategory not audited	subcategory not audited	audited only on host role dc
+Security	5376	User Account Management	collected	collected	collected	collected	subcategory audited (F+S)	subcategory audited (S)	subcategory audited (S)	subcategory audited (F+S)
+Security	5377	User Account Management	collected	collected	collected	collected	subcategory audited (F+S)	subcategory audited (S)	subcategory audited (S)	subcategory audited (F+S)
+Security	5378	Other Logon/Logoff Events	partially collected	not collected	not collected	partially collected	audited only on host role dc	subcategory not audited	subcategory not audited	audited only on host role dc
+Security	5440	Filtering Platform Policy Change	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5441	Filtering Platform Policy Change	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5442	Filtering Platform Policy Change	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5443	Filtering Platform Policy Change	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5444	Filtering Platform Policy Change	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5446	Filtering Platform Policy Change	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5447	Other Policy Change Events	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5448	Filtering Platform Policy Change	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5449	Filtering Platform Policy Change	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5450	Filtering Platform Policy Change	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5451	IPsec Quick Mode	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5452	IPsec Quick Mode	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5453	IPsec Main Mode	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5456	Filtering Platform Policy Change	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5457	Filtering Platform Policy Change	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5458	Filtering Platform Policy Change	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5459	Filtering Platform Policy Change	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5460	Filtering Platform Policy Change	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5461	Filtering Platform Policy Change	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5462	Filtering Platform Policy Change	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5463	Filtering Platform Policy Change	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5464	Filtering Platform Policy Change	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5465	Filtering Platform Policy Change	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5466	Filtering Platform Policy Change	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5467	Filtering Platform Policy Change	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5468	Filtering Platform Policy Change	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5471	Filtering Platform Policy Change	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5472	Filtering Platform Policy Change	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5473	Filtering Platform Policy Change	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5474	Filtering Platform Policy Change	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5477	Filtering Platform Policy Change	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5478	IPsec Driver	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5479	IPsec Driver	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5480	IPsec Driver	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5483	IPsec Driver	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5484	IPsec Driver	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5485	IPsec Driver	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5632	Other Logon/Logoff Events	partially collected	not collected	not collected	partially collected	audited only on host role dc	subcategory not audited	subcategory not audited	audited only on host role dc
+Security	5633	Other Logon/Logoff Events	partially collected	not collected	not collected	partially collected	audited only on host role dc	subcategory not audited	subcategory not audited	audited only on host role dc
+Security	5712	RPC Events	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5888	Other Object Access Events	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5889	Other Object Access Events	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	5890	Other Object Access Events	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	6144	Other Policy Change Events	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	6145	Other Policy Change Events	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	6272	Network Policy Server	not collected	collected	collected	not collected	subcategory not audited	subcategory audited (F+S)	subcategory audited (F+S)	subcategory not audited
+Security	6273	Network Policy Server	not collected	collected	collected	not collected	subcategory not audited	subcategory audited (F+S)	subcategory audited (F+S)	subcategory not audited
+Security	6274	Network Policy Server	not collected	collected	collected	not collected	subcategory not audited	subcategory audited (F+S)	subcategory audited (F+S)	subcategory not audited
+Security	6275	Network Policy Server	not collected	collected	collected	not collected	subcategory not audited	subcategory audited (F+S)	subcategory audited (F+S)	subcategory not audited
+Security	6276	Network Policy Server	not collected	collected	collected	not collected	subcategory not audited	subcategory audited (F+S)	subcategory audited (F+S)	subcategory not audited
+Security	6277	Network Policy Server	not collected	collected	collected	not collected	subcategory not audited	subcategory audited (F+S)	subcategory audited (F+S)	subcategory not audited
+Security	6278	Network Policy Server	not collected	collected	collected	not collected	subcategory not audited	subcategory audited (F+S)	subcategory audited (F+S)	subcategory not audited
+Security	6279	Network Policy Server	not collected	collected	collected	not collected	subcategory not audited	subcategory audited (F+S)	subcategory audited (F+S)	subcategory not audited
+Security	6280	Network Policy Server	not collected	collected	collected	not collected	subcategory not audited	subcategory audited (F+S)	subcategory audited (F+S)	subcategory not audited
+Security	6281	System Integrity	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	6400	Other System Events	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	6401	Other System Events	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	6402	Other System Events	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	6403	Other System Events	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	6404	Other System Events	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	6405	Other System Events	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	6406	Other System Events	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	6407	Other System Events	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	6408	Other System Events	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	6409	Other System Events	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	6410	System Integrity	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	6416	Plug and Play Events	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	6417	System Integrity	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	6418	System Integrity	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	6419	Plug and Play Events	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	6420	Plug and Play Events	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	6421	Plug and Play Events	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	6422	Plug and Play Events	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	6423	Plug and Play Events	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	6424	Plug and Play Events	not collected	not collected	not collected	not collected	subcategory not audited	subcategory not audited	subcategory not audited	subcategory not audited
+Security	*		collected	collected	collected	collected	EventID not in Microsoft's table: subcategory unknown, treated as collected	EventID not in Microsoft's table: subcategory unknown, treated as collected	EventID not in Microsoft's table: subcategory unknown, treated as collected	EventID not in Microsoft's table: subcategory unknown, treated as collected
+Microsoft-Windows-Sysmon/Operational	1		partially collected	not collected	not collected	partially collected	ProcessCreate: exclude filter (173 rules/conditions)	Sysmon not installed	Sysmon not installed	ProcessCreate: exclude filter (138 rules/conditions)
+Microsoft-Windows-Sysmon/Operational	2		partially collected	not collected	not collected	partially collected	FileCreateTime: exclude filter (7 rules/conditions)	Sysmon not installed	Sysmon not installed	FileCreateTime: include and exclude filter (12 rules/conditions)
+Microsoft-Windows-Sysmon/Operational	3		partially collected	not collected	not collected	partially collected	NetworkConnect: exclude filter (29 rules/conditions)	Sysmon not installed	Sysmon not installed	NetworkConnect: include and exclude filter (93 rules/conditions)
+Microsoft-Windows-Sysmon/Operational	4		collected	not collected	not collected	collected	not filterable (service state, config change, error)	Sysmon not installed	Sysmon not installed	not filterable (service state, config change, error)
+Microsoft-Windows-Sysmon/Operational	5		collected	not collected	not collected	partially collected	ProcessTerminate not in the configuration; default undocumented, treated as collected	Sysmon not installed	Sysmon not installed	ProcessTerminate: include filter (2 rules/conditions)
+Microsoft-Windows-Sysmon/Operational	6		partially collected	not collected	not collected	partially collected	DriverLoad: exclude filter (2 rules/conditions)	Sysmon not installed	Sysmon not installed	DriverLoad: exclude filter (3 rules/conditions)
+Microsoft-Windows-Sysmon/Operational	7		partially collected	not collected	not collected	not collected	ImageLoad: exclude filter (14 rules/conditions)	Sysmon not installed	Sysmon not installed	ImageLoad: onmatch=include with no rule (matches nothing)
+Microsoft-Windows-Sysmon/Operational	8		partially collected	not collected	not collected	partially collected	CreateRemoteThread: exclude filter (9 rules/conditions)	Sysmon not installed	Sysmon not installed	CreateRemoteThread: exclude filter (9 rules/conditions)
+Microsoft-Windows-Sysmon/Operational	9		collected	not collected	not collected	not collected	RawAccessRead not in the configuration; default undocumented, treated as collected	Sysmon not installed	Sysmon not installed	RawAccessRead: onmatch=include with no rule (matches nothing)
+Microsoft-Windows-Sysmon/Operational	10		partially collected	not collected	not collected	not collected	ProcessAccess: exclude filter (62 rules/conditions)	Sysmon not installed	Sysmon not installed	ProcessAccess: onmatch=include with no rule (matches nothing)
+Microsoft-Windows-Sysmon/Operational	11		partially collected	not collected	not collected	partially collected	FileCreate: exclude filter (30 rules/conditions)	Sysmon not installed	Sysmon not installed	FileCreate: include and exclude filter (64 rules/conditions)
+Microsoft-Windows-Sysmon/Operational	12		partially collected	not collected	not collected	partially collected	RegistryEvent: exclude filter (99 rules/conditions)	Sysmon not installed	Sysmon not installed	RegistryEvent: include and exclude filter (166 rules/conditions)
+Microsoft-Windows-Sysmon/Operational	13		partially collected	not collected	not collected	partially collected	RegistryEvent: exclude filter (99 rules/conditions)	Sysmon not installed	Sysmon not installed	RegistryEvent: include and exclude filter (166 rules/conditions)
+Microsoft-Windows-Sysmon/Operational	14		partially collected	not collected	not collected	partially collected	RegistryEvent: exclude filter (99 rules/conditions)	Sysmon not installed	Sysmon not installed	RegistryEvent: include and exclude filter (166 rules/conditions)
+Microsoft-Windows-Sysmon/Operational	15		collected	not collected	not collected	partially collected	FileCreateStreamHash not in the configuration; default undocumented, treated as collected	Sysmon not installed	Sysmon not installed	FileCreateStreamHash: include filter (19 rules/conditions)
+Microsoft-Windows-Sysmon/Operational	16		collected	not collected	not collected	collected	not filterable (service state, config change, error)	Sysmon not installed	Sysmon not installed	not filterable (service state, config change, error)
+Microsoft-Windows-Sysmon/Operational	17		partially collected	not collected	not collected	partially collected	PipeEvent: exclude filter (68 rules/conditions)	Sysmon not installed	Sysmon not installed	PipeEvent: include filter (9 rules/conditions)
+Microsoft-Windows-Sysmon/Operational	18		partially collected	not collected	not collected	partially collected	PipeEvent: exclude filter (68 rules/conditions)	Sysmon not installed	Sysmon not installed	PipeEvent: include filter (9 rules/conditions)
+Microsoft-Windows-Sysmon/Operational	19		collected	not collected	not collected	collected	WmiEvent: onmatch=exclude with no rule (everything kept)	Sysmon not installed	Sysmon not installed	WmiEvent: onmatch=exclude with no rule (everything kept)
+Microsoft-Windows-Sysmon/Operational	20		collected	not collected	not collected	collected	WmiEvent: onmatch=exclude with no rule (everything kept)	Sysmon not installed	Sysmon not installed	WmiEvent: onmatch=exclude with no rule (everything kept)
+Microsoft-Windows-Sysmon/Operational	21		collected	not collected	not collected	collected	WmiEvent: onmatch=exclude with no rule (everything kept)	Sysmon not installed	Sysmon not installed	WmiEvent: onmatch=exclude with no rule (everything kept)
+Microsoft-Windows-Sysmon/Operational	22		partially collected	not collected	not collected	partially collected	DnsQuery: exclude filter (186 rules/conditions)	Sysmon not installed	Sysmon not installed	DnsQuery: exclude filter (209 rules/conditions)
+Microsoft-Windows-Sysmon/Operational	23		collected	not collected	not collected	collected	FileDelete not in the configuration; default undocumented, treated as collected	Sysmon not installed	Sysmon not installed	FileDelete not in the configuration; default undocumented, treated as collected
+Microsoft-Windows-Sysmon/Operational	24		not collected	not collected	not collected	collected	ClipboardChange: onmatch=include with no rule (matches nothing)	Sysmon not installed	Sysmon not installed	ClipboardChange not in the configuration; default undocumented, treated as collected
+Microsoft-Windows-Sysmon/Operational	25		partially collected	not collected	not collected	collected	ProcessTampering: exclude filter (15 rules/conditions)	Sysmon not installed	Sysmon not installed	ProcessTampering not in the configuration; default undocumented, treated as collected
+Microsoft-Windows-Sysmon/Operational	26		partially collected	not collected	not collected	collected	FileDeleteDetected: exclude filter (7 rules/conditions)	Sysmon not installed	Sysmon not installed	FileDeleteDetected not in the configuration; default undocumented, treated as collected
+Microsoft-Windows-Sysmon/Operational	27		collected	not collected	not collected	collected	FileBlockExecutable not in the configuration; default undocumented, treated as collected	Sysmon not installed	Sysmon not installed	FileBlockExecutable not in the configuration; default undocumented, treated as collected
+Microsoft-Windows-Sysmon/Operational	28		collected	not collected	not collected	collected	FileBlockShredding not in the configuration; default undocumented, treated as collected	Sysmon not installed	Sysmon not installed	FileBlockShredding not in the configuration; default undocumented, treated as collected
+Microsoft-Windows-Sysmon/Operational	29		collected	not collected	not collected	collected	FileExecutableDetected not in the configuration; default undocumented, treated as collected	Sysmon not installed	Sysmon not installed	FileExecutableDetected not in the configuration; default undocumented, treated as collected
+Microsoft-Windows-Sysmon/Operational	255		collected	not collected	not collected	collected	not filterable (service state, config change, error)	Sysmon not installed	Sysmon not installed	not filterable (service state, config change, error)
+Microsoft-Windows-Sysmon/Operational	*		collected	not collected	not collected	collected	Sysmon EventID without a filter tag: kept	Sysmon not installed	Sysmon not installed	Sysmon EventID without a filter tag: kept
+Microsoft-Windows-PowerShell/Operational	4103		collected	not collected	not collected	collected	Module Logging not set by the baseline: as collected	module / script block logging not enabled (default)	module / script block logging not enabled (default)	Module Logging not set by the baseline: as collected
+Microsoft-Windows-PowerShell/Operational	4104		collected	not collected	not collected	collected	Script Block Logging enabled by the baseline	module / script block logging not enabled (default)	module / script block logging not enabled (default)	Script Block Logging enabled by the baseline
+Microsoft-Windows-PowerShell/Operational	4105		not collected	not collected	not collected	not collected	script block invocation logging deleted by the baseline	module / script block logging not enabled (default)	module / script block logging not enabled (default)	script block invocation logging deleted by the baseline
+Microsoft-Windows-PowerShell/Operational	4106		not collected	not collected	not collected	not collected	script block invocation logging deleted by the baseline	module / script block logging not enabled (default)	module / script block logging not enabled (default)	script block invocation logging deleted by the baseline
+Windows PowerShell	800		collected	not collected	not collected	collected	Module Logging not set by the baseline: as collected	module / script block logging not enabled (default)	module / script block logging not enabled (default)	Module Logging not set by the baseline: as collected
+Microsoft-Windows-PowerShell/Operational	*		collected	collected	collected	collected	events not tied to module / script block logging: unchanged	events not tied to module / script block logging: unchanged	events not tied to module / script block logging: unchanged	events not tied to module / script block logging: unchanged
+Windows PowerShell	*		collected	collected	collected	collected	events not tied to module / script block logging: unchanged	events not tied to module / script block logging: unchanged	events not tied to module / script block logging: unchanged	events not tied to module / script block logging: unchanged
+PowerShellCore/Operational	4103		collected	not collected	not collected	collected	not set by the profile's sources: as collected	PowerShell 7 logging not configured by the profile (default)	PowerShell 7 logging not configured by the profile (default)	not set by the profile's sources: as collected
+PowerShellCore/Operational	4104		collected	not collected	not collected	collected	not set by the profile's sources: as collected	PowerShell 7 logging not configured by the profile (default)	PowerShell 7 logging not configured by the profile (default)	not set by the profile's sources: as collected
+PowerShellCore/Operational	4105		collected	not collected	not collected	collected	not set by the profile's sources: as collected	PowerShell 7 logging not configured by the profile (default)	PowerShell 7 logging not configured by the profile (default)	not set by the profile's sources: as collected
+PowerShellCore/Operational	4106		collected	not collected	not collected	collected	not set by the profile's sources: as collected	PowerShell 7 logging not configured by the profile (default)	PowerShell 7 logging not configured by the profile (default)	not set by the profile's sources: as collected
+PowerShellCore/Operational	*		collected	collected	collected	collected	not tied to logging settings: unchanged	not tied to logging settings: unchanged	not tied to logging settings: unchanged	not tied to logging settings: unchanged
+*	*		collected	collected	collected	collected	other channels: unchanged by every profile	other channels: unchanged by every profile	other channels: unchanged by every profile	other channels: unchanged by every profile

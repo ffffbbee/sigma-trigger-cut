@@ -1,0 +1,43 @@
+# The corpus is a separate repository, pinned by commit in core/pins.py. Vendoring it
+# here would nest one git repository inside another and add 51 MB that is already published
+# and immutable at that commit.
+sigma-corpus/
+
+# Virtual environments. Their contents are recorded instead, as pip freeze output under
+# core/environment/, which is what a reader actually needs.
+.venv*/
+
+# Third-party papers. Cited in the references and freely available from their publishers,
+# but not ours to redistribute. Scoped to the root so that the figures stay tracked.
+/*.pdf
+
+__pycache__/
+*.pyc
+
+# Word lock files and autosave backups.
+~$*
+*.wbk
+
+# Archives and OS metadata: generic, and not artefacts of the research.
+*.7z
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python environments, notebook checkpoints and local settings.
+.ipynb_checkpoints/
+venv/
+.venv/
+.env
+
+# Run output: what the scripts write when --data or --results points inside the repository,
+# or is not given. None of it is released; the released results are tracked beside the scripts.
+/data/
+/results/
+/telemetry/
+MISSING--data/
+MISSING--results/
+.r18_cache/
+/revision/active_branch_test.csv
+raw_firings_211.csv
+rules_211.json

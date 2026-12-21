@@ -1,0 +1,237 @@
+{
+ "written": "2026-12-19T00:43:52",
+ "versions": {
+  "python": "3.13.15",
+  "pySigma": "1.5.0",
+  "pySigma-backend-sqlite": "1.2.4",
+  "pysigma-pipeline-sysmon": "2.0.0",
+  "pysigma-pipeline-windows": "2.0.1",
+  "PyYAML": "6.0.3",
+  "openpyxl": "3.1.5",
+  "pyparsing": "3.3.2"
+ },
+ "pool": 919,
+ "stats": {
+  "no": 845,
+  "yes": 74
+ },
+ "probes": {
+  "process_creation||primary": [
+   [
+    "Microsoft-Windows-Sysmon/Operational",
+    "1"
+   ]
+  ],
+  "process_creation||audit": [
+   [
+    "Security",
+    "4688"
+   ]
+  ],
+  "image_load||primary": [
+   [
+    "Microsoft-Windows-Sysmon/Operational",
+    "7"
+   ]
+  ],
+  "|security|primary": [
+   [
+    "Security",
+    "*"
+   ]
+  ],
+  "registry_set||primary": [
+   [
+    "Microsoft-Windows-Sysmon/Operational",
+    "13"
+   ]
+  ],
+  "registry_set||audit": [
+   [
+    "Security",
+    "4657"
+   ]
+  ],
+  "file_event||primary": [
+   [
+    "Microsoft-Windows-Sysmon/Operational",
+    "11"
+   ]
+  ],
+  "|appxdeployment-server|primary": [
+   [
+    "Microsoft-Windows-AppXDeploymentServer/Operational",
+    "*"
+   ]
+  ],
+  "|firewall-as|primary": [
+   [
+    "Microsoft-Windows-Windows Firewall With Advanced Security/Firewall",
+    "*"
+   ]
+  ],
+  "create_remote_thread||primary": [
+   [
+    "Microsoft-Windows-Sysmon/Operational",
+    "8"
+   ]
+  ],
+  "file_change||primary": [
+   [
+    "Microsoft-Windows-Sysmon/Operational",
+    "2"
+   ]
+  ],
+  "file_delete||primary": [
+   [
+    "Microsoft-Windows-Sysmon/Operational",
+    "23"
+   ]
+  ],
+  "network_connection||primary": [
+   [
+    "Microsoft-Windows-Sysmon/Operational",
+    "3"
+   ]
+  ],
+  "pipe_created||primary": [
+   [
+    "Microsoft-Windows-Sysmon/Operational",
+    "17"
+   ],
+   [
+    "Microsoft-Windows-Sysmon/Operational",
+    "18"
+   ]
+  ],
+  "ps_script||primary": [
+   [
+    "Microsoft-Windows-PowerShell/Operational",
+    "4104"
+   ],
+   [
+    "PowerShellCore/Operational",
+    "4104"
+   ]
+  ],
+  "process_access||primary": [
+   [
+    "Microsoft-Windows-Sysmon/Operational",
+    "10"
+   ]
+  ],
+  "registry_event||primary": [
+   [
+    "Microsoft-Windows-Sysmon/Operational",
+    "12"
+   ],
+   [
+    "Microsoft-Windows-Sysmon/Operational",
+    "13"
+   ],
+   [
+    "Microsoft-Windows-Sysmon/Operational",
+    "14"
+   ]
+  ],
+  "registry_event||audit": [
+   [
+    "Security",
+    "4657"
+   ]
+  ],
+  "|application|primary": [
+   [
+    "Application",
+    "*"
+   ]
+  ],
+  "|system|primary": [
+   [
+    "System",
+    "*"
+   ]
+  ],
+  "|taskscheduler|primary": [
+   [
+    "Microsoft-Windows-TaskScheduler/Operational",
+    "*"
+   ]
+  ],
+  "|windefend|primary": [
+   [
+    "Microsoft-Windows-Windows Defender/Operational",
+    "*"
+   ]
+  ],
+  "create_stream_hash||primary": [
+   [
+    "Microsoft-Windows-Sysmon/Operational",
+    "15"
+   ]
+  ],
+  "dns_query||primary": [
+   [
+    "Microsoft-Windows-Sysmon/Operational",
+    "22"
+   ]
+  ],
+  "driver_load||primary": [
+   [
+    "Microsoft-Windows-Sysmon/Operational",
+    "6"
+   ]
+  ],
+  "ps_module||primary": [
+   [
+    "Microsoft-Windows-PowerShell/Operational",
+    "4103"
+   ],
+   [
+    "PowerShellCore/Operational",
+    "4103"
+   ]
+  ],
+  "process_tampering||primary": [
+   [
+    "Microsoft-Windows-Sysmon/Operational",
+    "25"
+   ]
+  ],
+  "raw_access_thread||primary": [
+   [
+    "Microsoft-Windows-Sysmon/Operational",
+    "9"
+   ]
+  ],
+  "registry_delete||primary": [
+   [
+    "Microsoft-Windows-Sysmon/Operational",
+    "12"
+   ]
+  ],
+  "|sysmon|primary": [
+   [
+    "Microsoft-Windows-Sysmon/Operational",
+    "*"
+   ]
+  ],
+  "wmi_event||primary": [
+   [
+    "Microsoft-Windows-Sysmon/Operational",
+    "19"
+   ],
+   [
+    "Microsoft-Windows-Sysmon/Operational",
+    "20"
+   ],
+   [
+    "Microsoft-Windows-Sysmon/Operational",
+    "21"
+   ]
+  ]
+ },
+ "profile_types_rows": 1828,
+ "profile_types_sha256": "10c16c4eb8c6c405f22c24d620afebe4d2aa50d184380361d7ddbecc184982fd",
+ "rule_types_sha256": "4d616c0377e86523f362f136f5d96ba883d50128ffec96db80715c5101a598bb"
+}

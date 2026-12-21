@@ -1,0 +1,15 @@
+# scored_rules,3756
+# exhaustive_up_to_fields,20
+# budget_above_that,4
+# largest_universe,7
+# most_subsets_for_one_rule,128
+# rules_above_exhaustive_limit,0
+fields_in_universe,rules
+0,82
+1,1440
+2,1156
+3,869
+4,153
+5,48
+6,5
+7,3

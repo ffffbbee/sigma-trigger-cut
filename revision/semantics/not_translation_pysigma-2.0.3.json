@@ -1,0 +1,13 @@
+{
+ "pySigma": "2.0.3",
+ "pySigma-backend-sqlite": "2.1.1",
+ "presence_field_in_backend_source": false,
+ "queries": {
+  "rules/windows/process_creation/proc_creation_win_svchost_uncommon_command_line_flags.yml": [
+   "SELECT * FROM logs WHERE Image LIKE '%\\\\svchost.exe' ESCAPE '\\' AND (NOT COALESCE((CommandLine REGEXP '-k\\s\\w{1,64}(?:\\s?(?:-p|-s))?' OR CommandLine='' OR CommandLine IS NULL), 0)) AND (NOT COALESCE(((ParentImage LIKE '%\\\\MsMpEng.exe' ESCAPE '\\' AND CommandLine LIKE '%svchost.exe%' ESCAPE '\\') OR (ParentImage LIKE '%\\\\MRT.exe' ESCAPE '\\' AND CommandLine='svchost.exe')), 0))"
+  ],
+  "rules/windows/powershell/powershell_script/posh_ps_web_request_cmd_and_cmdlets.yml": [
+   "SELECT * FROM logs WHERE (ScriptBlockText LIKE '%[System.Net.WebRequest]::create%' ESCAPE '\\' OR ScriptBlockText LIKE '%curl %' ESCAPE '\\' OR ScriptBlockText LIKE '%Invoke-RestMethod%' ESCAPE '\\' OR ScriptBlockText LIKE '%Invoke-WebRequest%' ESCAPE '\\' OR ScriptBlockText LIKE '% irm %' ESCAPE '\\' OR ScriptBlockText LIKE '%iwr %' ESCAPE '\\' OR ScriptBlockText LIKE '%Resume-BitsTransfer%' ESCAPE '\\' OR ScriptBlockText LIKE '%Start-BitsTransfer%' ESCAPE '\\' OR ScriptBlockText LIKE '%wget %' ESCAPE '\\' OR ScriptBlockText LIKE '%WinHttp.WinHttpRequest%' ESCAPE '\\') AND (NOT COALESCE((Path LIKE 'C:\\\\Packages\\\\Plugins\\\\Microsoft.GuestConfiguration.ConfigurationforWindows\\\\%' ESCAPE '\\'), 0))"
+  ]
+ }
+}

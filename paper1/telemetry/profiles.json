@@ -1,0 +1,123 @@
+{
+ "_note": "Published sources of the Stage 2 collection profiles. Files are kept in data/external/profiles/ (git-ignored); stage2_profiles.py refuses to run if a file's SHA-256 differs. Retrieved 2026-11-06.",
+ "sources": {
+  "sysmon_modular": {
+   "used_in": [
+    "P1"
+   ],
+   "name": "sysmon-modular, release profile 'Excludes only' (Sysmon 15.21, schema 4.91)",
+   "url": "https://github.com/olafhartong/sysmon-modular/releases/download/configs-a45dedb13a43/sysmonconfig-excludes-only.xml",
+   "version": "release configs-a45dedb13a43 (2026-10-14), commit a45dedb13a43c0d8ea1fc6b580a0ac396fa74457",
+   "file": "sysmonconfig-excludes-only.xml",
+   "sha256": "4c7d27bc2847f7de816ddde90e7de37d5b9473461b27424882e9b93f00cd28a4",
+   "sha256_published": "4c7d27bc2847f7de816ddde90e7de37d5b9473461b27424882e9b93f00cd28a4 (GitHub release asset digest)",
+   "license": "MIT",
+   "quote": "Excludes only | sysmonconfig-excludes-only.xml | A very verbose profile built from exclusion modules. Expect substantial event volume and tune before production use."
+  },
+  "swift": {
+   "used_in": [
+    "P3"
+   ],
+   "name": "SwiftOnSecurity sysmon-config, sysmonconfig-export.xml (schema 4.50)",
+   "url": "https://raw.githubusercontent.com/SwiftOnSecurity/sysmon-config/1836897f12fbd6a0a473665ef6abc34a6b497e31/sysmonconfig-export.xml",
+   "version": "commit 1836897f12fbd6a0a473665ef6abc34a6b497e31 (2021-10-17), latest on master",
+   "file": "swift-sysmonconfig-export.xml",
+   "sha256": "055febc600e6d7448cdf3812307275912927a62b1f94d0d933b64b294bc87162",
+   "license": "none stated: the repository has no licence file and GitHub reports none"
+  },
+  "audit_recommendations": {
+   "used_in": [
+    "P1",
+    "P2",
+    "P2b",
+    "P3"
+   ],
+   "name": "Microsoft, 'System audit policy recommendations': columns Windows Default (P2, P2b) and Stronger Recommendation (P1, P3), client and server tabs",
+   "url": "https://raw.githubusercontent.com/MicrosoftDocs/windowsserverdocs/2205ce8e55001a9b5e8e0de43981baa8ad782562/WindowsServerDocs/identity/ad-ds/plan/security-best-practices/Audit-Policy-Recommendations.md",
+   "version": "MicrosoftDocs/windowsserverdocs commit 2205ce8e55001a9b5e8e0de43981baa8ad782562",
+   "file": "Audit-Policy-Recommendations.md",
+   "sha256": "ca4ab3a868c080da87a3678b4e9bf6d19127e0c7bcc40162c17be6db9e325890",
+   "license": "CC-BY-4.0 (repository)"
+  },
+  "command_line_auditing": {
+   "used_in": [
+    "P2",
+    "P2b"
+   ],
+   "name": "Microsoft, 'Command line process auditing' (Command-line-process-auditing.md)",
+   "url": "https://raw.githubusercontent.com/MicrosoftDocs/windowsserverdocs/2205ce8e55001a9b5e8e0de43981baa8ad782562/WindowsServerDocs/identity/ad-ds/manage/component-updates/Command-line-process-auditing.md",
+   "version": "MicrosoftDocs/windowsserverdocs commit 2205ce8e55001a9b5e8e0de43981baa8ad782562",
+   "file": "Command-line-process-auditing.md",
+   "sha256": "35cd94f61dad4cab001ca2f8a34a5eb2168fc2a9d5ae510485c74fe2e760f5b8",
+   "license": "CC-BY-4.0 (repository)",
+   "quote": "Default setting: Not Configured (not enabled) ... If you disable or don't configure this policy setting, the process's command line information won't be included in Audit Process Creation events."
+  },
+  "security_audit_events": {
+   "used_in": [
+    "P1",
+    "P2",
+    "P2b",
+    "P3"
+   ],
+   "name": "Microsoft, Windows security audit events (Download Center 50034): mapping of event identifiers to audit subcategories",
+   "url": "https://download.microsoft.com/download/8/e/1/8e11ad26-98a1-4ee3-9f7f-1db4eb18badf/WindowsSecurityAuditEvents.xlsx",
+   "version": "as served on 2026-11-06",
+   "file": "WindowsSecurityAuditEvents.xlsx",
+   "sha256": "67550232363e5321ad12339a1572fe41f860bdfb4539faed99714a5148d0094b",
+   "license": "Microsoft Download Center terms"
+  },
+  "sysmon_docs": {
+   "used_in": [
+    "P1",
+    "P3"
+   ],
+   "name": "Microsoft Sysinternals, Sysmon documentation (sysmon.md): filter semantics, conditions, defaults",
+   "url": "https://raw.githubusercontent.com/MicrosoftDocs/sysinternals/2fd3249657118505564fd220e672e8ea45d35916/sysinternals/downloads/sysmon.md",
+   "version": "MicrosoftDocs/sysinternals commit 2fd3249657118505564fd220e672e8ea45d35916",
+   "file": "sysmon.md",
+   "sha256": "ee061a7c632a4e8ba8c170088abe313658104af617a534fedaed7485e97119c9",
+   "license": "CC-BY-4.0 (repository)"
+  },
+  "powershell_logging_51": {
+   "used_in": [
+    "P1",
+    "P2",
+    "P2b",
+    "P3"
+   ],
+   "name": "Microsoft, about_Logging (Windows PowerShell 5.1)",
+   "url": "https://raw.githubusercontent.com/MicrosoftDocs/PowerShell-Docs/ebaa235784a688ec72ab642186c4c17460fb438b/reference/5.1/Microsoft.PowerShell.Core/About/about_Logging.md",
+   "version": "MicrosoftDocs/PowerShell-Docs commit ebaa235784a688ec72ab642186c4c17460fb438b",
+   "file": "about_Logging-5.1.md",
+   "sha256": "c9d70d5c8a7cb51e59c941c03a92140041bcc595ca6a74d91a013997d575707c",
+   "license": "CC-BY-4.0 (repository)"
+  },
+  "security_baseline_win10_22H2": {
+   "used_in": [
+    "P1",
+    "P2b",
+    "P3"
+   ],
+   "name": "Microsoft Security Baseline, Windows 10 version 22H2 (Security Compliance Toolkit): PowerShell logging settings and 'Audit Process Creation' = Success",
+   "url": "https://download.microsoft.com/download/8/5/c/85c25433-a1b0-4ffa-9429-7e023e7da8d8/Windows%2010%20version%2022H2%20Security%20Baseline.zip",
+   "version": "Windows-10-v22H2-Security-Baseline (documentation dated 2022-10-18)",
+   "file": "baseline_win10_22H2.zip",
+   "sha256": "cbda99d18339ed7445566447323bd1da40b3e31ab7a5fdba1dae024517a52e1a",
+   "license": "Microsoft Download Center terms",
+   "quote": "Turn on PowerShell Script Block Logging: [[[main setting]]] = Enabled; Log script block invocation start / stop events = [[[delete]]]. Turn on Module Logging: (not set). Include command line in process creation events: (not set). Audit Process Creation: Success."
+  },
+  "security_baseline_server2022": {
+   "used_in": [
+    "P1",
+    "P2b",
+    "P3"
+   ],
+   "name": "Microsoft Security Baseline, Windows Server 2022 (Security Compliance Toolkit): the same PowerShell settings for Member Server and Domain Controller",
+   "url": "https://download.microsoft.com/download/8/5/c/85c25433-a1b0-4ffa-9429-7e023e7da8d8/Windows%20Server%202022%20Security%20Baseline.zip",
+   "version": "Windows Server-2022-Security-Baseline-FINAL (documentation dated 2021-09-06)",
+   "file": "baseline_server2022.zip",
+   "sha256": "49590cc694626d171fc934fafea6494f13ecd3843086704b7a5b98355909b8e0",
+   "license": "Microsoft Download Center terms"
+  }
+ }
+}

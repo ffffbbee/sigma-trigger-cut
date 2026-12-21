@@ -1,0 +1,7 @@
+title: case 13
+logsource:
+  product: test
+detection:
+  sel:
+    A|fieldref: B
+  condition: sel

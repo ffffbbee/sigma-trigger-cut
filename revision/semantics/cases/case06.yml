@@ -1,0 +1,10 @@
+title: case 6
+logsource:
+  product: test
+detection:
+  a:
+    - A: x
+    - B: y
+  c:
+    C: null
+  condition: a and c

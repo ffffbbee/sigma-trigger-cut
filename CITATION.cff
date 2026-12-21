@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the software and the paper."
+type: software
+title: "Minimum firing requirement and minimum attribute cut of Sigma detection rules: measurement code and data"
+version: 1.0.0
+doi: 10.5281/zenodo.25501723
+repository-code: "https://github.com/ffffbbee/sigma-trigger-cut"
+abstract: "Measurement code, per-rule results and checks behind the paper named in preferred-citation. Copyright holder: Satbayev University."
+license: MIT
+authors:
+  - family-names: Sauanova
+    given-names: Klara
+    affiliation: Satbayev University
+    orcid: "https://orcid.org/0000-0001-8484-5446"
+keywords:
+  - Sigma rules
+  - detection engineering
+  - telemetry
+  - SIEM
+  - minimal cut sets
+preferred-citation:
+  type: article
+  title: "Formal Assessment of the Structural Robustness of Sigma Detection Rules to Telemetry Field Loss"
+  journal: Computers
+  status: submitted
+  notes: "Submitted to Computers (MDPI), manuscript computers-4790162"
+  authors:
+    - family-names: Sauanova
+      given-names: Klara
+      affiliation: Satbayev University
+      orcid: "https://orcid.org/0000-0001-8484-5446"
+    - family-names: Rystygulova
+      given-names: Venera
+      orcid: "https://orcid.org/0000-0003-3883-5612"
+    - family-names: Sataev
+      given-names: Bagdat
+      orcid: "https://orcid.org/0009-0001-7916-1960"
+    - family-names: Abdukarimova
+      given-names: Aliya
+      orcid: "https://orcid.org/0000-0002-6932-6282"
+    - family-names: Ydyryshbayeva
+      given-names: Moldir
+      orcid: "https://orcid.org/0000-0002-5680-5444"

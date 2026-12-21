@@ -1,0 +1,7 @@
+rows 502 evaluated 501
+not evaluated: Counter({'skipped: baseline_no_match': 1})
+rerun == csv: 501
+mechanism B (as-is silent, Sigma fires): []
+reverse (as-is fires, Sigma silent): []
+rewrite unhandled: [('image_load_side_load_vcruntime140.yml', 'Signed'), ('proc_creation_win_susp_cross_user_process_spawn.yml', 'ParentUser'), ('proc_creation_win_susp_cross_user_process_spawn.yml', 'User'), ('sysmon_config_modification.yml', 'EventID'), ('win_security_explicit_credential_local_logon.yml', 'EventID'), ('win_security_explicit_credential_local_logon.yml', 'SubjectUserName'), ('win_security_susp_scheduled_task_delete_or_disable.yml', 'EventID'), ('win_taskscheduler_susp_schtasks_delete_or_disable.yml', 'EventID'), ('win_wmi_activity_nteventlogfile_cleareventlog.yml', 'EventID')]
+rerun != csv: []

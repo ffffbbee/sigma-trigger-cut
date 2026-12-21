@@ -1,0 +1,34 @@
+A_placement_permuted: replicates matching the released file 100/100
+   single-field OR share, raw: 26.1%  (694 of 2663 per draw)
+   single-field OR share, flattened: 23.8%  (573 of 2408 per draw)
+A_block_permuted: replicates matching the released file 100/100
+   single-field OR share, raw: 86.8%  (2214 of 2551 per draw)
+   single-field OR share, flattened: 70.4%  (1688 of 2399 per draw)
+corpus single-field OR share, raw: 81.1% (2160 of 2663)
+corpus single-field OR share, flattened: 67.8% (1632 of 2408)
+
+A_placement_permuted: always cut=1 in all 100 draws 1624, never 190, mixed 420
+   always  n= 1624  observed cut=1  1624  null mean  1624.00  gap     0.00 rules
+   never   n=  190  observed cut=1    20  null mean     0.00  gap    20.00 rules
+   mixed   n=  420  observed cut=1   368  null mean   208.39  gap   159.61 rules
+   gap in rules 179.61 = 8.04 pp
+   on the mixed rules only: observed 87.62% vs null 49.62%
+A_block_permuted: always cut=1 in all 100 draws 1867, never 170, mixed 197
+   always  n= 1867  observed cut=1  1867  null mean  1867.00  gap     0.00 rules
+   never   n=  170  observed cut=1     1  null mean     0.00  gap     1.00 rules
+   mixed   n=  197  observed cut=1   144  null mean   120.86  gap    23.14 rules
+   gap in rules 24.14 = 1.08 pp
+   on the mixed rules only: observed 73.10% vs null 61.35%
+
+exact classification under block permutation (2 234 multi-field rules):
+   always 1                 1855
+   variable                 175
+   always 0                 166
+   too many to enumerate    38
+exact x empirical (100 released draws):
+   ('always 0', 'always 0'): 166
+   ('always 1', 'always 1'): 1855
+   ('too many to enumerate', 'always 0'): 4
+   ('too many to enumerate', 'always 1'): 12
+   ('too many to enumerate', 'variable'): 22
+   ('variable', 'variable'): 175

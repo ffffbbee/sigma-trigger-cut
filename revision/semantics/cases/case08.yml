@@ -1,0 +1,9 @@
+title: case 8
+logsource:
+  product: test
+detection:
+  sel:
+    S: x
+  filter:
+    F|exists: false
+  condition: sel and not filter
